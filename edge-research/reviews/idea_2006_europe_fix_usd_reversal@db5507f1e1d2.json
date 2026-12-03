@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2006_europe_fix_usd_reversal.py",
+ "commit": "db5507f1e1d2066f766d8f7ec7fb012069918ce2",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2006-europe-fix-usd-reversal.md",
+ "card_commit": "db5507f1e1d2066f766d8f7ec7fb012069918ce2",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:12",
+ "report": "idea_2006_europe_fix_usd_reversal@db5507f1e1d2.md"
+}

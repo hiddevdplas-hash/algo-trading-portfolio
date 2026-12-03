@@ -1,0 +1,8 @@
+{
+ "k": 50094,
+ "drawn": 50000,
+ "screened_rules": 50000,
+ "main_real_rows": 94,
+ "frozen_utc": "2026-11-23 18:35:03",
+ "note": "frozen at the null's review (gatekeeper file checks + oos-sceptic PASS WITH CONDITIONS, gatekeeper/sceptic/2026-11-23-mining-null.md); called from main (engine c7cb3bc3e995, count_k_mining with k_rows, A20 item 4); main ledger's last test id T20261123-021986; null mining/NULL-SWEEP1.json z* 3.311 < z_k, so z = z_k; ledger-mining hashes mining/LEDGER-HASHES.md; compact manifest sha256 4622d6eeeb3d23759ffff424954b32c168d356e8877599eec13bf9a6cf013d12"
+}

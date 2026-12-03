@@ -75,7 +75,8 @@ def test_screen_tune_g1_with_ledger_k(sandbox):
         assert g["luck"]["bar"] == P.luck_bar(kc["k"], None, g["luck"]["vr"])["bar"]
         assert "hold_time" not in g["failed"] or g["values"]["short_hold_share"] > 0.10
     # the stitched log is the chosen points' unseen trades: rebuild it by hand for M3
-    gl = [P.load_logs(os.path.join(R.REPO, r["run_path"]), r["symbols"], ["M3"]) for r in rows[1:]]
+    tune = sorted(rows[1:], key=lambda r: AXES[0][1].index(r["variant"]["stop_mult"]))   # grid order (rows finish in any order)
+    gl = [P.load_logs(os.path.join(R.REPO, r["run_path"]), r["symbols"], ["M3"]) for r in tune]
     st = P.wf_stitch(gl, res["choices"], "M3")
     assert res["g1"]["M3"]["values"]["trades"] == P.n_of(st) and st["entry_t"].min() >= P.month_ms("2016-11")
     # 4 the judgement is recorded; the batch test reads it; the locked-open guard re-applies the bar at today's k
@@ -127,6 +128,7 @@ def test_zero_intent_symbol_is_refused_and_empty_symbols_flagged(sandbox):
     _queue([k])
     lines = []
     assert R.run_batch(workers=4, log=lines.append) == 1
-    row = P.read_ledger(R.LEDGER)[0]
+    row = [json.loads(x) for f in R.ledger_files() for x in open(f) if x.strip()][0]   # null rows: ledger/null/ (2026-11-19)
+    assert row["lane"] == "null" and P.read_ledger(R.LEDGER) == []
     assert row["zero_trade_symbols"] == ["XBRUSD"] and row["metrics"]["M0"]["trades"] > 0
     assert any(x.startswith("WARNING") and "XBRUSD" in x for x in lines)

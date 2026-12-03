@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1011_month_end_balanced_fund_rebalance_index.py",
+ "commit": "2857d92d4c2d959f4e6af511b9dfd928cbb2eb12",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1011-month-end-balanced-fund-rebalance-index.md",
+ "card_commit": "c98da84b6bd0791d5b4d9c74600d20d8f509c813",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:33",
+ "report": "idea_1011_month_end_balanced_fund_rebalance_index@2857d92d4c2d.md"
+}

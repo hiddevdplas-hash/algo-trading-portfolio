@@ -86,7 +86,8 @@ def intents(bars, params, ctx):
     r[1:] = C[1:] / C[:-1] - 1.0
     S = np.full(m, np.nan)
     sig = np.full(m, np.nan)
-    for j in range(_SIG_N, m):                       # r[1..j] exist; window r[j-59..j] uses marks <= j only
+    # card rule "No signal before 64 counted days exist": mark index j is counted day j + 1, so the first signal is j = 63
+    for j in range(_SIG_N + 3, m):                   # r[1..j] exist; window r[j-59..j] uses marks <= j only
         S[j] = _W @ r[j - 3:j + 1][::-1]
         sig[j] = np.std(r[j - _SIG_N + 1:j + 1], ddof=1)
     with np.errstate(invalid="ignore", divide="ignore"):

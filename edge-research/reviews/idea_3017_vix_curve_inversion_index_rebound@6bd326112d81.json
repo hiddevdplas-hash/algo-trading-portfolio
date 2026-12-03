@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3017_vix_curve_inversion_index_rebound.py",
+ "commit": "6bd326112d8184a82d9ed0cec976b4d95955e3ab",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3017-vix-curve-inversion-index-rebound.md",
+ "card_commit": "6bd326112d8184a82d9ed0cec976b4d95955e3ab",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 10:29",
+ "report": "idea_3017_vix_curve_inversion_index_rebound@6bd326112d81.md"
+}

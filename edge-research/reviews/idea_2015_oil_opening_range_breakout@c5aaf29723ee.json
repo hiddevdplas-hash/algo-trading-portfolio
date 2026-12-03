@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2015_oil_opening_range_breakout.py",
+ "commit": "c5aaf29723ee1b8f4ac9f9732fa3fb9105fb7ed4",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2015-oil-opening-range-breakout.md",
+ "card_commit": "c5aaf29723ee1b8f4ac9f9732fa3fb9105fb7ed4",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:31",
+ "report": "idea_2015_oil_opening_range_breakout@c5aaf29723ee.md"
+}

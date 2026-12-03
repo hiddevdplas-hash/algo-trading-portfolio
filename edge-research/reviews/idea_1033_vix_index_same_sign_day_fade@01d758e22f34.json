@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1033_vix_index_same_sign_day_fade.py",
+ "commit": "01d758e22f34422e72bead1044ddb838aa7a7071",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1033-vix-index-same-sign-day-fade.md",
+ "card_commit": "01d758e22f34422e72bead1044ddb838aa7a7071",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-18 10:29",
+ "report": "idea_1033_vix_index_same_sign_day_fade@01d758e22f34.md"
+}

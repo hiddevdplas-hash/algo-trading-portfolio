@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3008_variance_ratio_regime_switch.py",
+ "commit": "3b293381221762460307ff21b76a8c5d1cab9ab0",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3008-variance-ratio-regime-switch.md",
+ "card_commit": "5a10ae8203140c83f66e1980d03331ea660d1d0d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:31",
+ "report": "idea_3008_variance_ratio_regime_switch@3b2933812217.md"
+}

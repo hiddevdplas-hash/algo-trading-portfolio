@@ -57,8 +57,8 @@ Scope:
 - **Exclusions, mirror symmetry, seeds and the 60 replicates:** unchanged from v1 and still clean. The A1.5 statement is more credible now that the weighting is uniform and expiry is gone.
 
 ## Files
-- <project>/Edge Research/mining/SPEC.md (§9 line 283, §12.1–12.4, §13)
+- <repo>/mining/SPEC.md (§9 line 283, §12.1–12.4, §13)
 - engine-a15:engine/mining.py (`check_job`, `null_symbols`, `bound`)
 - engine-a15:engine/runner.py (line 539, cash_session per job)
 - engine-a15:engine/MINING-API.md (lines 42–44)
-- <project>/Edge Research/data-checks/cot/coverage.json
+- <repo>/data-checks/cot/coverage.json

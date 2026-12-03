@@ -120,9 +120,9 @@ only); ATR(20) (stop measure); daily-close bars as IDEA-2005 (cash closes).
 ## Amber budget (only if the quick screen says amber; each line written and committed before it runs)
 | # | change | reason (what information it adds) | written (date) |
 |---|---|---|---|
-| V1 | | | |
-| V2 | | | |
-| V3 | | | |
+| V1 | none | V1–V3 none: budget closed, no pre-result reason (2026-11-19, lane pass in the gatekeeper chat). Checked the card at its first screen (fdbba1f) and the paper's text on it. The grid holds the paper's conditional version (thr) and the stop. The paper's longer T−3…T+3 window (line 46–47) runs into IDEA-2005's turn-of-month entry, so it would be 2005's idea, not new information on this one. The short selling-pressure leg was rejected on the card before its screen (line 18, below costs) and would be a second strategy, not a variation. Other markets in Table 1 are a symbol change (forbidden). A18: out (drift limit, A18 item 4). No result, slice, symbol, side, year or trade statistic was read for this decision | 2026-11-19 |
+| V2 | none | as V1 | 2026-11-19 |
+| V3 | none | as V1 | 2026-11-19 |
 
 ## Results (ledger test ids only; numbers live in the ledger and the digest)
 - quick screen:

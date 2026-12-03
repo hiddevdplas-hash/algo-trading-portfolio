@@ -64,7 +64,7 @@ def pending():
             seen[(j["strategy"].partition(":")[0], j["strategy_commit"], json.dumps(j.get("strategy_deps") or {}, sort_keys=True))] = True
     for f in glob.glob(os.path.join(R.QUEUE, "*", "*.json")):
         add(json.load(open(f)))
-    for f in glob.glob(os.path.join(R.LEDGER, "*.jsonl")):
+    for f in R.ledger_files():
         for line in open(f):
             if line.strip():
                 add(json.loads(line))

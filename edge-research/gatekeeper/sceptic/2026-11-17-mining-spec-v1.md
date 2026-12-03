@@ -105,10 +105,10 @@ Scope:
 - None of these needs the locked period.
 
 ## Files
-- <project>/Edge Research/mining/SPEC.md (§2, §4, §6.2, §6.5, §8, §11, §12, §13)
-- <project>/Edge Research/DESIGN.md (A15 §1.1 line 831–835)
-- <project>/Edge Research/engine/series.py (lines 126–146, 287–302, calendar_dates)
-- <project>/Edge Research/engine/context.py (lines 1–10, 98–121)
-- <project>/Edge Research/engine/STRATEGY-API.md (ZERO INTENTS guard, lines 101–103)
-- <project>/Edge Research/gatekeeper/open_locked.py (docstring: the open is not built)
-- <scratchpad>/symw.py (symbol-weight simulation)
+- <repo>/mining/SPEC.md (§2, §4, §6.2, §6.5, §8, §11, §12, §13)
+- <repo>/DESIGN.md (A15 §1.1 line 831–835)
+- <repo>/engine/series.py (lines 126–146, 287–302, calendar_dates)
+- <repo>/engine/context.py (lines 1–10, 98–121)
+- <repo>/engine/STRATEGY-API.md (ZERO INTENTS guard, lines 101–103)
+- <repo>/gatekeeper/open_locked.py (docstring: the open is not built)
+- <scratchpad> (symbol-weight simulation)

@@ -1,0 +1,28 @@
+# Feed comparison: US500 (A: US500_m5_20140921) vs US500.cash (B: US500.cash_m5_20250623)
+
+- overlap: 2025-07-01 → 2026-10-30
+- B's clock shift to match A: **+0 h**
+- m5 bars: A 94,859, B 93,944, both 93,905 (A only 954, B only 39)
+
+| spread (pips / points) | A | B |
+|---|---|---|
+| median | 5.00 | 5.60 |
+| 95th pct | 5.00 | 6.00 |
+
+| m5 price difference A − B | median abs (pips) | 95th pct | max | median abs ÷ median spread |
+|---|---|---|---|---|
+| close | 0.60 | 2.70 | 33.80 | 0.12 |
+| high | 0.60 | 2.30 | 54.30 | 0.12 |
+| low | 0.70 | 3.20 | 89.70 | 0.14 |
+
+| signal probe | tf | signals A | signals B | same bar | within ±1 bar |
+|---|---|---|---|---|---|
+| EMA20/50 cross | m5 | 1,841 | 1,823 | 70.1% | 90.2% |
+| Donchian20 break | m5 | 11,035 | 11,038 | 93.0% | 96.6% |
+| Fractal(2) | m5 | 21,703 | 21,754 | 88.7% | 92.1% |
+| EMA20/50 cross | m15 | 590 | 586 | 89.7% | 97.6% |
+| Donchian20 break | m15 | 3,803 | 3,830 | 95.9% | 97.4% |
+| Fractal(2) | m15 | 7,613 | 7,722 | 92.8% | 94.9% |
+| EMA20/50 cross | h1 | 146 | 144 | 93.3% | 100.0% |
+| Donchian20 break | h1 | 957 | 963 | 97.7% | 98.8% |
+| Fractal(2) | h1 | 1,968 | 1,988 | 95.5% | 96.7% |

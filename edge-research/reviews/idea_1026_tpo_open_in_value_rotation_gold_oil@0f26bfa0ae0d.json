@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1026_tpo_open_in_value_rotation_gold_oil.py",
+ "commit": "0f26bfa0ae0d4a7889aa6ae1ed29808204ed6992",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1026-tpo-open-in-value-rotation-gold-oil.md",
+ "card_commit": "0f26bfa0ae0d4a7889aa6ae1ed29808204ed6992",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:32",
+ "report": "idea_1026_tpo_open_in_value_rotation_gold_oil@0f26bfa0ae0d.md"
+}

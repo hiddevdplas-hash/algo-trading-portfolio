@@ -3,9 +3,9 @@ VERDICT: PASS
 # Re-review of IDEA-1021 (autocall dealer-gamma session fade)
 
 **Files reviewed:**
-- Module: `<project>/Edge Research/strategies/idea_1021_autocall_dealer_gamma_session_fade.py`. It has not changed since 83e4775. `git diff 83e4775 HEAD` on it is empty (HEAD f077fec).
-- Card: `<project>/Edge Research/ideas/cards/IDEA-1021-autocall-dealer-gamma-session-fade.md`, v2, commit d531b03.
-- Earlier FAIL: `<project>/Edge Research/reviews/idea_1021_autocall_dealer_gamma_session_fade@83e47751ff80.md`
+- Module: `<repo>/strategies/idea_1021_autocall_dealer_gamma_session_fade.py`. It has not changed since 83e4775. `git diff 83e4775 HEAD` on it is empty (HEAD f077fec).
+- Card: `<repo>/ideas/cards/IDEA-1021-autocall-dealer-gamma-session-fade.md`, v2, commit d531b03.
+- Earlier FAIL: `<repo>/reviews/idea_1021_autocall_dealer_gamma_session_fade@83e47751ff80.md`
 
 **Results:** none are voided. There are no IDEA-1021 rows in `ledger/` and no IDEA-1021 jobs in `queue/`. The only grep hits were job ids that happen to contain "1021".
 

@@ -11,6 +11,12 @@ Generic: no strategy code here. A strategy hands over one intent per decision ba
 Per-bar position management, also from closed bars only:
   trail_long[i], trail_short[i]   candidate stop levels applied at bar i's close (tighten only, by more than min_step; NaN = none)
   exit_long[i], exit_short[i]     close at market at bar i's close
+Per run, optional (DESIGN A18 item 3, X2):
+  trail_close[i]          bar i's close price (NaN = none): a trailing stop at the trade's initial stop distance (1 R) behind the
+                          best bar close since the fill (longs: the highest close - 1 R; shorts: the lowest close + 1 R), updated at
+                          every bar close after the fill (the best close also inside a news window), applied like a module trail
+                          (tighten only, by more than min_step, paused in a news window; the tighter of it and the module's trail).
+                          None = off: the tick loop is unchanged.
 Per run (built by engine/rules.py from the card's class, the symbol's hours and the news calendar; all sorted UTC ms):
   flat_ms                 any position is closed and a pending order cancelled at the first tick at or after each
   blk_start, blk_end      entry blocks [start, end): no intent goes live inside; a pending order is cancelled when one starts
@@ -81,7 +87,7 @@ def _inside(starts, ends, x):
 @njit(cache=True)
 def _run(t, bid, ask, bar_close_ms, side, otype, price, sl_dist, tp_dist, expiry_ms, hold_ms,
          trail_long, trail_short, exit_long, exit_short, flat_ms, blk_start, blk_end, win_start, win_end, win_kind, win_far,
-         day_start, max_per_day, max_orders_60s, min_step, pip_size, out_i, out_f, counters):
+         day_start, max_per_day, max_orders_60s, min_step, pip_size, out_i, out_f, counters, trail_close, x2):
     """Tick loop. out_i[k] = bar, side, otype, live_tick, entry_tick, entry_t, exit_tick, exit_t, exit_reason, news_flags;
     out_f[k] = entry_px, sl0, tp, risk, exit_px, sl_exit, mfe_r, mae_r, r_gross. Returns the number of trades."""
     n_t = t.shape[0]
@@ -197,6 +203,8 @@ def _run(t, bid, ask, bar_close_ms, side, otype, price, sl_dist, tp_dist, expiry
         deferred = 0
         flags = 0
         trailed = False
+        have_bc = False
+        bc = 0.0
         best = 0.0
         worst = 0.0
         reason = 6
@@ -267,9 +275,25 @@ def _run(t, bid, ask, bar_close_ms, side, otype, price, sl_dist, tp_dist, expiry
             # 3. bar closes passed by this tick (oldest first): trail (paused in a news window), then exit signal
             done = False
             while b < n_b and bar_close_ms[b] <= tj:
+                cand_l = trail_long[b]
+                cand_s = trail_short[b]
+                if x2:                                   # A18 X2: 1 R behind the best bar close since the fill
+                    cb = trail_close[b]
+                    if cb == cb and (not have_bc or (s > 0 and cb > bc) or (s < 0 and cb < bc)):
+                        bc = cb
+                        have_bc = True
+                    if have_bc:
+                        if s > 0:
+                            xl = bc - risk
+                            if not (cand_l == cand_l) or xl > cand_l:
+                                cand_l = xl
+                        else:
+                            xs = bc + risk
+                            if not (cand_s == cand_s) or xs < cand_s:
+                                cand_s = xs
                 if s > 0:
-                    if not in_win and trail_long[b] == trail_long[b] and trail_long[b] > sl + min_step:
-                        sl = trail_long[b]
+                    if not in_win and cand_l == cand_l and cand_l > sl + min_step:
+                        sl = cand_l
                         trailed = True
                         if px <= sl:
                             reason, exit_px, ex, done = 7, px, j, True
@@ -280,8 +304,8 @@ def _run(t, bid, ask, bar_close_ms, side, otype, price, sl_dist, tp_dist, expiry
                         else:
                             reason, exit_px, ex, done = 4, px, j, True
                 else:
-                    if not in_win and trail_short[b] == trail_short[b] and trail_short[b] < sl - min_step:
-                        sl = trail_short[b]
+                    if not in_win and cand_s == cand_s and cand_s < sl - min_step:
+                        sl = cand_s
                         trailed = True
                         if px >= sl:
                             reason, exit_px, ex, done = 7, px, j, True
@@ -346,7 +370,7 @@ def _intervals(starts, ends, name):
 def run(t, bid, ask, bar_close_ms, side, otype=None, price=None, sl_dist=None, tp_dist=None, expiry_ms=None,
         hold_ms=None, trail_long=None, trail_short=None, exit_long=None, exit_short=None, flat_ms=None, min_step=0.0, pip_size=0.0,
         blk_start=None, blk_end=None, win_start=None, win_end=None, win_kind=None, win_far=None, day_start=None, max_per_day=0,
-        max_orders_60s=0):
+        max_orders_60s=0, trail_close=None):
     """Simulate one strategy on one symbol. Ticks must be fill-ready (crossed ticks handled by the loader).
     Returns (trades: dict of arrays, counters: dict)."""
     t = np.ascontiguousarray(t, dtype=np.int64)
@@ -379,8 +403,10 @@ def run(t, bid, ask, bar_close_ms, side, otype=None, price=None, sl_dist=None, t
     out_i = np.zeros((max(m, 1), 10), dtype=np.int64)
     out_f = np.zeros((max(m, 1), 9), dtype=np.float64)
     counters = np.zeros(len(COUNTER_NAMES), dtype=np.int64)
+    x2 = trail_close is not None
+    tc = _arr(trail_close, n, np.float64, np.nan)
     k = _run(t, bid, ask, bar_close_ms, *args, flat, bs, be, ws, we, wk, wf, ds, int(max_per_day), int(max_orders_60s),
-             float(min_step), float(pip_size), out_i, out_f, counters)
+             float(min_step), float(pip_size), out_i, out_f, counters, tc, x2)
     oi, of = out_i[:k], out_f[:k]
     trades = {"bar": oi[:, 0], "side": oi[:, 1], "otype": oi[:, 2], "live_tick": oi[:, 3], "entry_tick": oi[:, 4],
               "entry_t": oi[:, 5], "exit_tick": oi[:, 6], "exit_t": oi[:, 7], "exit_reason": oi[:, 8], "news_flags": oi[:, 9],

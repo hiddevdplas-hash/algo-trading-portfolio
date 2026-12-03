@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1035_variance_premium_week_index.py",
+ "commit": "b61fd6f1d96119536e5acf0475b2e783c2c0402d",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1035-variance-premium-week-index.md",
+ "card_commit": "b61fd6f1d96119536e5acf0475b2e783c2c0402d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 19:44",
+ "report": "idea_1035_variance_premium_week_index@b61fd6f1d961.md"
+}

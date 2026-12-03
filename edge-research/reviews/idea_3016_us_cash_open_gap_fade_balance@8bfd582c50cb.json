@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3016_us_cash_open_gap_fade_balance.py",
+ "commit": "8bfd582c50cb53c7a3a046ec8eb5e35922d70e2d",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3016-us-cash-open-gap-fade-balance.md",
+ "card_commit": "8bfd582c50cb53c7a3a046ec8eb5e35922d70e2d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 07:30",
+ "report": "idea_3016_us_cash_open_gap_fade_balance@8bfd582c50cb.md"
+}

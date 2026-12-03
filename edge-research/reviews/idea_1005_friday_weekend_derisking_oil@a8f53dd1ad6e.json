@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1005_friday_weekend_derisking_oil.py",
+ "commit": "a8f53dd1ad6e7bc78ae94987bf40ab50e3df6c58",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1005-friday-weekend-derisking-oil.md",
+ "card_commit": "a8f53dd1ad6e7bc78ae94987bf40ab50e3df6c58",
+ "verdict": "FAIL",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:13",
+ "report": "idea_1005_friday_weekend_derisking_oil@a8f53dd1ad6e.md"
+}

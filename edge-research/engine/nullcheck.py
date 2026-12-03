@@ -117,11 +117,14 @@ def make_plan(n=1000, n_edge=100, seed=20261112, profiles=None):
 
 
 # ------------------------------------------------------------------ jobs and waiting
-def job(st, stage, params_extra=None, filters=None, symbols=None, modes=None, stress=None, noise=None):
+def job(st, stage, params_extra=None, filters=None, symbols=None, modes=None, stress=None, noise=None, exit_override=None):
+    """One null-lane job. st["plan"] (repo path) names the strategy's plan file when it is not null/PLAN.json (the A18 arms);
+    exit_override: DESIGN A18's job-level exit override (engine/exits.py)."""
     shape = st["grid_shape"]
     p = dict(st["params"], **(params_extra or grid_points(shape)[centre(shape)]))
     gsize = int(np.prod(shape))
-    return {"idea_id": st["id"], "card": os.path.relpath(PLAN, REPO), "lane": "null", "stage": stage, "strategy": STRATEGY,
+    return {"idea_id": st["id"], "card": st.get("plan") or os.path.relpath(PLAN, REPO), "lane": "null", "stage": stage, "strategy": STRATEGY,
+            **({"exit_override": exit_override} if exit_override else {}),
             "params": p, "grid_id": f"{st['id']}-grid" if stage.endswith("grid") or "stress" in stage else None,
             "grid_size": gsize if (stage.endswith("grid") or "stress" in stage) else 1, "symbols": symbols or st["symbols"],
             "timeframe": st["timeframe"], "period": PERIOD, "class": st["class"], "modes": modes or list(R.rules.MODES),
@@ -143,14 +146,11 @@ def submit_all(jobs, require_committed=True):
 
 def ledger_by_job():
     out = {}
-    if not os.path.isdir(R.LEDGER):
-        return out
-    for f in sorted(os.listdir(R.LEDGER)):
-        if f.endswith(".jsonl"):
-            for line in open(os.path.join(R.LEDGER, f)):
-                if line.strip():
-                    r = json.loads(line)
-                    out[r.get("job_id")] = r
+    for f in R.ledger_files():                       # ledger/ and ledger/null/ (null rows from 2026-11-19 on)
+        for line in open(f):
+            if line.strip():
+                r = json.loads(line)
+                out[r.get("job_id")] = r
     return out
 
 
@@ -172,11 +172,12 @@ def logs_of(row, modes):
 
 
 # ------------------------------------------------------------------ phases
-def run(workers=R.WORKERS, limit=None, require_committed=True, log=print):
-    plan = json.load(open(PLAN))
+def run(workers=R.WORKERS, limit=None, require_committed=True, log=print, plan_path=PLAN, state_dir=STATE_DIR):
+    """The A11 pipeline on a plan's strategies (default null/PLAN.json; DESIGN A18 runs its arms' plans with their own state)."""
+    plan = json.load(open(plan_path))
     strats = plan["strategies"][:limit] if limit else plan["strategies"]
-    os.makedirs(STATE_DIR, exist_ok=True)
-    sp = os.path.join(STATE_DIR, "state.json")
+    os.makedirs(state_dir, exist_ok=True)
+    sp = os.path.join(state_dir, "state.json")
     S = json.load(open(sp)) if os.path.isfile(sp) else {}
 
     def save():
@@ -465,18 +466,8 @@ def variations(s, green_slices):
 
 
 def neighbour_paths(gl, choices, mode, SHAPE):
-    """Stitched logs with every chosen point moved one grid step along each axis (both ways, where the grid allows)."""
-    out = []
-    for ax in range(len(SHAPE)):
-        for d in (-1, 1):
-            moved = []
-            for c in choices:
-                pos = list(np.unravel_index(c, SHAPE))
-                pos[ax] = min(max(pos[ax] + d, 0), SHAPE[ax] - 1)
-                moved.append(int(np.ravel_multi_index(pos, SHAPE)))
-            if moved != list(choices):
-                out.append(P.wf_stitch(gl, choices, mode, offsets=moved))
-    return out
+    """Stitched logs with every chosen point moved one grid step along each axis: pipeline.neighbour_paths (one code path)."""
+    return P.neighbour_paths(gl, choices, mode, SHAPE)
 
 
 # ------------------------------------------------------------------ report

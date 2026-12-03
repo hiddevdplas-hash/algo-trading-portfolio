@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2009_monthly_tsmom_fx_gold_indices.py",
+ "commit": "806930250c9feca9fb5be2f1bb104a72537f74da",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2009-monthly-tsmom-fx-gold-indices.md",
+ "card_commit": "806930250c9feca9fb5be2f1bb104a72537f74da",
+ "verdict": "FAIL",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:15",
+ "report": "idea_2009_monthly_tsmom_fx_gold_indices@806930250c9f.md"
+}

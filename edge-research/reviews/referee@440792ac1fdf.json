@@ -1,0 +1,13 @@
+{
+ "module": "strategies/referee.py",
+ "commit": "440792ac1fdf6f455b4a105d37662711546d2400",
+ "deps": {
+  "tests/referees/referees.py": "89d1e975070c4c447457b6fd5d68f735bf750272"
+ },
+ "card": "runlists/REFEREES.md",
+ "card_commit": "6e1b997af33aad7070559c011019a0d95e461ddd",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-12 14:32",
+ "report": "referee@440792ac1fdf.md"
+}

@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1040_weekly_currency_strength_momentum.py",
+ "commit": "513b39134f25361bf6202156e71f51b5fb66e989",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1040-weekly-currency-strength-momentum.md",
+ "card_commit": "513b39134f25361bf6202156e71f51b5fb66e989",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-18 13:29",
+ "report": "idea_1040_weekly_currency_strength_momentum@513b39134f25.md"
+}

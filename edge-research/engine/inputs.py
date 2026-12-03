@@ -136,7 +136,8 @@ def _holidays(y0=2010, y1=2025):
     return out
 
 
-HOLIDAYS = _holidays()
+from engine import locked as _LK                          # noqa: E402
+HOLIDAYS = _holidays(y1=_LK.last_year(2025))
 HOLE_DAYS = 3.5
 
 

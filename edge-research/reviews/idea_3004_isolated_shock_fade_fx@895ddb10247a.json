@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3004_isolated_shock_fade_fx.py",
+ "commit": "895ddb10247aaa29d5b89c0e5d4fc0ab51656733",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3004-isolated-shock-fade-fx.md",
+ "card_commit": "5a10ae8203140c83f66e1980d03331ea660d1d0d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:30",
+ "report": "idea_3004_isolated_shock_fade_fx@895ddb10247a.md"
+}

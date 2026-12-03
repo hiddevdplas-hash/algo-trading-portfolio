@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1022_pboc_fix_repricing_aud_nzd.py",
+ "commit": "9a32f496e98b28fc957a66246b52f72da32de409",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1022-pboc-fix-repricing-aud-nzd.md",
+ "card_commit": "09296350e34f664bef5863a0b90031c21e7daed6",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:35",
+ "report": "idea_1022_pboc_fix_repricing_aud_nzd@9a32f496e98b.md"
+}

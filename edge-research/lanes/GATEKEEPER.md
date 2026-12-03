@@ -10,7 +10,7 @@
    Commit the day's ledger rows.
 2. **Look-ahead reviews:** every strategy module that ran has a pass from `lookahead-reviewer`. Results from a module without one don't count.
 3. **Move cards** through the stages on the rules in `DESIGN.md` §6. Only you set `candidate` or `dead`.
-4. **Digest:** update `DIGEST.md` (Amsterdam time), then mirror it to the Notion digest page (`415cac5bb78381509f65cf67782ca928`, newest first). Cover:
+4. **Digest:** update `DIGEST.md` (Amsterdam time), then mirror it to the Notion digest page (`<notion-id>`, newest first). Cover:
    - tests today and in total, ideas by zone;
    - real vs random rates per stage;
    - candidates, locked opens, blockers;
@@ -26,7 +26,7 @@
 - **Batch test:** the share of real ideas reaching each stage vs the random-strategy share (DESIGN §7). If real ideas aren't doing better than random, say so first in the digest.
 - **Count-adjusted bar:** recompute it at the current effective count.
 
-## Week-6 review (about Tue 6 Jan 2027)
+## Week-6 review (about Wed 16 Dec 2026; was 6 Jan 2027, moved with the rotation cycle, user 2026-11-23)
 Apply the rule in `OPERATIONS.md` §4 exactly as written; reallocate the source shares; put X to the user with the base rates.
 
 ## Per candidate (after stress tests)

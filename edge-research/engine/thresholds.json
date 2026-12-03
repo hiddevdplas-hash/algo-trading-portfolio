@@ -91,5 +91,115 @@
   "rho_default": 0.688,
   "source": "DESIGN A10.3-4: unseen daily Sharpe at mid prices of the 1,000 random strategies (zero edge); sigma0 = 1/sqrt(8.17 unseen years); rho_default = the null's stop / exit grids (tools/nullstats/grid_factor.py); mu0 = 0 (A11.4, was -0.039)",
   "serial": "DESIGN A11.4: sigma = sigma0 * sqrt(years0 / unseen years) * max(1, sqrt(VR)); VR = Newey-West (Bartlett, lag floor(4 (T/100)^(2/9))) long-run variance of the stitched unseen daily net R / its plain variance"
+ },
+ "a18": {
+  "_about": "DESIGN A18 items 4-5 and its definitions (2026-11-18): applied only to exit-variation routes (X1 / X2).",
+  "side_share_max": 0.65,
+  "side_min_trades": 30,
+  "drift_share_max": 0.3333333333333333,
+  "nw_lag_hold_mult": 3,
+  "drift_classes": [
+   "index",
+   "metal"
+  ]
+ },
+ "a20": {
+  "_about": "DESIGN A20 (2026-11-20): real-idea G2 stress rows. Fixed seeds (item 7: noise 7; item 2: COT 11-15, never redrawn); a news mode passes the COT bar if at least cot_min_pass of its cot_seeds runs pass G1 outright (item 5) at the route's stored path, k and sigma.",
+  "noise_seeds": [
+   7
+  ],
+  "cot_seeds": [
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "cot_pct": 1.0,
+  "cot_min_pass": 3
+ },
+ "a22": {
+  "_about": "DESIGN A22 (2026-11-21) items 7-11 and A23 item 5 (2026-11-25): basket bars, luck bar and fit risk. Used only by engine/basket.py; no process-1 bar reads it. Firm max losses are static, % of the initial balance, read from the rulebook by the gatekeeper (2026-11-25); the open-risk caps are item 9's.",
+  "period": [
+   "2014-11",
+   "2024-12"
+  ],
+  "min_trades": 200,
+  "years": [
+   2015,
+   2024
+  ],
+  "years_positive_min": 6,
+  "gap_years": [
+   2023,
+   2024
+  ],
+  "gap_max_days": 21,
+  "drop_best_members": {
+   "max_12": 1,
+   "13_to_20": 2
+  },
+  "luck": {
+   "sigma0_min": 0.331,
+   "quantile": 0.95,
+   "sigma0_source": "A22 item 11: spread of the basket Sharpe of centred null baskets (sceptic v4 report); the larger of this and the card's measured sigma0 is used"
+  },
+  "fit_risk": {
+   "dd_share": 0.7,
+   "dd_percentile": 95,
+   "path_days": 252,
+   "block_days": 20,
+   "paths": 10000,
+   "seed": 20261128,
+   "open_risk_percentile": 99
+  },
+  "firms": {
+   "FTMO 2-step": {
+    "max_loss_pct": 10.0,
+    "open_risk_cap_pct": 3.0,
+    "source": "engine/thresholds.json firms.FTMO; rulebook/DESIGN-CONSTRAINTS.md section 3"
+   },
+   "E8 Pro, 6% preset": {
+    "max_loss_pct": 6.0,
+    "open_risk_cap_pct": 1.5,
+    "source": "rulebook/E8.md lines 38-51 (6% or 8% is a checkout choice; the plan uses 6%)"
+   },
+   "Instant Funding One-Phase Pro": {
+    "max_loss_pct": 8.0,
+    "open_risk_cap_pct": 1.8,
+    "source": "rulebook/INSTANT-FUNDING.md line 39 (S4)"
+   },
+   "Aqua Flex 1-step": {
+    "max_loss_pct": 12.0,
+    "open_risk_cap_pct": 1.8,
+    "source": "rulebook/AQUAFUNDED.md section 1 (purchases from 31 Aug 2026)"
+   },
+   "Aqua funded": {
+    "max_loss_pct": 12.0,
+    "open_risk_cap_pct": 0.75,
+    "source": "the Flex account once funded; cap: rulebook/DESIGN-CONSTRAINTS.md line 47"
+   }
+  }
+ },
+ "a24": {
+  "_about": "DESIGN A24 part B (2026-11-25), items 7-9: a basket with a menu is judged on its stitched unseen record. Used only by engine/basket.py and engine/menu.py when a basket declares a menu; a basket without one and every process-1 bar ignore it.",
+  "menu_period": [
+   "2016-11",
+   "2024-12"
+  ],
+  "years": [
+   2017,
+   2024
+  ],
+  "years_positive_min": 5,
+  "sigma0_min": 0.369,
+  "sigma0_source": "A24 item 9: 0.331 x sqrt(10.17 / 8.17); the largest of this, the mirrored spread and the spread at defaults on the menu period is used",
+  "frozen_pick_train": [
+   "2023-01",
+   "2024-12"
+  ],
+  "max_slots": 3,
+  "max_options_ordered": 3,
+  "max_options_unordered": 2
  }
 }

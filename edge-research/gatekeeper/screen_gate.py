@@ -36,10 +36,14 @@ def fingerprint():
         if idea in screened or not re.search(r"^\|\s*status\s*\|\s*inbox\s*\|", text, re.M):
             continue
         m = re.search(r"strategies/idea_\w+\.py", text)
-        if not m or not os.path.isfile(os.path.join(REPO, m.group(0))):
+        mod = m.group(0) if m and os.path.isfile(os.path.join(REPO, m.group(0))) else None
+        if mod is None:                          # cards that don't name their module: strategies/idea_<NNNN>_*.py
+            found = sorted(glob.glob(os.path.join(REPO, "strategies", "idea_" + idea.split("-")[1] + "_*.py")))
+            mod = os.path.relpath(found[0], REPO) if len(found) == 1 else None
+        if mod is None:
             continue
         rel = os.path.relpath(path, REPO)
-        cards[idea] = [git("log", "-1", "--format=%h", "--", rel), git("log", "-1", "--format=%h", "--", m.group(0))]
+        cards[idea] = [git("log", "-1", "--format=%h", "--", rel), git("log", "-1", "--format=%h", "--", mod)]
     lanes = {}
     for b in LANE_BRANCHES:
         ahead = git("rev-list", "--count", f"main..origin/{b}")

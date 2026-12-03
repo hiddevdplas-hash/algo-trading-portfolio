@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1030_realised_skew_reversal_usd.py",
+ "commit": "342bc806e655a7744571cb7806f5037cc6c24d4e",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1030-realised-skew-reversal-usd.md",
+ "card_commit": "342bc806e655a7744571cb7806f5037cc6c24d4e",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:32",
+ "report": "idea_1030_realised_skew_reversal_usd@342bc806e655.md"
+}

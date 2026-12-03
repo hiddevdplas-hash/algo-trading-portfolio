@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1027_key_reversal_day_follow_through.py",
+ "commit": "0f26bfa0ae0d4a7889aa6ae1ed29808204ed6992",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1027-key-reversal-day-follow-through.md",
+ "card_commit": "0f26bfa0ae0d4a7889aa6ae1ed29808204ed6992",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:32",
+ "report": "idea_1027_key_reversal_day_follow_through@0f26bfa0ae0d.md"
+}

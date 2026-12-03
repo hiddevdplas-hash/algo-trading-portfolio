@@ -54,7 +54,8 @@ No stop or limit entry orders, no trailing stops, no pyramiding (the engine's on
   - `ATR(14)`: Wilder, seeded with the mean true range of the first 14 bars (the same code as `strategies/null_random.py`);
   - `SMA(n)`: trailing mean of the last n closes;
   - `EMA(n)`: α = 2 / (n + 1), seeded with SMA(n) at bar n − 1;
-  - `RSI(n)`: Wilder, seeded with the mean gain / loss of the first n changes;
+  - `RSI(n)`: Wilder, seeded with the mean gain / loss of the first n changes; **RSI = 50 when there is no movement (average gain
+    and loss both 0) and 100 when there are no losses** (average loss 0, gain > 0), so the mirror gives 50 and 0;
   - `HH(n)[i]` = max of `h` over bars i − n … i − 1; `LL(n)[i]` = min of `l` over bars i − n … i − 1 (bar i excluded).
 - **Finite inputs (finding 6).** A condition at bar i is **undefined** (no event, no state) when any input it reads at i is NaN
   (warm-up, a context hole, the FX quarantine of a context symbol, a COT percentile with fewer than 52 releases). An **event** at i
@@ -71,6 +72,8 @@ No stop or limit entry orders, no trailing stops, no pyramiding (the engine's on
   (Mirror symmetry of the rule does not make its realised trades balanced; A15 §3.4's 25% side rule is the guard for that.)
 - **Events, not states** (except COT, §3.8): an entry fires on the bar where the long condition becomes true (as defined above).
   Signals while a position is open are dropped by the engine (counted).
+- **Both sides true cancels:** if the long and the short signal are both true at a bar (the conditions are exclusive, so this
+  needs exact ties, e.g. COT percentiles), neither fires; the rule is symmetric, so the mirror stays exact.
 - **Decision window:** `side` is non-zero only on bars with `ctx["first_ms"] ≤ open_ms < ctx["end_ms"]`.
 - **Never read:** `bars["vol"]` (tick volume, A13), the news calendar, any calendar series, VIX, files, the network, random numbers.
   The composer has no randomness at all.
@@ -110,7 +113,8 @@ Notes per family:
   `cx`, `hx` are `ctx["context"][X]["c"]`, `["h"]` (aligned, A14 §1.2); `HHx(n)[i]` is the max of the aligned `h` over the n
   aligned elements before i (where X was shut on schedule the aligned value repeats; the event additionally needs `age_ms[i] = 0`,
   so it fires only on a freshly closed X bar). NaN anywhere in the window or at i − 1 (holes, before X's history, FX quarantine) →
-  no event. relation `same`: long the traded symbol when X breaks up; `opposite`: long the traded symbol when X breaks down. Mirror:
+  no event. **A stale X bar at i − 1 (`age_ms` > 0, X shut on schedule) counts as "false"**, so a breakout that is still running
+  when X reopens fires on the first fresh X bar after a scheduled break (by design: the condition reads only closed X bars). relation `same`: long the traded symbol when X breaks up; `opposite`: long the traded symbol when X breaks down. Mirror:
   both the traded and the context prices are negated. **m15 and h1 only:** h4 bars come from cTrader's exports with an unknown
   anchor that may differ between symbols (§3.3.4), so `age_ms = 0` might never hold on h4.
 - **3.8 COT** (Legacy report, futures only, non-commercial category, CFTC current vintage, A14 §2.3(d)):
@@ -147,8 +151,10 @@ close.
   2024, and `expiry` is the one input that matches a main idea's file name this session saw (`idea_1007_monthly_opex_…`; §11).
 - **No side filter, no year, month, day-of-week or date filter, no "recent" slice, no regime start date** (A15 §1.3).
 - All three filters are unchanged by the mirror.
-- Information (sceptic, finding 10): `regime`'s k_symbol is a median over 2014-11 → 2016-10, which lies inside the judged window.
-  It is direction-free; stated, not changed.
+- **Disclosure (sceptic finding 10; look-ahead review finding 1):** the engine's `regime` threshold k_symbol (DESIGN A4.5) is each
+  symbol's median of |close − SMA 200| / ATR over 2014-11 → 2016-10, which lies **inside the in-sample judged window**
+  (2014-11 → 2024-12). It is direction-free (it splits trend from range, not up from down) and is **kept as is: the gatekeeper's
+  decision, 2026-11-17.**
 
 ## 5. Stop and exit
 
@@ -267,10 +273,11 @@ Only the COT columns of §6.4 (COT rules). No VIX, no calendars, **no FRED serie
 - **Committed together, in one commit, before the first mining job:** `mining/BOUND.json` in the engine owner's format
   (`engine/mining.py` `bound`): `{"n_rules": 50000, "list_file", "list_sha256"` (of the uncompressed bytes), `"sampler_sha256",
   "composer_sha256", "seed", "null_seed", "strategy": "mining/composer.py:intents"}`, plus two fields of this spec:
-  **`"spec_sha256"`** (SHA-256 of this `SPEC.md`) and **`"numpy": "2.0.2"`**, and (sceptic v2 re-check, conditions 3 and 5)
-  **`"null_symbols"`**, the exact ordered symbol list whose rows the null's sign tables use (§9), and **`"engine_commit"`**, the
-  pinned engine commit of the sweep (A15 §10.6). The runner's `bound()` recomputes every line's `def_hash` and the list's SHA-256,
-  and checks `spec_sha256` against `mining/SPEC.md` and the running numpy version, before any mining job.
+  **`"spec_sha256"`** (SHA-256 of this `SPEC.md`) and **`"numpy_version": "2.0.2"`**, and (sceptic v2 re-check, conditions 3 and 5)
+  **`"null_symbols"`**, the exact ordered symbol list whose rows the null's sign tables use (§9), and **`"engine_hash"`**, the hash of
+  the pinned engine of the sweep (A15 §10.6), with `"engine_commit"` for the record. The runner's `bound()` recomputes every line's
+  `def_hash` and the list's SHA-256, and checks `spec_sha256` against `mining/SPEC.md`, the running numpy version and the engine
+  hash, before any mining job.
 - **One draw only.** The sampler is run once. Any change to this spec, the sampler or the seed after the draw voids the list and
   needs a new sceptic review before any new draw (A15 §1: a second sweep needs a new addendum, with k counting every rule drawn).
 

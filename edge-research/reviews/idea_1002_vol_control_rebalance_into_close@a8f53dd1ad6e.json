@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1002_vol_control_rebalance_into_close.py",
+ "commit": "a8f53dd1ad6e7bc78ae94987bf40ab50e3df6c58",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1002-vol-control-rebalance-into-close.md",
+ "card_commit": "a8f53dd1ad6e7bc78ae94987bf40ab50e3df6c58",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:13",
+ "report": "idea_1002_vol_control_rebalance_into_close@a8f53dd1ad6e.md"
+}

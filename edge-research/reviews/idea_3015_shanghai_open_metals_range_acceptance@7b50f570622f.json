@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3015_shanghai_open_metals_range_acceptance.py",
+ "commit": "7b50f570622f83f2ec9182bd3708cb6e6a62632a",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3015-shanghai-open-metals-range-acceptance.md",
+ "card_commit": "7b50f570622f83f2ec9182bd3708cb6e6a62632a",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:30",
+ "report": "idea_3015_shanghai_open_metals_range_acceptance@7b50f570622f.md"
+}

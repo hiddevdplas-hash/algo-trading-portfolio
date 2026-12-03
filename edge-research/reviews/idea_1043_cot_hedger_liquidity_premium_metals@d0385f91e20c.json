@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1043_cot_hedger_liquidity_premium_metals.py",
+ "commit": "d0385f91e20c34e7ef3071cc62c798bee0906aff",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1043-cot-hedger-liquidity-premium-metals.md",
+ "card_commit": "d0385f91e20c34e7ef3071cc62c798bee0906aff",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 13:32",
+ "report": "idea_1043_cot_hedger_liquidity_premium_metals@d0385f91e20c.md"
+}

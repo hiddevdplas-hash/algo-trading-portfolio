@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3014_equal_level_stop_pool_magnet.py",
+ "commit": "533cf034cde2f0c9f701e7fbad4fb0b413aca35d",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3014-equal-level-stop-pool-magnet.md",
+ "card_commit": "533cf034cde2f0c9f701e7fbad4fb0b413aca35d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 21:10",
+ "report": "idea_3014_equal_level_stop_pool_magnet@533cf034cde2.md"
+}

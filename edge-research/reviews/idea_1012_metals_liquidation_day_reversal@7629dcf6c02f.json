@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1012_metals_liquidation_day_reversal.py",
+ "commit": "7629dcf6c02f74fd89b4876dd7e44984739ba1d8",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1012-metals-liquidation-day-reversal.md",
+ "card_commit": "7629dcf6c02f74fd89b4876dd7e44984739ba1d8",
+ "verdict": "FAIL",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:12",
+ "report": "idea_1012_metals_liquidation_day_reversal@7629dcf6c02f.md"
+}

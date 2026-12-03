@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2001_noise_area_intraday_momentum.py",
+ "commit": "6484ad58e14f74fc0c038aede44c2f44b798a5c1",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2001-noise-area-intraday-momentum.md",
+ "card_commit": "d2fc9d448eac8bad85f538e1b8ab15f0021d9535",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 21:44",
+ "report": "idea_2001_noise_area_intraday_momentum@6484ad58e14f.md"
+}

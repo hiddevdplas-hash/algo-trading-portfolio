@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3005_us_prior_value_reentry_balanced_day.py",
+ "commit": "6e42fb4ce6178b9d7a8c7608949191ee18e25f01",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3005-us-prior-value-reentry-balanced-day.md",
+ "card_commit": "5a10ae8203140c83f66e1980d03331ea660d1d0d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:30",
+ "report": "idea_3005_us_prior_value_reentry_balanced_day@6e42fb4ce617.md"
+}

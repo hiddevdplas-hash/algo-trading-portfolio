@@ -65,12 +65,12 @@ def main(argv=None):
     plan = {s["id"]: s for s in json.load(open(os.path.join(REPO, "null", "PLAN.json")))["strategies"]}
     S = json.load(open(os.path.join(REPO, "runs", "null", "state.json")))
     rows = {}
-    for f in sorted(os.listdir(os.path.join(REPO, "ledger"))):
-        if f.endswith(".jsonl"):
-            for line in open(os.path.join(REPO, "ledger", f)):
-                if line.strip():
-                    r = json.loads(line)
-                    rows[r["test_id"]] = r
+    from engine import runner as R
+    for f in R.ledger_files():                       # ledger/ and ledger/null/ (null rows from 2026-11-19 on)
+        for line in open(f):
+            if line.strip():
+                r = json.loads(line)
+                rows[r["test_id"]] = r
     first, end = P.month_ms(P.TH["walk_forward"]["first_test"]), P.month_ms("2024-12", 1)
     days = day_index(first, end)
     zero = np.array([S[i]["screen"]["sharpe_unseen_mid"] for i in S if plan[i]["kind"] == "random"

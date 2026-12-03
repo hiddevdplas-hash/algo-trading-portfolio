@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2000_last_half_hour_index_momentum.py",
+ "commit": "fdbba1f3d163c9de70655f01b5ab43aff047b38d",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2000-last-half-hour-index-momentum.md",
+ "card_commit": "fdbba1f3d163c9de70655f01b5ab43aff047b38d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:31",
+ "report": "idea_2000_last_half_hour_index_momentum@fdbba1f3d163.md"
+}

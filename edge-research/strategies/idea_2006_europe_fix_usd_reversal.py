@@ -8,6 +8,9 @@ Symbols are XXXUSD pairs (EURUSD, GBPUSD): long USD = sell the pair.
 - Weekdays only (Mon-Fri, New York date). Stop: k x Wilder ATR(14) of h1 bars built from the m15 bars (UTC hours fully closed at the
   entry bar's close). No target.
 params (card defaults): legs = "both", k = 3.0.
+Amber V1 (card, 2026-11-19): vix_filter = "on" enters a leg only if the latest VIX close (outside series vix:VIX:close, released
+16:15 New York, strictly before the entry bar's close, at most 100 h old, finite) is >= 18, Krohn et al.'s stated sample median
+(§IV.D, lagged VIX). Exit flags are unchanged. Absent or "off": the base rule, byte-identical; "on" without the series raises.
 Class A flat times, entry blocks, news modes and caps are applied by the engine, not here.
 """
 from datetime import datetime, timezone
@@ -21,6 +24,9 @@ _POST_IN, _POST_OUT = 11 * 60, 16 * 60 + 30
 _ATR_N = 14
 _HOUR = 3_600_000
 _DAY = 86_400_000
+_S_VIX = "vix:VIX:close"
+_VIX_MEDIAN = 18.0                      # Krohn, Mueller, Whelan (2021) §IV.D: "the VIX is at its sample median level of 18%"
+_VIX_MAX_AGE = 100 * _HOUR
 
 
 def _local_ms(ms, tzname):
@@ -73,6 +79,17 @@ def intents(bars, params, ctx):
     live = (bars["open_ms"] >= ctx["first_ms"]) & weekday
     atr = _h1_atr_at(bars)
     ok = live & ~np.isnan(atr)
+    vf = str(params.get("vix_filter", "off")).strip().lower()
+    if vf not in ("off", "on"):
+        raise ValueError(f"IDEA-2006: vix_filter must be 'off' or 'on', not {vf!r}")
+    if vf == "on":
+        ser = (ctx.get("series") or {}).get(_S_VIX)
+        if ser is None:
+            raise ValueError(f"IDEA-2006 vix_filter = on needs the outside series {_S_VIX}")
+        v = np.asarray(ser["value"], float)
+        rel = np.asarray(ser["release_ms"], np.int64)
+        age = np.asarray(ser["age_ms"], np.int64)
+        ok = ok & (rel >= 0) & (age >= 0) & (age <= _VIX_MAX_AGE) & np.isfinite(v) & (v >= _VIX_MEDIAN)
     if legs in ("pre", "both"):
         e = ok & (mod == _PRE_IN)
         side[e] = -1

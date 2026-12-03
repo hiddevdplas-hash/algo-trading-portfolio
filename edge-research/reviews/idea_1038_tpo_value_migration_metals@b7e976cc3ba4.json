@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1038_tpo_value_migration_metals.py",
+ "commit": "b7e976cc3ba4cd0febb71aed4bd0e4bb375b6bae",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1038-tpo-value-migration-metals.md",
+ "card_commit": "b7e976cc3ba4cd0febb71aed4bd0e4bb375b6bae",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 07:30",
+ "report": "idea_1038_tpo_value_migration_metals@b7e976cc3ba4.md"
+}

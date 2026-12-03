@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1034_one_currency_flow_reversal_index.py",
+ "commit": "b61fd6f1d96119536e5acf0475b2e783c2c0402d",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1034-one-currency-flow-reversal-index.md",
+ "card_commit": "b61fd6f1d96119536e5acf0475b2e783c2c0402d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 19:45",
+ "report": "idea_1034_one_currency_flow_reversal_index@b61fd6f1d961.md"
+}

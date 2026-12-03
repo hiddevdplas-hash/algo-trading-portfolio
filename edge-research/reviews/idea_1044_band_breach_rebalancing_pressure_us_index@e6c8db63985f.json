@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1044_band_breach_rebalancing_pressure_us_index.py",
+ "commit": "e6c8db63985f369b00e420c938537be17903f533",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1044-band-breach-rebalancing-pressure-us-index.md",
+ "card_commit": "e6c8db63985f369b00e420c938537be17903f533",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-21 19:29",
+ "report": "idea_1044_band_breach_rebalancing_pressure_us_index@e6c8db63985f.md"
+}

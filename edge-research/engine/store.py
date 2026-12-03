@@ -27,7 +27,10 @@ from datetime import datetime, timezone
 import numpy as np
 import zstandard as zstd
 
-STORE_ROOT = os.path.expanduser("~/Projects/Algo Trading/data/ic-research-2014-2024")
+from engine import locked as _LK                          # noqa: E402  (the locked run mode: off in every research process)
+
+RESEARCH_STORE_ROOT = os.path.expanduser("~/Projects/Algo Trading/data/ic-research-2014-2024")
+STORE_ROOT = _LK.path("store") if _LK.active() else RESEARCH_STORE_ROOT
 RAW_ROOT = os.path.expanduser("~/cAlgo/Exports/fastbt-ic-tick")
 RESEARCH_START_MS = int(datetime(2014, 11, 1, tzinfo=timezone.utc).timestamp() * 1000)
 CUTOFF_MS = int(datetime(2025, 1, 1, tzinfo=timezone.utc).timestamp() * 1000)   # first ms of the locked period
@@ -184,8 +187,16 @@ def convert_bars(folder, out_dir, digits, cutoff_ms=CUTOFF_MS, level=ZLEVEL):
 
 
 def convert_symbol(folder, store_root=STORE_ROOT, start_ms=RESEARCH_START_MS, cutoff_ms=CUTOFF_MS,
-                   chunksize=10_000_000, level=ZLEVEL, max_months=None, log=print):
-    """Convert one export folder. Returns a dict of measurements (sizes, times, counts per month)."""
+                   chunksize=10_000_000, level=ZLEVEL, max_months=None, log=print, basket_id=None, token=None):
+    """Convert one export folder. Returns a dict of measurements (sizes, times, counts per month).
+    A cutoff after 2024-12-31 (the gatekeeper's locked store, built at an open) is refused unless basket_id and token pass the
+    opening guard (engine.locked.opening_guard) and the output root lies outside the repo and the research store."""
+    if cutoff_ms > CUTOFF_MS:
+        _LK.opening_guard(basket_id, token)
+        root = os.path.realpath(store_root)
+        for parent in (_LK.REPO, RESEARCH_STORE_ROOT):
+            if os.path.commonpath([os.path.realpath(parent), root]) == os.path.realpath(parent):
+                raise ValueError("convert_symbol: data after 2024 is written only outside the repo and the research store")
     import pandas as pd
     folder = os.path.expanduser(folder)
     meta = json.load(open(os.path.join(folder, "meta.json"), encoding="utf-8-sig"))

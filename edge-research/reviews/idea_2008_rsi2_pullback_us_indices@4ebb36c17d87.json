@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2008_rsi2_pullback_us_indices.py",
+ "commit": "4ebb36c17d87fa6f68eb806468980ccf21c54891",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2008-rsi2-pullback-us-indices.md",
+ "card_commit": "4ebb36c17d87fa6f68eb806468980ccf21c54891",
+ "verdict": "FAIL",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:14",
+ "report": "idea_2008_rsi2_pullback_us_indices@4ebb36c17d87.md"
+}

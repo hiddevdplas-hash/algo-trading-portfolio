@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1029_uk100_gbp_translation_lag.py",
+ "commit": "8b4555e3a072c9b7ef13505f8f3b02f724ac984f",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1029-uk100-gbp-translation-lag.md",
+ "card_commit": "8b4555e3a072c9b7ef13505f8f3b02f724ac984f",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 16:28",
+ "report": "idea_1029_uk100_gbp_translation_lag@8b4555e3a072.md"
+}

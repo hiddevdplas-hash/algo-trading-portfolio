@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1023_oil_weekly_inventory_overreaction_fade.py",
+ "commit": "09296350e34f664bef5863a0b90031c21e7daed6",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1023-oil-weekly-inventory-overreaction-fade.md",
+ "card_commit": "09296350e34f664bef5863a0b90031c21e7daed6",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:35",
+ "report": "idea_1023_oil_weekly_inventory_overreaction_fade@09296350e34f.md"
+}

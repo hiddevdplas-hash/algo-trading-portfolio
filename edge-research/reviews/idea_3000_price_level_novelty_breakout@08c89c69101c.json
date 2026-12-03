@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3000_price_level_novelty_breakout.py",
+ "commit": "08c89c69101cf28d445e23b2be3b36cb8c85d863",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3000-price-level-novelty-breakout.md",
+ "card_commit": "08c89c69101cf28d445e23b2be3b36cb8c85d863",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:14",
+ "report": "idea_3000_price_level_novelty_breakout@08c89c69101c.md"
+}

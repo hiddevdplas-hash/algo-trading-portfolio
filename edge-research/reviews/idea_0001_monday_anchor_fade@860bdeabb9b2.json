@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_0001_monday_anchor_fade.py",
+ "commit": "860bdeabb9b2983f1516ca0949a52f234a20c5bb",
+ "deps": {},
+ "card": "ideas/cards/IDEA-0001-weekly-vwap-monday-drift.md",
+ "card_commit": "860bdeabb9b2983f1516ca0949a52f234a20c5bb",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 23:17",
+ "report": "idea_0001_monday_anchor_fade@860bdeabb9b2.md"
+}

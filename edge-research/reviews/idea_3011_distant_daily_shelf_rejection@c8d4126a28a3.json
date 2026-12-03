@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3011_distant_daily_shelf_rejection.py",
+ "commit": "c8d4126a28a34f8d0115b5a5787d00b28a33388d",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3011-distant-daily-shelf-rejection.md",
+ "card_commit": "c8d4126a28a34f8d0115b5a5787d00b28a33388d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:32",
+ "report": "idea_3011_distant_daily_shelf_rejection@c8d4126a28a3.md"
+}

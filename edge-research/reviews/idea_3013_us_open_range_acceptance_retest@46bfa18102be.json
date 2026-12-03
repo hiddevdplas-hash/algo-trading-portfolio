@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3013_us_open_range_acceptance_retest.py",
+ "commit": "46bfa18102beaad9f655207d29ead6e58a484856",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3013-us-open-range-acceptance-retest.md",
+ "card_commit": "46bfa18102beaad9f655207d29ead6e58a484856",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:31",
+ "report": "idea_3013_us_open_range_acceptance_retest@46bfa18102be.md"
+}

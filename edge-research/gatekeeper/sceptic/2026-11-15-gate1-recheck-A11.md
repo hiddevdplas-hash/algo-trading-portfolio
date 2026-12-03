@@ -4,7 +4,7 @@ VERDICT: PASS WITH CONDITIONS
 
 I reviewed at HEAD `6fa4993` (engine `041e0e5a8990`). The ledger has 12,849 rows: 0 real and 162 new null-lane rows. Every row's period is 2014-11 → 2024-12. I read nothing after 2024 and ran nothing that writes the ledger.
 
-**Numbers I recomputed** (scripts: `<scratchpad>/a11chk.py` and `a11chk2.py`; I rebuilt each zone from the trade files):
+**Numbers I recomputed** (scripts: `<scratchpad>` and `a11chk2.py`; I rebuilt each zone from the trade files):
 - **Zones:** match `runs/null/state.json` on all 1,200 strategies, 0 mismatches.
 - **Random amber 5.0%:** 50 of 1,000. 48 come through the before-costs t-route and 2 through the after-costs slice route.
 - **Engine owner's figures confirmed:**
@@ -110,4 +110,4 @@ On 1013, hold it out of the batch, mark it yes, or have the user decide it by ad
 - the null re-derivation bookkeeping: 162 rows, re-attached without being run twice;
 - the A11 thresholds are frozen with their sources recorded.
 
-Files: `<project>/Edge Research/DESIGN.md` (A11 at lines 699+), `<project>/Edge Research/engine/pipeline.py`, `<project>/Edge Research/engine/ideas.py`, `<project>/Edge Research/gatekeeper/open_locked.py`, `<project>/Edge Research/null/REPORT.json`, `<project>/Edge Research/null/COST-NEUTRAL.json`, `<project>/Edge Research/ideas/cards/IDEA-1013-eu-index-us-open-repricing-into-close.md`, `<project>/Edge Research/ideas/cards/IDEA-1005-friday-weekend-derisking-oil.md`, `<project>/Edge Research/ideas/cards/IDEA-1014-oil-cta-breakout-flow.md`.
+Files: `<repo>/DESIGN.md` (A11 at lines 699+), `<repo>/engine/pipeline.py`, `<repo>/engine/ideas.py`, `<repo>/gatekeeper/open_locked.py`, `<repo>/null/REPORT.json`, `<repo>/null/COST-NEUTRAL.json`, `<repo>/ideas/cards/IDEA-1013-eu-index-us-open-repricing-into-close.md`, `<repo>/ideas/cards/IDEA-1005-friday-weekend-derisking-oil.md`, `<repo>/ideas/cards/IDEA-1014-oil-cta-breakout-flow.md`.

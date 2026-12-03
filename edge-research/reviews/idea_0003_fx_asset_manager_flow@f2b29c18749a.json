@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_0003_fx_asset_manager_flow.py",
+ "commit": "f2b29c18749a105f789eda99c512be683f7eb935",
+ "deps": {},
+ "card": "ideas/cards/IDEA-0003-fx-asset-manager-flow.md",
+ "card_commit": "f2b29c18749a105f789eda99c512be683f7eb935",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-12-03 14:08",
+ "report": "idea_0003_fx_asset_manager_flow@f2b29c18749a.md"
+}

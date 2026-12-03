@@ -1,0 +1,2506 @@
+{
+ "summary": {
+  "pages": 9,
+  "comparisons": 45,
+  "parsed_and_checked": 45,
+  "point_in_time_comparisons": 45,
+  "point_in_time_markets": [
+   "090741",
+   "096742",
+   "097741",
+   "099741",
+   "232741"
+  ],
+  "with_any_difference": 0,
+  "max_rel_diff_per_field": {
+   "Asset_Mgr_Positions_Long_All": 0.0,
+   "Asset_Mgr_Positions_Short_All": 0.0,
+   "Open_Interest_All": 0.0
+  },
+  "fields": [
+   "Asset_Mgr_Positions_Long_All",
+   "Asset_Mgr_Positions_Short_All",
+   "Open_Interest_All"
+  ],
+  "rule": "A30 item 4: usable if >= 30 point-in-time market-week comparisons across >= 4 of the 5 markets",
+  "verdict": "usable",
+  "bound": 0.0
+ },
+ "rows": [
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2018-06-05",
+   "page_asof": "2018-06-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2018/futures/financial_lf060518.htm",
+   "http": "200",
+   "last_modified": "Fri, 15 Jun 2018 19:21:38 GMT",
+   "release_utc": "2018-06-08 19:30",
+   "lm_minus_release_days": 6.994,
+   "point_in_time": true,
+   "page_positions_line": [
+    87429,
+    214080,
+    25704,
+    254374,
+    110809,
+    36534,
+    67518,
+    100985,
+    12779,
+    20317,
+    9130,
+    2185,
+    69447,
+    64081
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    254374,
+    110809,
+    576287
+   ],
+   "history_values": [
+    254374.0,
+    110809.0,
+    576287.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2018-06-05",
+   "page_asof": "2018-06-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2018/futures/financial_lf060518.htm",
+   "http": "200",
+   "last_modified": "Fri, 15 Jun 2018 19:21:38 GMT",
+   "release_utc": "2018-06-08 19:30",
+   "lm_minus_release_days": 6.994,
+   "point_in_time": true,
+   "page_positions_line": [
+    71354,
+    37313,
+    25405,
+    35219,
+    72327,
+    3958,
+    63987,
+    41822,
+    11713,
+    2283,
+    10237,
+    125,
+    25365,
+    36509
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    35219,
+    72327,
+    239409
+   ],
+   "history_values": [
+    35219.0,
+    72327.0,
+    239409.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2018-06-05",
+   "page_asof": "2018-06-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2018/futures/financial_lf060518.htm",
+   "http": "200",
+   "last_modified": "Fri, 15 Jun 2018 19:21:38 GMT",
+   "release_utc": "2018-06-08 19:30",
+   "lm_minus_release_days": 6.994,
+   "point_in_time": true,
+   "page_positions_line": [
+    83456,
+    14106,
+    1859,
+    4644,
+    41496,
+    1736,
+    29086,
+    46035,
+    2829,
+    1787,
+    942,
+    68,
+    18407,
+    34801
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    4644,
+    41496,
+    143872
+   ],
+   "history_values": [
+    4644.0,
+    41496.0,
+    143872.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2018-06-05",
+   "page_asof": "2018-06-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2018/futures/financial_lf060518.htm",
+   "http": "200",
+   "last_modified": "Fri, 15 Jun 2018 19:21:38 GMT",
+   "release_utc": "2018-06-08 19:30",
+   "lm_minus_release_days": 6.994,
+   "point_in_time": true,
+   "page_positions_line": [
+    28503,
+    29974,
+    3980,
+    30421,
+    28759,
+    5935,
+    42295,
+    37643,
+    6418,
+    2446,
+    979,
+    43,
+    26407,
+    32717
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    30421,
+    28759,
+    146448
+   ],
+   "history_values": [
+    30421.0,
+    28759.0,
+    146448.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2018-06-05",
+   "page_asof": "2018-06-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2018/futures/financial_lf060518.htm",
+   "http": "200",
+   "last_modified": "Fri, 15 Jun 2018 19:21:38 GMT",
+   "release_utc": "2018-06-08 19:30",
+   "lm_minus_release_days": 6.994,
+   "point_in_time": true,
+   "page_positions_line": [
+    23734,
+    11496,
+    34605,
+    31156,
+    23487,
+    2848,
+    21355,
+    45333,
+    6291,
+    10184,
+    1791,
+    465,
+    27679,
+    32001
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    31156,
+    23487,
+    158317
+   ],
+   "history_values": [
+    31156.0,
+    23487.0,
+    158317.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2019-02-05",
+   "page_asof": "2019-02-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf020519.htm",
+   "http": "200",
+   "last_modified": "Fri, 22 Feb 2019 20:22:58 GMT",
+   "release_utc": "2019-02-22 20:30",
+   "lm_minus_release_days": -0.005,
+   "point_in_time": true,
+   "page_positions_line": [
+    34935,
+    144723,
+    4679,
+    312234,
+    157738,
+    24075,
+    30090,
+    107043,
+    10211,
+    18252,
+    18672,
+    251,
+    89141,
+    56476
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    312234,
+    157738,
+    523868
+   ],
+   "history_values": [
+    312234.0,
+    157738.0,
+    523868.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2019-02-05",
+   "page_asof": "2019-02-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf020519.htm",
+   "http": "200",
+   "last_modified": "Fri, 22 Feb 2019 20:22:58 GMT",
+   "release_utc": "2019-02-22 20:30",
+   "lm_minus_release_days": -0.005,
+   "point_in_time": true,
+   "page_positions_line": [
+    62349,
+    28086,
+    4170,
+    51168,
+    67529,
+    4491,
+    33590,
+    44609,
+    6306,
+    10483,
+    8695,
+    45,
+    24014,
+    32685
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    51168,
+    67529,
+    196616
+   ],
+   "history_values": [
+    51168.0,
+    67529.0,
+    196616.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2019-02-05",
+   "page_asof": "2019-02-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf020519.htm",
+   "http": "200",
+   "last_modified": "Fri, 22 Feb 2019 20:22:58 GMT",
+   "release_utc": "2019-02-22 20:30",
+   "lm_minus_release_days": -0.005,
+   "point_in_time": true,
+   "page_positions_line": [
+    43290,
+    12882,
+    1200,
+    21296,
+    30069,
+    2454,
+    19489,
+    34532,
+    4326,
+    3894,
+    4110,
+    38,
+    24603,
+    30979
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    21296,
+    30069,
+    120590
+   ],
+   "history_values": [
+    21296.0,
+    30069.0,
+    120590.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2019-02-05",
+   "page_asof": "2019-02-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf020519.htm",
+   "http": "200",
+   "last_modified": "Fri, 22 Feb 2019 20:22:58 GMT",
+   "release_utc": "2019-02-22 20:30",
+   "lm_minus_release_days": -0.005,
+   "point_in_time": true,
+   "page_positions_line": [
+    71877,
+    92943,
+    4648,
+    36295,
+    20496,
+    11030,
+    23184,
+    25227,
+    6599,
+    11564,
+    2741,
+    46,
+    27546,
+    29059
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    36295,
+    20496,
+    192789
+   ],
+   "history_values": [
+    36295.0,
+    20496.0,
+    192789.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2019-02-05",
+   "page_asof": "2019-02-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf020519.htm",
+   "http": "200",
+   "last_modified": "Fri, 22 Feb 2019 20:22:58 GMT",
+   "release_utc": "2019-02-22 20:30",
+   "lm_minus_release_days": -0.005,
+   "point_in_time": true,
+   "page_positions_line": [
+    41055,
+    4384,
+    1011,
+    31684,
+    28723,
+    7576,
+    12605,
+    59979,
+    6880,
+    14143,
+    862,
+    10,
+    26574,
+    32113
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    31684,
+    28723,
+    141538
+   ],
+   "history_values": [
+    31684.0,
+    28723.0,
+    141538.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2019-10-01",
+   "page_asof": "2019-10-01",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf100119.htm",
+   "http": "200",
+   "last_modified": "Fri, 04 Oct 2019 19:28:50 GMT",
+   "release_utc": "2019-10-04 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    36143,
+    88334,
+    1816,
+    287328,
+    182172,
+    32203,
+    44921,
+    134406,
+    4531,
+    22766,
+    11550,
+    207,
+    82019,
+    56715
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    287328,
+    182172,
+    511934
+   ],
+   "history_values": [
+    287328.0,
+    182172.0,
+    511934.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2019-10-01",
+   "page_asof": "2019-10-01",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf100119.htm",
+   "http": "200",
+   "last_modified": "Fri, 04 Oct 2019 19:28:50 GMT",
+   "release_utc": "2019-10-04 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    131115,
+    7273,
+    714,
+    42319,
+    120138,
+    5142,
+    30165,
+    49388,
+    5475,
+    525,
+    9521,
+    0,
+    22937,
+    40741
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    42319,
+    120138,
+    238392
+   ],
+   "history_values": [
+    42319.0,
+    120138.0,
+    238392.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2019-10-01",
+   "page_asof": "2019-10-01",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf100119.htm",
+   "http": "200",
+   "last_modified": "Fri, 04 Oct 2019 19:28:50 GMT",
+   "release_utc": "2019-10-04 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    80288,
+    2900,
+    192,
+    11809,
+    66628,
+    3740,
+    44399,
+    55129,
+    1813,
+    200,
+    2702,
+    0,
+    29499,
+    38836
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    11809,
+    66628,
+    171940
+   ],
+   "history_values": [
+    11809.0,
+    66628.0,
+    171940.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2019-10-01",
+   "page_asof": "2019-10-01",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf100119.htm",
+   "http": "200",
+   "last_modified": "Fri, 04 Oct 2019 19:28:50 GMT",
+   "release_utc": "2019-10-04 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    17567,
+    37150,
+    2044,
+    30655,
+    46484,
+    9378,
+    51886,
+    28339,
+    3253,
+    5957,
+    808,
+    0,
+    31120,
+    24404
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    30655,
+    46484,
+    151860
+   ],
+   "history_values": [
+    30655.0,
+    46484.0,
+    151860.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2019-10-01",
+   "page_asof": "2019-10-01",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf100119.htm",
+   "http": "200",
+   "last_modified": "Fri, 04 Oct 2019 19:28:50 GMT",
+   "release_utc": "2019-10-04 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    5131,
+    41933,
+    712,
+    39645,
+    18654,
+    4698,
+    32474,
+    35667,
+    1841,
+    13946,
+    2071,
+    20,
+    32470,
+    25341
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    39645,
+    18654,
+    130937
+   ],
+   "history_values": [
+    39645.0,
+    18654.0,
+    130937.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2020-06-02",
+   "page_asof": "2020-06-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/financial_lf060220.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Jun 2020 19:28:35 GMT",
+   "release_utc": "2020-06-05 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    36698,
+    304195,
+    12420,
+    332769,
+    98620,
+    22164,
+    52066,
+    83119,
+    6954,
+    33830,
+    5387,
+    5129,
+    81354,
+    45396
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    332769,
+    98620,
+    583384
+   ],
+   "history_values": [
+    332769.0,
+    98620.0,
+    583384.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2020-06-02",
+   "page_asof": "2020-06-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/financial_lf060220.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Jun 2020 19:28:35 GMT",
+   "release_utc": "2020-06-05 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    75882,
+    8721,
+    1863,
+    46499,
+    79870,
+    4529,
+    32685,
+    53148,
+    5985,
+    2600,
+    7568,
+    0,
+    20095,
+    28454
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    46499,
+    79870,
+    190138
+   ],
+   "history_values": [
+    46499.0,
+    79870.0,
+    190138.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2020-06-02",
+   "page_asof": "2020-06-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/financial_lf060220.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Jun 2020 19:28:35 GMT",
+   "release_utc": "2020-06-05 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    58688,
+    20915,
+    336,
+    28510,
+    35166,
+    3379,
+    23176,
+    44451,
+    1181,
+    4149,
+    930,
+    0,
+    15959,
+    29020
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    28510,
+    35166,
+    135378
+   ],
+   "history_values": [
+    28510.0,
+    35166.0,
+    135378.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2020-06-02",
+   "page_asof": "2020-06-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/financial_lf060220.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Jun 2020 19:28:35 GMT",
+   "release_utc": "2020-06-05 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    10315,
+    67947,
+    4117,
+    56842,
+    17480,
+    8085,
+    41929,
+    31779,
+    3494,
+    12680,
+    469,
+    0,
+    21281,
+    25372
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    56842,
+    17480,
+    158743
+   ],
+   "history_values": [
+    56842.0,
+    17480.0,
+    158743.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2020-06-02",
+   "page_asof": "2020-06-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/financial_lf060220.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Jun 2020 19:28:35 GMT",
+   "release_utc": "2020-06-05 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    29792,
+    15991,
+    991,
+    37084,
+    22017,
+    3701,
+    11706,
+    50016,
+    5711,
+    10587,
+    2043,
+    358,
+    28546,
+    27648
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    37084,
+    22017,
+    128476
+   ],
+   "history_values": [
+    37084.0,
+    22017.0,
+    128476.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2021-02-02",
+   "page_asof": "2021-02-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf020221.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Feb 2021 20:28:41 GMT",
+   "release_utc": "2021-02-05 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    34702,
+    476340,
+    10125,
+    381415,
+    54720,
+    24888,
+    73530,
+    51409,
+    6462,
+    44909,
+    3892,
+    4251,
+    95238,
+    43433
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    381415,
+    54720,
+    675520
+   ],
+   "history_values": [
+    381415.0,
+    54720.0,
+    675520.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2021-02-02",
+   "page_asof": "2021-02-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf020221.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Feb 2021 20:28:41 GMT",
+   "release_utc": "2021-02-05 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    17955,
+    29994,
+    1551,
+    56613,
+    51696,
+    6512,
+    39479,
+    37839,
+    1146,
+    3042,
+    6467,
+    0,
+    34802,
+    25895
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    56613,
+    51696,
+    161100
+   ],
+   "history_values": [
+    56613.0,
+    51696.0,
+    161100.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2021-02-02",
+   "page_asof": "2021-02-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf020221.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Feb 2021 20:28:41 GMT",
+   "release_utc": "2021-02-05 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    3469,
+    49182,
+    1012,
+    53173,
+    51065,
+    1993,
+    45517,
+    20524,
+    1007,
+    1226,
+    0,
+    0,
+    35247,
+    17861
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    53173,
+    51065,
+    142644
+   ],
+   "history_values": [
+    53173.0,
+    51065.0,
+    142644.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2021-02-02",
+   "page_asof": "2021-02-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf020221.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Feb 2021 20:28:41 GMT",
+   "release_utc": "2021-02-05 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    9172,
+    119013,
+    129,
+    95603,
+    11676,
+    6989,
+    38181,
+    27924,
+    697,
+    14972,
+    566,
+    0,
+    25205,
+    23954
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    95603,
+    11676,
+    190948
+   ],
+   "history_values": [
+    95603.0,
+    11676.0,
+    190948.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2021-02-02",
+   "page_asof": "2021-02-02",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf020221.htm",
+   "http": "200",
+   "last_modified": "Fri, 05 Feb 2021 20:28:41 GMT",
+   "release_utc": "2021-02-05 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    3084,
+    80729,
+    23,
+    55128,
+    25512,
+    5277,
+    31846,
+    23689,
+    5050,
+    16710,
+    0,
+    892,
+    40145,
+    16983
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    55128,
+    25512,
+    158155
+   ],
+   "history_values": [
+    55128.0,
+    25512.0,
+    158155.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2021-10-05",
+   "page_asof": "2021-10-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf100521.htm",
+   "http": "200",
+   "last_modified": "Fri, 08 Oct 2021 19:28:47 GMT",
+   "release_utc": "2021-10-08 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    44500,
+    318567,
+    1991,
+    417831,
+    143470,
+    25140,
+    51655,
+    123129,
+    9558,
+    46604,
+    6245,
+    5748,
+    90564,
+    59743
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    417831,
+    143470,
+    693591
+   ],
+   "history_values": [
+    417831.0,
+    143470.0,
+    693591.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2021-10-05",
+   "page_asof": "2021-10-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf100521.htm",
+   "http": "200",
+   "last_modified": "Fri, 08 Oct 2021 19:28:47 GMT",
+   "release_utc": "2021-10-08 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    60789,
+    22774,
+    853,
+    40331,
+    85245,
+    3586,
+    45195,
+    30675,
+    2749,
+    3154,
+    5117,
+    0,
+    25681,
+    31339
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    40331,
+    85245,
+    182338
+   ],
+   "history_values": [
+    40331.0,
+    85245.0,
+    182338.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2021-10-05",
+   "page_asof": "2021-10-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf100521.htm",
+   "http": "200",
+   "last_modified": "Fri, 08 Oct 2021 19:28:47 GMT",
+   "release_utc": "2021-10-08 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    111930,
+    3479,
+    164,
+    41948,
+    92529,
+    4748,
+    11981,
+    48306,
+    1491,
+    1455,
+    4286,
+    500,
+    14474,
+    33188
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    41948,
+    92529,
+    188691
+   ],
+   "history_values": [
+    41948.0,
+    92529.0,
+    188691.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2021-10-05",
+   "page_asof": "2021-10-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf100521.htm",
+   "http": "200",
+   "last_modified": "Fri, 08 Oct 2021 19:28:47 GMT",
+   "release_utc": "2021-10-08 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    123644,
+    19325,
+    58,
+    46780,
+    93966,
+    5621,
+    29347,
+    66177,
+    1323,
+    1200,
+    734,
+    0,
+    18406,
+    39175
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    46780,
+    93966,
+    226379
+   ],
+   "history_values": [
+    46780.0,
+    93966.0,
+    226379.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2021-10-05",
+   "page_asof": "2021-10-05",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf100521.htm",
+   "http": "200",
+   "last_modified": "Fri, 08 Oct 2021 19:28:47 GMT",
+   "release_utc": "2021-10-08 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    10406,
+    18554,
+    409,
+    35171,
+    29927,
+    6459,
+    17296,
+    35287,
+    1871,
+    12938,
+    3454,
+    979,
+    34639,
+    23228
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    35171,
+    29927,
+    120168
+   ],
+   "history_values": [
+    35171.0,
+    29927.0,
+    120168.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2022-06-07",
+   "page_asof": "2022-06-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2022/futures/financial_lf060722.htm",
+   "http": "200",
+   "last_modified": "Fri, 10 Jun 2022 19:28:10 GMT",
+   "release_utc": "2022-06-10 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    28061,
+    340286,
+    9987,
+    404081,
+    156715,
+    30760,
+    79551,
+    77302,
+    40658,
+    41266,
+    16302,
+    5325,
+    90978,
+    53332
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    404081,
+    156715,
+    730667
+   ],
+   "history_values": [
+    404081.0,
+    156715.0,
+    730667.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2022-06-07",
+   "page_asof": "2022-06-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2022/futures/financial_lf060722.htm",
+   "http": "200",
+   "last_modified": "Fri, 10 Jun 2022 19:28:10 GMT",
+   "release_utc": "2022-06-10 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    119186,
+    34001,
+    6106,
+    34806,
+    116241,
+    4424,
+    59013,
+    47500,
+    11420,
+    2066,
+    7674,
+    0,
+    21602,
+    31257
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    34806,
+    116241,
+    258623
+   ],
+   "history_values": [
+    34806.0,
+    116241.0,
+    258623.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2022-06-07",
+   "page_asof": "2022-06-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2022/futures/financial_lf060722.htm",
+   "http": "200",
+   "last_modified": "Fri, 10 Jun 2022 19:28:10 GMT",
+   "release_utc": "2022-06-10 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    42518,
+    4474,
+    9873,
+    53463,
+    73959,
+    4922,
+    20716,
+    39694,
+    9786,
+    947,
+    0,
+    0,
+    24197,
+    23714
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    53463,
+    73959,
+    166422
+   ],
+   "history_values": [
+    53463.0,
+    73959.0,
+    166422.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2022-06-07",
+   "page_asof": "2022-06-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2022/futures/financial_lf060722.htm",
+   "http": "200",
+   "last_modified": "Fri, 10 Jun 2022 19:28:10 GMT",
+   "release_utc": "2022-06-10 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    156839,
+    9616,
+    8977,
+    38990,
+    112252,
+    4989,
+    24172,
+    79865,
+    8031,
+    830,
+    1635,
+    0,
+    23226,
+    40689
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    38990,
+    112252,
+    266054
+   ],
+   "history_values": [
+    38990.0,
+    112252.0,
+    266054.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2022-06-07",
+   "page_asof": "2022-06-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2022/futures/financial_lf060722.htm",
+   "http": "200",
+   "last_modified": "Fri, 10 Jun 2022 19:28:10 GMT",
+   "release_utc": "2022-06-10 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    1657,
+    53198,
+    18491,
+    50489,
+    11759,
+    5486,
+    21777,
+    43052,
+    11587,
+    20407,
+    784,
+    16,
+    37463,
+    23000
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    50489,
+    11759,
+    167373
+   ],
+   "history_values": [
+    50489.0,
+    11759.0,
+    167373.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2023-02-07",
+   "page_asof": "2023-02-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf020723.htm",
+   "http": "200",
+   "last_modified": "Fri, 03 Mar 2023 20:28:53 GMT",
+   "release_utc": "2023-03-03 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    40285,
+    538639,
+    9159,
+    489504,
+    78631,
+    18279,
+    73795,
+    58220,
+    16176,
+    38614,
+    13416,
+    4973,
+    90502,
+    43794
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    489504,
+    78631,
+    781287
+   ],
+   "history_values": [
+    489504.0,
+    78631.0,
+    781287.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2023-02-07",
+   "page_asof": "2023-02-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf020723.htm",
+   "http": "200",
+   "last_modified": "Fri, 03 Mar 2023 20:28:53 GMT",
+   "release_utc": "2023-03-03 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    63174,
+    33123,
+    433,
+    31993,
+    71442,
+    4835,
+    74244,
+    45540,
+    7440,
+    1387,
+    3468,
+    0,
+    20214,
+    37439
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    31993,
+    71442,
+    203720
+   ],
+   "history_values": [
+    31993.0,
+    71442.0,
+    203720.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2023-02-07",
+   "page_asof": "2023-02-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf020723.htm",
+   "http": "200",
+   "last_modified": "Fri, 03 Mar 2023 20:28:53 GMT",
+   "release_utc": "2023-03-03 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    19190,
+    14115,
+    53,
+    59488,
+    60035,
+    1094,
+    13007,
+    25253,
+    4214,
+    2354,
+    0,
+    0,
+    24606,
+    19242
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    59488,
+    60035,
+    124006
+   ],
+   "history_values": [
+    59488.0,
+    60035.0,
+    124006.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2023-02-07",
+   "page_asof": "2023-02-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf020723.htm",
+   "http": "200",
+   "last_modified": "Fri, 03 Mar 2023 20:28:53 GMT",
+   "release_utc": "2023-03-03 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    34473,
+    32675,
+    14824,
+    66337,
+    47162,
+    3317,
+    13576,
+    31302,
+    1869,
+    1502,
+    492,
+    0,
+    28171,
+    32428
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    66337,
+    47162,
+    164069
+   ],
+   "history_values": [
+    66337.0,
+    47162.0,
+    164069.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2023-02-07",
+   "page_asof": "2023-02-07",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf020723.htm",
+   "http": "200",
+   "last_modified": "Fri, 03 Mar 2023 20:28:53 GMT",
+   "release_utc": "2023-03-03 20:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    45624,
+    3439,
+    684,
+    24181,
+    65628,
+    5214,
+    25887,
+    37042,
+    4060,
+    11062,
+    1790,
+    11,
+    32898,
+    31753
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    24181,
+    65628,
+    149621
+   ],
+   "history_values": [
+    24181.0,
+    65628.0,
+    149621.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Euro FX",
+   "code": "099741",
+   "asof": "2023-10-03",
+   "page_asof": "2023-10-03",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf100323.htm",
+   "http": "200",
+   "last_modified": "Fri, 06 Oct 2023 19:28:17 GMT",
+   "release_utc": "2023-10-06 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    16667,
+    384966,
+    1838,
+    439608,
+    132872,
+    23344,
+    82368,
+    69165,
+    19194,
+    32155,
+    9604,
+    4827,
+    82432,
+    56623
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    439608,
+    132872,
+    702433
+   ],
+   "history_values": [
+    439608.0,
+    132872.0,
+    702433.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "British pound",
+   "code": "096742",
+   "asof": "2023-10-03",
+   "page_asof": "2023-10-03",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf100323.htm",
+   "http": "200",
+   "last_modified": "Fri, 06 Oct 2023 19:28:17 GMT",
+   "release_utc": "2023-10-06 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    68310,
+    22847,
+    4564,
+    41168,
+    121730,
+    3224,
+    90486,
+    40916,
+    8615,
+    0,
+    3606,
+    0,
+    24678,
+    35543
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    41168,
+    121730,
+    241045
+   ],
+   "history_values": [
+    41168.0,
+    121730.0,
+    241045.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Australian dollar",
+   "code": "232741",
+   "asof": "2023-10-03",
+   "page_asof": "2023-10-03",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf100323.htm",
+   "http": "200",
+   "last_modified": "Fri, 06 Oct 2023 19:28:17 GMT",
+   "release_utc": "2023-10-06 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    110880,
+    2056,
+    0,
+    35531,
+    117596,
+    4262,
+    32625,
+    46506,
+    1391,
+    2403,
+    2,
+    0,
+    20690,
+    35969
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    35531,
+    117596,
+    207782
+   ],
+   "history_values": [
+    35531.0,
+    117596.0,
+    207782.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Japanese yen",
+   "code": "097741",
+   "asof": "2023-10-03",
+   "page_asof": "2023-10-03",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf100323.htm",
+   "http": "200",
+   "last_modified": "Fri, 06 Oct 2023 19:28:17 GMT",
+   "release_utc": "2023-10-06 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    89363,
+    10770,
+    729,
+    73374,
+    112561,
+    3442,
+    61438,
+    103308,
+    8100,
+    8492,
+    2147,
+    0,
+    37744,
+    41625
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    73374,
+    112561,
+    282682
+   ],
+   "history_values": [
+    73374.0,
+    112561.0,
+    282682.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  },
+  {
+   "market": "Canadian dollar",
+   "code": "090741",
+   "asof": "2023-10-03",
+   "page_asof": "2023-10-03",
+   "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf100323.htm",
+   "http": "200",
+   "last_modified": "Fri, 06 Oct 2023 19:28:17 GMT",
+   "release_utc": "2023-10-06 19:30",
+   "lm_minus_release_days": -0.001,
+   "point_in_time": true,
+   "page_positions_line": [
+    88271,
+    38126,
+    169,
+    29974,
+    58028,
+    4671,
+    19683,
+    48807,
+    3205,
+    6520,
+    1057,
+    61,
+    36889,
+    35319
+   ],
+   "oi_identity_ok": true,
+   "fields": [
+    "Asset_Mgr_Positions_Long_All",
+    "Asset_Mgr_Positions_Short_All",
+    "Open_Interest_All"
+   ],
+   "page_values": [
+    29974,
+    58028,
+    189443
+   ],
+   "history_values": [
+    29974.0,
+    58028.0,
+    189443.0
+   ],
+   "diff": [
+    0,
+    0,
+    0
+   ],
+   "rel_diff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_rel_diff": 0.0
+  }
+ ]
+}

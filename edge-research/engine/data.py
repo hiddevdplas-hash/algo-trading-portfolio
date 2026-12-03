@@ -37,15 +37,33 @@ class FillTicks:
 
 
 def _month(s):
+    from engine import locked as LK
+    if LK.active():                                        # a locked run (its own process): 2023-01 .. the open month
+        if not LK.month_ok(s):
+            raise ValueError(f"month {s} outside the locked run's range {LK.WARM_FROM} .. {LK.CONFIG['until']}")
+        return s
     if not ("2014-11" <= s <= "2024-12"):
         raise ValueError(f"month {s} outside the research period 2014-11 .. 2024-12")
     return s
 
 
-def ticks(symbol, first_month, last_month, venue="ftmo", costs=None, addon_mult=1.0, spread_mult=1.0):
+def in_session(t, session):
+    """session = [zone, "HH:MM", "HH:MM"]: True on ticks inside that local time window on Monday-Friday (local)."""
+    from engine.timeutil import local_ms
+    zone, a, b = session
+    lo = int(a[:2]) * 60 + int(a[3:5])
+    hi = int(b[:2]) * 60 + int(b[3:5])
+    loc = local_ms(t, zone)
+    mins = (loc % 86_400_000) // 60_000
+    wd = ((loc // 86_400_000) + 3) % 7
+    return (mins >= lo) & (mins < hi) & (wd < 5)
+
+
+def ticks(symbol, first_month, last_month, venue="ftmo", costs=None, addon_mult=1.0, spread_mult=1.0, cash_session=None):
     """Fill-ready ticks. venue 'ftmo' needs the cost table (engine.costs.load()). addon_mult scales the FTMO add-on only;
     spread_mult scales the whole final spread around the mid (G2 cost stress: 1.5). half_addon keeps the FTMO add-on / 2 per tick
-    (after spread_mult), so the trade log can show IC's cost line."""
+    (after spread_mult), so the trade log can show IC's cost line. cash_session ([zone, "HH:MM", "HH:MM"], DESIGN A15 §10.4): the
+    multiplier applies only OUTSIDE that window (spread x 2 outside the symbol's cash session); None: at all hours."""
     meta = store.store_meta(symbol)
     tk = store.load_ticks(symbol, _month(first_month), _month(last_month))
     point = float(meta["tick_size"])
@@ -75,9 +93,10 @@ def ticks(symbol, first_month, last_month, venue="ftmo", costs=None, addon_mult=
     elif venue != "ic":
         raise ValueError(venue)
     if spread_mult != 1.0:
-        hs = (ask - bid) / 2 * spread_mult
+        m = spread_mult if cash_session is None else np.where(in_session(t, cash_session), 1.0, spread_mult)
+        hs = (ask - bid) / 2 * m
         bid, ask = mid - hs, mid + hs
-        half = half * spread_mult
+        half = half * m
     return FillTicks(symbol, venue, t, bid, ask, mid, int(bad.sum()), int(one_pt.sum()), tk.close_ms[keep], cb, ca, half, spread_mult)
 
 

@@ -28,7 +28,8 @@ import numpy as np
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS = os.path.join(REPO, "news")
 FAR_JSON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "news_far.json")
-FIRST, LAST = "2014-11-01", "2024-12-31"
+from engine import locked as _LK                          # noqa: E402
+FIRST, LAST = ("2014-11-01", _LK.CONFIG["open_date"]) if _LK.active() else ("2014-11-01", "2024-12-31")
 # usual release range of events without a fixed time: type_id -> (zone, start HH:MM, end HH:MM)
 USUAL_RANGE = {"BOJ_RATE": ("Asia/Tokyo", "11:00", "14:00"),
                # testimony without an official start (61 of 62 rows): any common hearing start (09:30-13:30 New York) plus the
@@ -90,7 +91,8 @@ def events(first=FIRST, last=LAST, research=True):
     False: every type, each tagged with its sources (for the firm simulation)."""
     ty = types()
     out = []
-    for p in tracked(os.path.join("dates", "*.csv")):
+    files = sorted(glob.glob(_LK.path("news", "dates", "*.csv"))) if _LK.active() else tracked(os.path.join("dates", "*.csv"))
+    for p in files:                                         # a locked run: the gatekeeper's dated files (locked.check_news)
         for r in _rows(p):
             day = (r.get("date") or "").strip()
             if not (first <= day <= last):

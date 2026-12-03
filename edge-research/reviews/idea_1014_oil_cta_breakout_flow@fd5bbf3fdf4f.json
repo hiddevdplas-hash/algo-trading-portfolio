@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1014_oil_cta_breakout_flow.py",
+ "commit": "fd5bbf3fdf4fe6409384280c03f1dd90796457a5",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1014-oil-cta-breakout-flow.md",
+ "card_commit": "c98da84b6bd0791d5b4d9c74600d20d8f509c813",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:33",
+ "report": "idea_1014_oil_cta_breakout_flow@fd5bbf3fdf4f.md"
+}

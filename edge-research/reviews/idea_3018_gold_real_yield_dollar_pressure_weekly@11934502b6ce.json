@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3018_gold_real_yield_dollar_pressure_weekly.py",
+ "commit": "11934502b6cefc10bade4b24fcff942bb524f513",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3018-gold-real-yield-dollar-pressure-weekly.md",
+ "card_commit": "11934502b6cefc10bade4b24fcff942bb524f513",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 13:30",
+ "report": "idea_3018_gold_real_yield_dollar_pressure_weekly@11934502b6ce.md"
+}

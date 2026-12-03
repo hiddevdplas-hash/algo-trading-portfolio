@@ -1,9 +1,40 @@
 # OPERATIONS — how the research runs day to day (decided with the user 2026-11-10 / 11)
 
-> **Portfolio copy** (2026-11-17). How the AI sessions, cloud routines and sources are run day to day. Workspace and routine IDs and local paths are replaced by placeholders; nothing else is edited.
+> **Portfolio copy** (2026-12-03). How the AI sessions, cloud routines and sources are run day to day. Workspace and routine IDs and local paths are replaced by placeholders; nothing else is edited.
 
 `DESIGN.md` is the law for *what* counts; this file is *who does what, from which sources, when*. Changes to the shares or the review rule
 below are made only at a review, never mid-batch.
+
+> **From 2026-11-25 (DESIGN A23; user: "Commit A23"): baskets (process 2) are the main route and process 1 is paused,** except
+> "your ideas". What is in force now:
+>
+> | session | brief | where | state |
+> |---|---|---|---|
+> | Gatekeeper = the user's main chat | `lanes/GATEKEEPER.md` | local | running; screens a "your ideas" card by hand |
+> | Engine owner | `lanes/ENGINE-OWNER.md` | local | Stage A of the basket build (report about Wed 2 Dec) |
+> | Your ideas | `lanes/YOUR-IDEAS.md` | local, when the user spars | open (h1 or slower; A23 items 1, 4) |
+> | **Evidence lane** (new) | `lanes/EVIDENCE.md` | **separate isolated session** in a folder outside `~/Projects/Algo Trading`, built by `gatekeeper/basket_prep.py evidence-inputs`; Fable 5.2 | first session after the sceptic's grep of the folder and the user's go on the folder |
+> | **Blind checker** (new) | `lanes/EVIDENCE-CHECKER.md` | a fresh isolated session per batch of notes (`checker-inputs`) | after each evidence session |
+> | **Evidence scout** (A26, 30 Nov; **parked 30 Nov, never started**) | `lanes/EVIDENCE-SCOUT.md` | **one** isolated session outside `~/Projects/Algo Trading` (stop at 600,000 tokens), at most one continuation (300,000; 900,000 in total), each followed by a blind-checker batch; Fable 5.2; outside the evidence lane's daily count (A24 item 12) | **on hold: starts only on the user's word**, after the prep-script change, the sceptic's grep of the folder and its read of `gatekeeper/intraday-scout/MATCH-AND-MAP.md`; the cost check (A26 section 3) is a separate go |
+> | **Card workers 1 and 2** (A27, literature pilot, committed 1 Dec) | `lanes/CARD-WORKER.md` | **two** isolated sessions, each in its own folder outside `~/Projects/Algo Trading` built by `gatekeeper/basket_prep.py card-worker-inputs`; worker 1 currencies and cross-market rules, worker 2 indices, gold, silver, oil; at most 40 triaged, 8 read in full, 3 carded each; stop at 600,000 tokens | **pilot closed 1 Dec (sessions archived; folders kept): 80 papers triaged, 1 read in full, 0 cards** (`gatekeeper/literature-pilot/THROUGHPUT.md`); launched 14:00 (user: "you have my go-ahead to launch both workers"; folders `~/Projects/Card-Worker-1` and `-2`, sceptic PASS, leak grep 0 hard hits). Pilot total at most 6 papers and **12 ledger rows, re-runs included**; no test before the shortlist script is committed and tested, each card's dates are checked against its paper and the look-ahead review has passed |
+> | **Route A workers 1 and 2** (A28, committed 1 Dec) | `lanes/CARD-WORKER.md` (A28 version) | **two** isolated sessions in `~/Projects/Route-A-Worker-1` and `-2` (built by `gatekeeper/basket_prep.py route-a-inputs`); a fixed list of 26 target pairs (worker 1: 14, worker 2: 12; corrected from 25 before launch); per worker at most 30 papers triaged (at least 25 new), 10 methods-and-tables checks, 6 full reads, 1 card, 400,000 tokens | **finished 1 Dec 16:37: all 26 pairs closed, 14 papers triaged, 0 cards; Route A closed** (`gatekeeper/route-a/THROUGHPUT.md`); launched about 16:20 (user: "Yes, launch both Route A workers"); one reviewed card ends the batch; no test without the user's approval of the reviewed card; at most 2 cards, 4 ledger rows |
+> | Basket writer | `lanes/BASKET-WRITER.md` | isolated, one session per basket | not before the user's Stage B go |
+> | Claude's ideas · literature (cards, except the A27 pilot above) · public scripts · rotation | their briefs | — | **paused**: routine `<routine-id>` disabled 25 Nov; tasks `edge-literature-local`, `edge-public-scripts-daily`, `edge-gatekeeper-screen`, `edge-mining-feed` off since 24 Nov 14:25 |
+>
+> - **Still scheduled:** `edge-gatekeeper-evening-prep` (19:40: digest, checks).
+> - **Paper finders opened 25 Nov (A23 item 13):** Unpaywall, CORE, Semantic Scholar, and the NBER and BIS working-paper pages, next
+>   to OpenAlex; for finding and reading full texts only, one page at a time. Every other part of the source closure stands until
+>   the cycle review (about Wed 16 Dec 2026).
+> - **The user's PDFs:** `papers-inbox/` (git-ignored), from the list `concepts/PAPERS-WANTED.md`.
+> - **Evidence volume (A24 item 12):** the number that goes up is papers read in full per day. Up to 3 evidence sessions a day in
+>   `~/Projects/Evidence-Lane/` (built and checked by the sceptic 25 Nov), each followed by a blind-checker batch; notes written,
+>   papers blocked and ratings changed go into the digest. The lane runs on Fable 5.2 and is the first thing cut if the weekly
+>   limit is at risk. Started by the gatekeeper by hand until a schedule is tested.
+> - **Basket members (A24):** each built from a paper's rules plus a mechanism, at most 2 added conditions, hold and exit with
+>   cost arithmetic, all before any run; an optional menu chosen by walk-forward inside the seal, used only if its pre-set test
+>   passes.
+> - **The source shares of §4 and the lane schedules of §2a are not in force during the pause;** the §4 review rule is kept for the
+>   cycle review. The rest of this file is the record of how process 1 ran from 11 to 24 Nov.
 
 ## 1. The shared contract (every idea session)
 1. writes an **idea card** (`ideas/TEMPLATE.md`), committed before anything runs;
@@ -19,7 +50,7 @@ cards and modules reach the queue through their branch after the gatekeeper merg
 |---|---|---|---|---|---|
 | 1 | **Gatekeeper = the user's main chat** | `lanes/GATEKEEPER.md` | local, daily | Opus 5.5 | ledger, digest, branch merges, sceptic, locked opens |
 | 2 | **Engine owner** | `lanes/ENGINE-OWNER.md` | local, build weeks, later on request | Opus 5.5 | builds and keeps the engine |
-| 3 | **Claude's ideas** (market logic) | `lanes/MARKET-LOGIC.md` | cloud routine `<routine-id>`, branch `lane/market-logic` | Opus 5.5 | first principles, aimed at small-capacity niches |
+| 3 | **Claude's ideas** (market logic) | `lanes/MARKET-LOGIC.md` | cloud routine `<routine-id>`, branch `lane/market-logic` | **Fable 5.2** (from 2026-11-21; was Opus 5.5) | first principles, aimed at small-capacity niches |
 | 4 | **Research** (literature) | `lanes/LITERATURE.md` | local on the Mac (from 2026-11-17; was cloud, branch `lane/literature`), commits on main | Sonnet 5.5 to scan and triage, Opus 5.5 for the cards and code of what's selected | papers, Quantpedia, practitioner websites, free whitepapers (§3) |
 | 5 | **Public scripts** | `lanes/PUBLIC-SCRIPTS.md` | **local** (TradingView pages need a real browser) | Sonnet 5.5 to scan, Opus 5.5 for cards and code | TradingView open source, GitHub, the user's Strategy inbox |
 | 6 | **Your ideas** (sparring, from 2026-11-17) | `lanes/YOUR-IDEAS.md` | local, interactive: the user opens it whenever they have an idea | Opus 5.5 | the user's own ideas, sparred into cards 0001–0999 |
@@ -30,7 +61,11 @@ cards and modules reach the queue through their branch after the gatekeeper merg
 - **Max plan:** usage is measured in week 1; a lane is paused before quality is lowered.
 - **Change from DESIGN §11 (user, 2026-11-10):** public scripts runs locally, not in the cloud.
 
-**Notion (set up 2026-11-11):** an Edge Research page, a **Strategy inbox** database and a **Digest** page mirrored from `DIGEST.md` (workspace IDs removed for this public copy).
+**Notion (set up 2026-11-11)**, under a private workspace:
+- page `<notion-id>`;
+- **Strategy inbox** database `<notion-id>`, data source `<notion-id>`
+  (Idea, Link, Notes, Source, Status New / Read / Card written / Skipped, Card, Lane note, Added);
+- **Digest** page `<notion-id>`, mirrored from `DIGEST.md`, newest first.
 
 ## 2a. How the idea lanes run (set up 2026-11-11)
 - **A fresh run each day, not a standing chat.** Each run starts from the files, writes its batch, commits, pushes and stops. The prompts
@@ -38,9 +73,9 @@ cards and modules reach the queue through their branch after the gatekeeper merg
 
   | lane | scheduler | runs (Amsterdam) | cards per run | cards a day |
   |---|---|---|---|---|
-  | Claude's ideas | **cloud routine** `<routine-id>`, Default environment (no web), branch `lane/market-logic` (moved from the Mac 2026-11-11; the desktop task `edge-market-logic-daily` is paused as a fallback) | base 07:00, 10:00, 13:00; bonus 16:00, 19:00 (adaptive from 17 Nov) | 3 | 9–15 |
-  | Public scripts | desktop app scheduled task `edge-public-scripts-daily` (from Fri 13 Nov; runs while the Mac is on) | base 07:30, 10:30, 13:30, 16:30; bonus 21:30, 23:30 (adaptive from 17 Nov) | 2 | 8–12 |
-  | Research | local task `edge-literature-local` on the Mac (built-in browser for SSRN and repositories), on main; the cloud routine `<routine-id>` and the shortlist scan are paused (2026-11-17) | base 11:45, 18:45; bonus 01:45 (adaptive from 17 Nov) | up to 3 | up to 9 |
+  | Claude's ideas | **cloud routine** `<routine-id>`, research-lane environment (full network, web evidence checks from 2026-11-17), branch `lane/market-logic` (moved from the Mac 2026-11-11; the desktop task `edge-market-logic-daily` is paused as a fallback) | **one run a day at 07:00 on Fable 5.2** (from 21 Nov, user "agreed, go!"; was 3 Opus base runs + 2 bonus) | up to 2 (from 20 Nov, user "2 now"; was 3) | up to 2 |
+  | Public scripts | desktop app scheduled task `edge-public-scripts-daily` (from Fri 13 Nov; runs while the Mac is on) | one run a day at 10:30 (from 20 Nov; was 4 base + 2 bonus) | 2 | 2 |
+  | Research | local task `edge-literature-local` on the Mac (built-in browser for SSRN and repositories), on main; the cloud routine `<routine-id>` and the shortlist scan are paused (2026-11-17) | **3 deep runs: 08:45, 13:45, 18:45** (from 20 Nov, user "2 now"; one venue a run, 3–5 full texts read; no bonus; was 5 base + 1 bonus) | up to 3 | up to 9 |
 
   **Changes of 2026-11-16 (user: "do it"):** public scripts 4 runs a day, starting from TradingView Popular > Strategies > Open-source
   only; research adds a Sonnet **shortlist scan** (cloud routine, 05:40 and 11:40) writing `lanes/literature-shortlist.md` for the card
@@ -56,8 +91,8 @@ cards and modules reach the queue through their branch after the gatekeeper merg
 
   **Adaptive schedule and 3-hourly screening (user, 2026-11-17: "Yes, set up all three"):** each automatic lane has base runs and
   bonus runs. A bonus run goes on only if the lane's latest real run wrote at least one card; a base run is skipped after two empty runs in
-  a row (a skip line in the run log). Claude's ideas: base 07:00, 10:00, 13:00, bonus 16:00, 19:00 (cloud). Public scripts: base 07:30,
-  10:30, 13:30, 16:30, bonus 21:30, 23:30. Literature: base 11:45, 18:45, bonus 01:45 (browser runs never overlap). The gatekeeper's
+  a row (a skip line in the run log). Claude's ideas: base 07:00, 10:00, 13:00 (cloud); bonus 16:00, 19:00 **off** under brake 3 (hold rate 3 of 15) until a Fri 20 Nov check (user 2026-11-17 22:05). Public scripts: one run at
+  10:30 (from 20 Nov). Literature: base 08:45, 11:45, 15:45, 18:45, 21:45, bonus 01:45 (browser runs never overlap). The gatekeeper's
   screen task runs every 3 hours (02:15 … 23:15) behind a cheap gate (`gatekeeper/screen_gate.py`): it works and pushes only when a
   card is new or changed, REVIEW-FIXES changed, or a lane branch has unmerged commits. Full 24/7 lanes are revisited at the week-6 review.
 
@@ -82,6 +117,10 @@ cards and modules reach the queue through their branch after the gatekeeper merg
   on (the long planning chat retires). The desktop task **`edge-gatekeeper-evening-prep`** (19:30 daily, Auto mode) checks the lane
   branches, merges what passes, has new literature / public-scripts cards' citations spot-checked by a Fable subagent, and writes the
   digest to `DIGEST.md` and Notion before the user's check-in. It never grades, tunes or touches the engine, ledger or data.
+  **From 2026-11-19 (user: "agreed"):** when REVIEW-FIXES has card edits owed by a lane for over 24 h (amber budgets, A18 quotes,
+  review notes; scheduled lane runs may not edit existing cards), it launches one lane-acting subagent to spend (only with a reason that
+  predates the result) or close them, then checks every spend against the first-screen commit itself (task step 5d). The screen task runs the same step at its 02:15, 08:15
+  and 14:15 runs (user, 2026-11-19: "never let any line sit still"), so an owed edit waits at most about 6 h.
 - Sidebar: all Edge Research sessions sit in the **Edge Research** section of the Code tab.
 - **Status 2026-11-11:** both desktop tasks created (saved in Auto mode; they run while the app is open; a run missed while it was closed
   runs on next launch). The cloud routine was first refused (no GitHub app access); the user granted
@@ -104,8 +143,11 @@ cards and modules reach the queue through their branch after the gatekeeper merg
   - Guard: the gatekeeper rejects re-skins of existing or dead cards before they are queued.
 - Batch sizes are revisited in the week-1 Max-usage check and at the week-6 review.
 
+**The Mac must stay on the charger (found 2026-11-18).** On battery it idle-sleeps after 1 minute (`pmset` battery `sleep 1`; AC `sleep 0`). Once asleep it stays in DarkWake cycles even after it is plugged back in, and the runner's `caffeinate -i` (created inside a dark wake) doesn't wake it: on 17–18 Nov, unplugged 20:03–23:06, the screens and mining chunks were asleep 71–86% of their wall time until a touch at 10:51. If it was unplugged and slept: plug in and wake it once.
+
 ## 3. Sources per lane
 **Research (literature) lane:**
+- **SSRN finder (user, 2026-11-20: "Yes, both"):** the OpenAlex API (free, official; topic queries, no key, no account) finds SSRN papers' free copies elsewhere; rules in `lanes/LITERATURE.md`.
 - **Papers:** arXiv q-fin (its official API allows programmatic access: scan everything new); SSRN (**targeted searches** only, abstracts
   and free full texts read one at a time; its terms forbid automated bulk downloading); NBER; Fed, ECB, BoE and BIS working papers.
 - **Quantpedia:** the free strategy descriptions, read one page at a time; they are an index of papers by asset class.
@@ -137,7 +179,8 @@ used: X's terms forbid automated scraping, and the user's account would carry th
 | Your ideas (sparring) | outside the shares: screened at the next screen run |
 
 - The gatekeeper takes cards from the queue in these proportions; extra cards from a source wait. Every ledger row carries its source.
-- **Week-6 review (about Tue 6 Jan 2027), rule fixed now:**
+- **Week-6 review (about Wed 6 Jan 2027; moved to about Wed 16 Dec 2026 with the rotation cycle, user 2026-11-23; the rule below is
+  unchanged), rule fixed now:**
   1. per source: cards tested, the share reaching amber or better at the quick screen, and the share passing the walk-forward (G1),
      each set beside the random strategies' share at the same stage;
   2. a source with fewer than 20 tested cards keeps its share;
@@ -150,7 +193,7 @@ used: X's terms forbid automated scraping, and the user's account would carry th
 | when | what |
 |---|---|
 | around the clock | the runner's Python batches (they don't need a Claude session) |
-| 11:45, 18:45 (+ 01:45 bonus) | the research lane runs on the Mac (scheduled) and commits on main |
+| 08:45, 13:45, 18:45 | the research lane runs on the Mac (scheduled, deep runs from 20 Nov) and commits on main |
 | daytime, while the Mac is on | Claude's ideas and public scripts write cards; they stop for permission prompts and at the end of turns |
 | **evening check-in, 15–20 min** | the user and the gatekeeper: digest, merge the lane branch, approvals, answer blocked sessions |
 | anytime, phone | the user adds finds to the Strategy inbox |
@@ -175,7 +218,7 @@ check or test is shortened to gain time. Lane card output: the scale-up was brou
 | **Mon 23 – Tue 24** | trade-off table; bars frozen by addendum; sceptic report | **pick the noise target**; read the sceptic report (30 min) |
 | **Wed 25 Nov** | **first real ideas tested**, the card backlog first | daily digest (5 min) |
 | **Dec** | pipeline running; weekly batch vs random | digest, Sunday review |
-| **about Tue 6 Jan 2027** | **week-6 review** (§4) | review (1 h) |
+| **about Wed 16 Dec 2026** (was Wed 6 Jan 2027; user 2026-11-23) | **week-6 review** (§4) | review (1 h) |
 | **Jan – Feb 2027** | candidates → locked-period open → cTrader check → firm feed check → 1-week bot test | cTrader runs; buying decisions per firm |
 
 ## 7. Done and not done (2026-11-11)

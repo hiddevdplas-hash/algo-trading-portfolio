@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1024_tpo_excess_tail_defence_eu_asia_index.py",
+ "commit": "7790245e82a9704176dea6d297f9a3466bffd023",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1024-tpo-excess-tail-defence-eu-asia-index.md",
+ "card_commit": "7790245e82a9704176dea6d297f9a3466bffd023",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:31",
+ "report": "idea_1024_tpo_excess_tail_defence_eu_asia_index@7790245e82a9.md"
+}

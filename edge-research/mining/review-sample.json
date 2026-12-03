@@ -1,0 +1,3267 @@
+{
+ "seed": 9375309906280918020,
+ "method": "numpy Generator(PCG64(seed)).choice(50000, 50, replace=False) over M00001..M50000",
+ "numpy": "2.0.2",
+ "list_sha256": "673997552fa1c2f89df98f894e4ca580c12e4b40e125b0307a7b6112bbfc371c",
+ "ids_in_draw_order_of_the_sample": [
+  "M45590",
+  "M27034",
+  "M14465",
+  "M14352",
+  "M19487",
+  "M34331",
+  "M20953",
+  "M13368",
+  "M26124",
+  "M35042",
+  "M45604",
+  "M13564",
+  "M16162",
+  "M20604",
+  "M32259",
+  "M14808",
+  "M02589",
+  "M40265",
+  "M47008",
+  "M01365",
+  "M42844",
+  "M11744",
+  "M00012",
+  "M23591",
+  "M39604",
+  "M03416",
+  "M27473",
+  "M04036",
+  "M06975",
+  "M29948",
+  "M08647",
+  "M08380",
+  "M32069",
+  "M38685",
+  "M23302",
+  "M38726",
+  "M13364",
+  "M39300",
+  "M42228",
+  "M14624",
+  "M31025",
+  "M49857",
+  "M29599",
+  "M03129",
+  "M23894",
+  "M29776",
+  "M31091",
+  "M25743",
+  "M40408",
+  "M01511"
+ ],
+ "rules": [
+  {
+   "rule_id": "M00012",
+   "def_hash": "998fe93e373f343ee9ba5cbece005a0569f3141ea560c616791b41154ffaf81a",
+   "job": {
+    "idea_id": "M00012",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M00012",
+    "def_hash": "998fe93e373f343ee9ba5cbece005a0569f3141ea560c616791b41154ffaf81a",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "n": 55,
+      "relation": "opposite"
+     },
+     "class": "A",
+     "context": [
+      "EURNZD"
+     ],
+     "exit": {
+      "r": 3.0,
+      "type": "tp"
+     },
+     "family": "CTX",
+     "filters": {
+      "vol": "low"
+     },
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "GBPUSD",
+      "USTEC"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "GBPUSD",
+     "USTEC"
+    ],
+    "timeframe": "h1",
+    "class": "A",
+    "context": [
+     "EURNZD"
+    ],
+    "series": [],
+    "filters": {
+     "vol": "low"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M01365",
+   "def_hash": "fb06c163da090e5abaca93dd1c8fbb5b913174d920757ecc14404aa1c1c4a36d",
+   "job": {
+    "idea_id": "M01365",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M01365",
+    "def_hash": "fb06c163da090e5abaca93dd1c8fbb5b913174d920757ecc14404aa1c1c4a36d",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 90,
+      "mode": "follow"
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "COT",
+     "filters": {
+      "regime": "range",
+      "session": "london"
+     },
+     "series": [
+      "cot:legacy:090741:Noncommercial Positions-Long (All)",
+      "cot:legacy:090741:Noncommercial Positions-Short (All)",
+      "cot:legacy:092741:Noncommercial Positions-Long (All)",
+      "cot:legacy:092741:Noncommercial Positions-Short (All)",
+      "cot:legacy:096742:Noncommercial Positions-Long (All)",
+      "cot:legacy:096742:Noncommercial Positions-Short (All)",
+      "cot:legacy:112741:Noncommercial Positions-Long (All)",
+      "cot:legacy:112741:Noncommercial Positions-Short (All)"
+     ],
+     "stop_atr": 1.0,
+     "symbols": [
+      "GBPUSD",
+      "NZDUSD",
+      "USDCAD",
+      "USDCHF"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "GBPUSD",
+     "NZDUSD",
+     "USDCAD",
+     "USDCHF"
+    ],
+    "timeframe": "h1",
+    "class": "A",
+    "context": [],
+    "series": [
+     "cot:legacy:090741:Noncommercial Positions-Long (All)",
+     "cot:legacy:090741:Noncommercial Positions-Short (All)",
+     "cot:legacy:092741:Noncommercial Positions-Long (All)",
+     "cot:legacy:092741:Noncommercial Positions-Short (All)",
+     "cot:legacy:096742:Noncommercial Positions-Long (All)",
+     "cot:legacy:096742:Noncommercial Positions-Short (All)",
+     "cot:legacy:112741:Noncommercial Positions-Long (All)",
+     "cot:legacy:112741:Noncommercial Positions-Short (All)"
+    ],
+    "filters": {
+     "regime": "range",
+     "session": "london"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M01511",
+   "def_hash": "4ccb5ced28b88bf3be7fd57fb7229ad63c4fef73858b129489c06a1ce808f271",
+   "job": {
+    "idea_id": "M01511",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M01511",
+    "def_hash": "4ccb5ced28b88bf3be7fd57fb7229ad63c4fef73858b129489c06a1ce808f271",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "follow",
+      "t": 50,
+      "w": 3
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "r": 1.0,
+      "type": "tp"
+     },
+     "family": "BAND",
+     "filters": {
+      "session": "london"
+     },
+     "series": [],
+     "stop_atr": 3.0,
+     "symbols": [
+      "AUDCAD",
+      "NZDUSD"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "AUDCAD",
+     "NZDUSD"
+    ],
+    "timeframe": "h4",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "session": "london"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M02589",
+   "def_hash": "1525b67d36dbad7ba9506e93ebdacea09dabfc14854a34ebce3df3c6d19a149f",
+   "job": {
+    "idea_id": "M02589",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M02589",
+    "def_hash": "1525b67d36dbad7ba9506e93ebdacea09dabfc14854a34ebce3df3c6d19a149f",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "p": 5,
+      "t": 200
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "b": 3,
+      "type": "time"
+     },
+     "family": "PULL",
+     "filters": {},
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "JP225",
+      "US500"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "JP225",
+     "US500"
+    ],
+    "timeframe": "h4",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M03129",
+   "def_hash": "86cab8847fc6a9d4fcb3e09e241f86b2a7ece34ff863aa76795e46d189e42f27",
+   "job": {
+    "idea_id": "M03129",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M03129",
+    "def_hash": "86cab8847fc6a9d4fcb3e09e241f86b2a7ece34ff863aa76795e46d189e42f27",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 5,
+      "mode": "fade",
+      "slow": 50
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "r": 2.0,
+      "type": "tp"
+     },
+     "family": "MAX",
+     "filters": {},
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "CHFJPY",
+      "GBPCAD"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "CHFJPY",
+     "GBPCAD"
+    ],
+    "timeframe": "h4",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M03416",
+   "def_hash": "19ec2775a849824c8a6ec6bc6971417a1e4989888bbf1b867d35a5c0c5321486",
+   "job": {
+    "idea_id": "M03416",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M03416",
+    "def_hash": "19ec2775a849824c8a6ec6bc6971417a1e4989888bbf1b867d35a5c0c5321486",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 5,
+      "mode": "fade",
+      "slow": 200
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "r": 3.0,
+      "type": "tp"
+     },
+     "family": "MAX",
+     "filters": {
+      "regime": "range",
+      "vol": "low"
+     },
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "XAGUSD",
+      "XAUUSD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "XAGUSD",
+     "XAUUSD"
+    ],
+    "timeframe": "h1",
+    "class": "A",
+    "context": [],
+    "series": [],
+    "filters": {
+     "regime": "range",
+     "vol": "low"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M04036",
+   "def_hash": "0963a817320d37664f8559ce109dfbe235311f090c8ee3fadc1d434e6c8d7002",
+   "job": {
+    "idea_id": "M04036",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M04036",
+    "def_hash": "0963a817320d37664f8559ce109dfbe235311f090c8ee3fadc1d434e6c8d7002",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "fade",
+      "n": 20
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "BRK",
+     "filters": {
+      "regime": "trend"
+     },
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "NZDJPY",
+      "USTEC"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "NZDJPY",
+     "USTEC"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "regime": "trend"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M06975",
+   "def_hash": "9099adec63660cafe73a7fa52cec7439e76a50eafcca6164974af098acc7b3fb",
+   "job": {
+    "idea_id": "M06975",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M06975",
+    "def_hash": "9099adec63660cafe73a7fa52cec7439e76a50eafcca6164974af098acc7b3fb",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "p": 10,
+      "t": 200
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "b": 6,
+      "type": "time"
+     },
+     "family": "PULL",
+     "filters": {},
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "UK100",
+      "XBRUSD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "UK100",
+     "XBRUSD"
+    ],
+    "timeframe": "h1",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M08380",
+   "def_hash": "0c31beede9efcde85a4dfd7e4d5681e0a1316a4e897ac1fa771cd728428a88f9",
+   "job": {
+    "idea_id": "M08380",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M08380",
+    "def_hash": "0c31beede9efcde85a4dfd7e4d5681e0a1316a4e897ac1fa771cd728428a88f9",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 70,
+      "mode": "follow"
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "COT",
+     "filters": {
+      "regime": "trend"
+     },
+     "series": [
+      "cot:legacy:090741:Noncommercial Positions-Long (All)",
+      "cot:legacy:090741:Noncommercial Positions-Short (All)",
+      "cot:legacy:096742:Noncommercial Positions-Long (All)",
+      "cot:legacy:096742:Noncommercial Positions-Short (All)",
+      "cot:legacy:13874A:Noncommercial Positions-Long (All)",
+      "cot:legacy:13874A:Noncommercial Positions-Short (All)",
+      "cot:legacy:232741:Noncommercial Positions-Long (All)",
+      "cot:legacy:232741:Noncommercial Positions-Short (All)"
+     ],
+     "stop_atr": 1.5,
+     "symbols": [
+      "AUDUSD",
+      "GBPUSD",
+      "US500",
+      "USDCAD"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "AUDUSD",
+     "GBPUSD",
+     "US500",
+     "USDCAD"
+    ],
+    "timeframe": "h4",
+    "class": "C",
+    "context": [],
+    "series": [
+     "cot:legacy:090741:Noncommercial Positions-Long (All)",
+     "cot:legacy:090741:Noncommercial Positions-Short (All)",
+     "cot:legacy:096742:Noncommercial Positions-Long (All)",
+     "cot:legacy:096742:Noncommercial Positions-Short (All)",
+     "cot:legacy:13874A:Noncommercial Positions-Long (All)",
+     "cot:legacy:13874A:Noncommercial Positions-Short (All)",
+     "cot:legacy:232741:Noncommercial Positions-Long (All)",
+     "cot:legacy:232741:Noncommercial Positions-Short (All)"
+    ],
+    "filters": {
+     "regime": "trend"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M08647",
+   "def_hash": "df13f93191d4a7fe9e93810e8b2b66c3dbe6cc3394cab0c8e6e41f7e84226f4e",
+   "job": {
+    "idea_id": "M08647",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M08647",
+    "def_hash": "df13f93191d4a7fe9e93810e8b2b66c3dbe6cc3394cab0c8e6e41f7e84226f4e",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "follow",
+      "t": 20,
+      "w": 3
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "r": 1.0,
+      "type": "tp"
+     },
+     "family": "BAND",
+     "filters": {
+      "regime": "trend"
+     },
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "EURGBP"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "EURGBP"
+    ],
+    "timeframe": "h1",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {
+     "regime": "trend"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M11744",
+   "def_hash": "0b93cddaa38af7e7859f20e9206911fcf5bbb77dd52ef6467aace0281dc0f1af",
+   "job": {
+    "idea_id": "M11744",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M11744",
+    "def_hash": "0b93cddaa38af7e7859f20e9206911fcf5bbb77dd52ef6467aace0281dc0f1af",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "p": 3,
+      "t": 100
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "PULL",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.5,
+     "symbols": [
+      "EURJPY",
+      "US30",
+      "USDJPY",
+      "XAGUSD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "EURJPY",
+     "US30",
+     "USDJPY",
+     "XAGUSD"
+    ],
+    "timeframe": "h1",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M13364",
+   "def_hash": "a2036a0c4c0d403cbdaefa100f74e89416384dd399296a8f81e82f00380c6813",
+   "job": {
+    "idea_id": "M13364",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M13364",
+    "def_hash": "a2036a0c4c0d403cbdaefa100f74e89416384dd399296a8f81e82f00380c6813",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "fade",
+      "n": 10
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "b": 24,
+      "type": "time"
+     },
+     "family": "BRK",
+     "filters": {
+      "session": "london"
+     },
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "AUDJPY",
+      "CADJPY",
+      "NZDCAD",
+      "US500"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "AUDJPY",
+     "CADJPY",
+     "NZDCAD",
+     "US500"
+    ],
+    "timeframe": "h1",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "session": "london"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M13368",
+   "def_hash": "f333b6c90d6736131744b0bcd6f03f3d9e49e95cdccc475b25fe3cdcac1c303c",
+   "job": {
+    "idea_id": "M13368",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M13368",
+    "def_hash": "f333b6c90d6736131744b0bcd6f03f3d9e49e95cdccc475b25fe3cdcac1c303c",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "p": 3,
+      "t": 200
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "PULL",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.5,
+     "symbols": [
+      "AUDCHF",
+      "JP225",
+      "US500"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDCHF",
+     "JP225",
+     "US500"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M13564",
+   "def_hash": "2390299cf7dd1549dfcf6d322363663bafd34ab3a026cb5d6a72659efb383722",
+   "job": {
+    "idea_id": "M13564",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M13564",
+    "def_hash": "2390299cf7dd1549dfcf6d322363663bafd34ab3a026cb5d6a72659efb383722",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 20,
+      "mode": "follow",
+      "slow": 200
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "r": 3.0,
+      "type": "tp"
+     },
+     "family": "MAX",
+     "filters": {
+      "regime": "trend",
+      "vol": "mid"
+     },
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "XBRUSD",
+      "XTIUSD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "XBRUSD",
+     "XTIUSD"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "regime": "trend",
+     "vol": "mid"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M14352",
+   "def_hash": "da33093066426a2a3d654e2433c22c6f18d9e8df14d7fef102d59fa6946189c2",
+   "job": {
+    "idea_id": "M14352",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M14352",
+    "def_hash": "da33093066426a2a3d654e2433c22c6f18d9e8df14d7fef102d59fa6946189c2",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 10,
+      "mode": "follow",
+      "slow": 200
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "MAX",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "AUDCHF",
+      "US30"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "AUDCHF",
+     "US30"
+    ],
+    "timeframe": "h1",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M14465",
+   "def_hash": "2f850c32d4244058e0d915ae147d2481c14b9e9fe971c675bfc4035344c7b1f8",
+   "job": {
+    "idea_id": "M14465",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M14465",
+    "def_hash": "2f850c32d4244058e0d915ae147d2481c14b9e9fe971c675bfc4035344c7b1f8",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "n": 55,
+      "relation": "opposite"
+     },
+     "class": "A",
+     "context": [
+      "DE40"
+     ],
+     "exit": {
+      "r": 1.0,
+      "type": "tp"
+     },
+     "family": "CTX",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "AUDNZD",
+      "EURJPY",
+      "GBPJPY",
+      "UK100"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "AUDNZD",
+     "EURJPY",
+     "GBPJPY",
+     "UK100"
+    ],
+    "timeframe": "h1",
+    "class": "A",
+    "context": [
+     "DE40"
+    ],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M14624",
+   "def_hash": "d1efbfc2adc8e47078702557b8d1bb828612423a27f06d477dc7aabecf39f841",
+   "job": {
+    "idea_id": "M14624",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M14624",
+    "def_hash": "d1efbfc2adc8e47078702557b8d1bb828612423a27f06d477dc7aabecf39f841",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 80,
+      "mode": "fade"
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "b": 12,
+      "type": "time"
+     },
+     "family": "COT",
+     "filters": {
+      "regime": "range"
+     },
+     "series": [
+      "cot:legacy:096742:Noncommercial Positions-Long (All)",
+      "cot:legacy:096742:Noncommercial Positions-Short (All)",
+      "cot:legacy:112741:Noncommercial Positions-Long (All)",
+      "cot:legacy:112741:Noncommercial Positions-Short (All)",
+      "cot:legacy:124603:Noncommercial Positions-Long (All)",
+      "cot:legacy:124603:Noncommercial Positions-Short (All)"
+     ],
+     "stop_atr": 1.5,
+     "symbols": [
+      "GBPUSD",
+      "NZDUSD",
+      "US30"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "GBPUSD",
+     "NZDUSD",
+     "US30"
+    ],
+    "timeframe": "h1",
+    "class": "A",
+    "context": [],
+    "series": [
+     "cot:legacy:096742:Noncommercial Positions-Long (All)",
+     "cot:legacy:096742:Noncommercial Positions-Short (All)",
+     "cot:legacy:112741:Noncommercial Positions-Long (All)",
+     "cot:legacy:112741:Noncommercial Positions-Short (All)",
+     "cot:legacy:124603:Noncommercial Positions-Long (All)",
+     "cot:legacy:124603:Noncommercial Positions-Short (All)"
+    ],
+    "filters": {
+     "regime": "range"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M14808",
+   "def_hash": "9c8e837528e9833cad544c2ee776a65c3402184b9e9305103fb2fc8da1e765d6",
+   "job": {
+    "idea_id": "M14808",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M14808",
+    "def_hash": "9c8e837528e9833cad544c2ee776a65c3402184b9e9305103fb2fc8da1e765d6",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "fade",
+      "n": 55
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "r": 3.0,
+      "type": "tp"
+     },
+     "family": "BRK",
+     "filters": {},
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "AUDJPY",
+      "EURAUD",
+      "EURCAD",
+      "XBRUSD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDJPY",
+     "EURAUD",
+     "EURCAD",
+     "XBRUSD"
+    ],
+    "timeframe": "m15",
+    "class": "A",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M16162",
+   "def_hash": "40f9b579221c9d1a2e56de13100a49fa282bb20951d0aaf1c0c53d7fd693291d",
+   "job": {
+    "idea_id": "M16162",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M16162",
+    "def_hash": "40f9b579221c9d1a2e56de13100a49fa282bb20951d0aaf1c0c53d7fd693291d",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 70,
+      "mode": "follow"
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "b": 6,
+      "type": "time"
+     },
+     "family": "COT",
+     "filters": {},
+     "series": [
+      "cot:legacy:067651:Noncommercial Positions-Long (All)",
+      "cot:legacy:067651:Noncommercial Positions-Short (All)"
+     ],
+     "stop_atr": 2.0,
+     "symbols": [
+      "XTIUSD"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "XTIUSD"
+    ],
+    "timeframe": "h4",
+    "class": "B",
+    "context": [],
+    "series": [
+     "cot:legacy:067651:Noncommercial Positions-Long (All)",
+     "cot:legacy:067651:Noncommercial Positions-Short (All)"
+    ],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M19487",
+   "def_hash": "a0f1029c5f3d680397410fcdf408f6fcf9c94ab17d5b4e6882868821be1f359b",
+   "job": {
+    "idea_id": "M19487",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M19487",
+    "def_hash": "a0f1029c5f3d680397410fcdf408f6fcf9c94ab17d5b4e6882868821be1f359b",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "n": 10,
+      "relation": "opposite"
+     },
+     "class": "A",
+     "context": [
+      "USDCAD"
+     ],
+     "exit": {
+      "type": "none"
+     },
+     "family": "CTX",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.5,
+     "symbols": [
+      "CADJPY",
+      "GBPAUD",
+      "GBPJPY",
+      "NZDCAD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "CADJPY",
+     "GBPAUD",
+     "GBPJPY",
+     "NZDCAD"
+    ],
+    "timeframe": "h1",
+    "class": "A",
+    "context": [
+     "USDCAD"
+    ],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M20604",
+   "def_hash": "1f235ae17dbd1345433150d524dd174798aa2e6e379a3032719e7e3fbe4249d0",
+   "job": {
+    "idea_id": "M20604",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M20604",
+    "def_hash": "1f235ae17dbd1345433150d524dd174798aa2e6e379a3032719e7e3fbe4249d0",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "follow",
+      "n": 55
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "BRK",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "EURCAD",
+      "STOXX50",
+      "UK100",
+      "XAGUSD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "EURCAD",
+     "STOXX50",
+     "UK100",
+     "XAGUSD"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M20953",
+   "def_hash": "04fab2d797b29b2c8a28c868dedaab45c8e91f19ad0b0bee84b262c9345e7b67",
+   "job": {
+    "idea_id": "M20953",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M20953",
+    "def_hash": "04fab2d797b29b2c8a28c868dedaab45c8e91f19ad0b0bee84b262c9345e7b67",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "p": 5,
+      "t": 50
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "b": 6,
+      "type": "time"
+     },
+     "family": "PULL",
+     "filters": {
+      "regime": "trend"
+     },
+     "series": [],
+     "stop_atr": 2.5,
+     "symbols": [
+      "EURAUD",
+      "US500",
+      "XAUUSD"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "EURAUD",
+     "US500",
+     "XAUUSD"
+    ],
+    "timeframe": "h4",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {
+     "regime": "trend"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M23302",
+   "def_hash": "929d9d9acc9d1ac74db4ecf3f9e688eb2150df2301e7ba2ffdf10cd2baa7e7c3",
+   "job": {
+    "idea_id": "M23302",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M23302",
+    "def_hash": "929d9d9acc9d1ac74db4ecf3f9e688eb2150df2301e7ba2ffdf10cd2baa7e7c3",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "fade",
+      "n": 100
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "b": 12,
+      "type": "time"
+     },
+     "family": "BRK",
+     "filters": {
+      "vol": "low"
+     },
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "AUDCAD",
+      "GBPCAD",
+      "NZDCHF"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDCAD",
+     "GBPCAD",
+     "NZDCHF"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "vol": "low"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M23591",
+   "def_hash": "f1d48efbc95b31c4123ce1ccc252f92afccfe69072266f054fcaea1c22aacaa8",
+   "job": {
+    "idea_id": "M23591",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M23591",
+    "def_hash": "f1d48efbc95b31c4123ce1ccc252f92afccfe69072266f054fcaea1c22aacaa8",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "follow",
+      "n": 100
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "BRK",
+     "filters": {},
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "AUDNZD",
+      "CADJPY",
+      "NZDUSD",
+      "XBRUSD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDNZD",
+     "CADJPY",
+     "NZDUSD",
+     "XBRUSD"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M23894",
+   "def_hash": "66a67dd700e65aa9ea018978f2262bf57c0511e40c06b33291b01613c90d2421",
+   "job": {
+    "idea_id": "M23894",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M23894",
+    "def_hash": "66a67dd700e65aa9ea018978f2262bf57c0511e40c06b33291b01613c90d2421",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "n": 10,
+      "relation": "same"
+     },
+     "class": "B",
+     "context": [
+      "AUDCAD"
+     ],
+     "exit": {
+      "b": 3,
+      "type": "time"
+     },
+     "family": "CTX",
+     "filters": {
+      "session": "ny"
+     },
+     "series": [],
+     "stop_atr": 3.0,
+     "symbols": [
+      "XAGUSD",
+      "XAUUSD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "XAGUSD",
+     "XAUUSD"
+    ],
+    "timeframe": "h1",
+    "class": "B",
+    "context": [
+     "AUDCAD"
+    ],
+    "series": [],
+    "filters": {
+     "session": "ny"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M25743",
+   "def_hash": "50a4c850dac54940d24ebe40e4227b72097f1deec1399ce98e5e4c4a31476486",
+   "job": {
+    "idea_id": "M25743",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M25743",
+    "def_hash": "50a4c850dac54940d24ebe40e4227b72097f1deec1399ce98e5e4c4a31476486",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 70,
+      "mode": "follow"
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "r": 3.0,
+      "type": "tp"
+     },
+     "family": "COT",
+     "filters": {
+      "regime": "trend"
+     },
+     "series": [
+      "cot:legacy:067651:Noncommercial Positions-Long (All)",
+      "cot:legacy:067651:Noncommercial Positions-Short (All)"
+     ],
+     "stop_atr": 2.5,
+     "symbols": [
+      "XTIUSD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "XTIUSD"
+    ],
+    "timeframe": "h1",
+    "class": "C",
+    "context": [],
+    "series": [
+     "cot:legacy:067651:Noncommercial Positions-Long (All)",
+     "cot:legacy:067651:Noncommercial Positions-Short (All)"
+    ],
+    "filters": {
+     "regime": "trend"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M26124",
+   "def_hash": "f4605ac13eafb3e695a75f8feb799360bb1fa48436238441af1f466a670cd1af",
+   "job": {
+    "idea_id": "M26124",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M26124",
+    "def_hash": "f4605ac13eafb3e695a75f8feb799360bb1fa48436238441af1f466a670cd1af",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "fade",
+      "t": 50,
+      "w": 2
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "r": 1.5,
+      "type": "tp"
+     },
+     "family": "BAND",
+     "filters": {
+      "vol": "high"
+     },
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "XAGUSD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "XAGUSD"
+    ],
+    "timeframe": "h1",
+    "class": "A",
+    "context": [],
+    "series": [],
+    "filters": {
+     "vol": "high"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M27034",
+   "def_hash": "1f69381818feee273f5f26d98c933ef04b242e2c24744a3fa7e05e69ddafc5b1",
+   "job": {
+    "idea_id": "M27034",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M27034",
+    "def_hash": "1f69381818feee273f5f26d98c933ef04b242e2c24744a3fa7e05e69ddafc5b1",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 5,
+      "mode": "follow",
+      "slow": 200
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "b": 3,
+      "type": "time"
+     },
+     "family": "MAX",
+     "filters": {
+      "regime": "trend",
+      "vol": "high"
+     },
+     "series": [],
+     "stop_atr": 3.0,
+     "symbols": [
+      "DE40",
+      "EURJPY",
+      "US30"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "DE40",
+     "EURJPY",
+     "US30"
+    ],
+    "timeframe": "m15",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {
+     "regime": "trend",
+     "vol": "high"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M27473",
+   "def_hash": "2dc1ac988dc93dd8b3b2061344695e184f9d41ab07a6f5bc5ed9326cb76f4f54",
+   "job": {
+    "idea_id": "M27473",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M27473",
+    "def_hash": "2dc1ac988dc93dd8b3b2061344695e184f9d41ab07a6f5bc5ed9326cb76f4f54",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "follow",
+      "t": 100,
+      "w": 2
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "r": 1.5,
+      "type": "tp"
+     },
+     "family": "BAND",
+     "filters": {
+      "session": "asia"
+     },
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "AUDCHF",
+      "AUDUSD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "AUDCHF",
+     "AUDUSD"
+    ],
+    "timeframe": "h1",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "session": "asia"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M29599",
+   "def_hash": "81aaed358bccc195e8b335242e28e59b997f611306483f7ad5c4ea4ea2af93e0",
+   "job": {
+    "idea_id": "M29599",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M29599",
+    "def_hash": "81aaed358bccc195e8b335242e28e59b997f611306483f7ad5c4ea4ea2af93e0",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "follow",
+      "t": 50,
+      "w": 1
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "r": 3.0,
+      "type": "tp"
+     },
+     "family": "BAND",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "AUDCAD",
+      "CADJPY",
+      "EURCHF"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "AUDCAD",
+     "CADJPY",
+     "EURCHF"
+    ],
+    "timeframe": "h1",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M29776",
+   "def_hash": "8369d9563daf2a77bb3975b3891543a95770df8a3bf4aa858800f4de5cc8f82d",
+   "job": {
+    "idea_id": "M29776",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M29776",
+    "def_hash": "8369d9563daf2a77bb3975b3891543a95770df8a3bf4aa858800f4de5cc8f82d",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "follow",
+      "t": 50,
+      "w": 3
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "b": 3,
+      "type": "time"
+     },
+     "family": "BAND",
+     "filters": {
+      "regime": "range",
+      "session": "asia"
+     },
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "EURCHF",
+      "GBPCHF",
+      "US500"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "EURCHF",
+     "GBPCHF",
+     "US500"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "regime": "range",
+     "session": "asia"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M29948",
+   "def_hash": "e68d8e9f196ca86a3321258f75e09d99ff2dcca02ebfcfe85e02e7b5725f52e2",
+   "job": {
+    "idea_id": "M29948",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M29948",
+    "def_hash": "e68d8e9f196ca86a3321258f75e09d99ff2dcca02ebfcfe85e02e7b5725f52e2",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "n": 20,
+      "relation": "opposite"
+     },
+     "class": "C",
+     "context": [
+      "DE40"
+     ],
+     "exit": {
+      "type": "none"
+     },
+     "family": "CTX",
+     "filters": {
+      "vol": "mid"
+     },
+     "series": [],
+     "stop_atr": 3.0,
+     "symbols": [
+      "UK100"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "UK100"
+    ],
+    "timeframe": "h1",
+    "class": "C",
+    "context": [
+     "DE40"
+    ],
+    "series": [],
+    "filters": {
+     "vol": "mid"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M31025",
+   "def_hash": "44606c1a8c2824d898f8ec02f974d98b73629fc3ee10dbb919b983a604c7da8c",
+   "job": {
+    "idea_id": "M31025",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M31025",
+    "def_hash": "44606c1a8c2824d898f8ec02f974d98b73629fc3ee10dbb919b983a604c7da8c",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 10,
+      "mode": "fade",
+      "slow": 50
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "MAX",
+     "filters": {
+      "session": "ny"
+     },
+     "series": [],
+     "stop_atr": 2.5,
+     "symbols": [
+      "AUDCAD",
+      "EURNZD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDCAD",
+     "EURNZD"
+    ],
+    "timeframe": "m15",
+    "class": "A",
+    "context": [],
+    "series": [],
+    "filters": {
+     "session": "ny"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M31091",
+   "def_hash": "37882a877d46d25cb5fbfdfd02ff8b5201aa41cfa2afad5f94f9197a9a1298a9",
+   "job": {
+    "idea_id": "M31091",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M31091",
+    "def_hash": "37882a877d46d25cb5fbfdfd02ff8b5201aa41cfa2afad5f94f9197a9a1298a9",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 10,
+      "mode": "follow",
+      "slow": 50
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "MAX",
+     "filters": {
+      "vol": "mid"
+     },
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "AUDUSD",
+      "EURUSD",
+      "GBPUSD",
+      "USDJPY"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDUSD",
+     "EURUSD",
+     "GBPUSD",
+     "USDJPY"
+    ],
+    "timeframe": "m15",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {
+     "vol": "mid"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M32069",
+   "def_hash": "e8e26c13921efe4f181252e57affa1cba822f56fc3db05cbffacbffb82600e06",
+   "job": {
+    "idea_id": "M32069",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M32069",
+    "def_hash": "e8e26c13921efe4f181252e57affa1cba822f56fc3db05cbffacbffb82600e06",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 20,
+      "mode": "follow",
+      "slow": 100
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "r": 3.0,
+      "type": "tp"
+     },
+     "family": "MAX",
+     "filters": {
+      "session": "asia"
+     },
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "EURCHF"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "EURCHF"
+    ],
+    "timeframe": "h4",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "session": "asia"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M32259",
+   "def_hash": "fb01eba3c2ecd52ffc0277767e2fb3f1d2bcd40d0fe7229228adcd540401bcd1",
+   "job": {
+    "idea_id": "M32259",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M32259",
+    "def_hash": "fb01eba3c2ecd52ffc0277767e2fb3f1d2bcd40d0fe7229228adcd540401bcd1",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "p": 10,
+      "t": 50
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "PULL",
+     "filters": {
+      "vol": "high"
+     },
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "AUDUSD",
+      "GBPUSD",
+      "NZDUSD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDUSD",
+     "GBPUSD",
+     "NZDUSD"
+    ],
+    "timeframe": "m15",
+    "class": "A",
+    "context": [],
+    "series": [],
+    "filters": {
+     "vol": "high"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M34331",
+   "def_hash": "aff608bea409baaba5b2b023c29ed7a287cadac10a36bd41df52e12a4de243fa",
+   "job": {
+    "idea_id": "M34331",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M34331",
+    "def_hash": "aff608bea409baaba5b2b023c29ed7a287cadac10a36bd41df52e12a4de243fa",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 5,
+      "mode": "fade",
+      "slow": 100
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "r": 2.0,
+      "type": "tp"
+     },
+     "family": "MAX",
+     "filters": {
+      "session": "asia"
+     },
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "CHFJPY",
+      "NZDUSD",
+      "USDCHF"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "CHFJPY",
+     "NZDUSD",
+     "USDCHF"
+    ],
+    "timeframe": "h4",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {
+     "session": "asia"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M35042",
+   "def_hash": "1cdbd3c9bf768bc4ff4ba4c2b134cea8afd365f4d3725896a77ec4562ea5140c",
+   "job": {
+    "idea_id": "M35042",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M35042",
+    "def_hash": "1cdbd3c9bf768bc4ff4ba4c2b134cea8afd365f4d3725896a77ec4562ea5140c",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "mode": "follow",
+      "n": 10
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "r": 1.5,
+      "type": "tp"
+     },
+     "family": "BRK",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "AUDUSD",
+      "EURAUD",
+      "GBPNZD",
+      "US30"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "AUDUSD",
+     "EURAUD",
+     "GBPNZD",
+     "US30"
+    ],
+    "timeframe": "h1",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M38685",
+   "def_hash": "32037099446b4b7d5bc9f4b73094a346b4f7a9e5ae34f896a20c162efcadd14d",
+   "job": {
+    "idea_id": "M38685",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M38685",
+    "def_hash": "32037099446b4b7d5bc9f4b73094a346b4f7a9e5ae34f896a20c162efcadd14d",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 20,
+      "mode": "follow",
+      "slow": 200
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "b": 3,
+      "type": "time"
+     },
+     "family": "MAX",
+     "filters": {
+      "session": "london"
+     },
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "CHFJPY",
+      "NZDCHF"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "CHFJPY",
+     "NZDCHF"
+    ],
+    "timeframe": "h4",
+    "class": "A",
+    "context": [],
+    "series": [],
+    "filters": {
+     "session": "london"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M38726",
+   "def_hash": "add99e2dd91db3945dcb455e5c503d77826e97de54f3f825ffe7c4cee8bf4570",
+   "job": {
+    "idea_id": "M38726",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M38726",
+    "def_hash": "add99e2dd91db3945dcb455e5c503d77826e97de54f3f825ffe7c4cee8bf4570",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 10,
+      "mode": "momentum",
+      "n": 2
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "OSC",
+     "filters": {
+      "regime": "trend"
+     },
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "JP225"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "JP225"
+    ],
+    "timeframe": "h4",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {
+     "regime": "trend"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M39300",
+   "def_hash": "b0890c87148e3e9ac00693f4b328e762cad2f5607d3b8b6439e9dc584577ade6",
+   "job": {
+    "idea_id": "M39300",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M39300",
+    "def_hash": "b0890c87148e3e9ac00693f4b328e762cad2f5607d3b8b6439e9dc584577ade6",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "H": 19,
+      "m": 1,
+      "mode": "fade"
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "b": 24,
+      "type": "time"
+     },
+     "family": "TOD",
+     "filters": {},
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "AUDJPY",
+      "EURUSD",
+      "XAGUSD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDJPY",
+     "EURUSD",
+     "XAGUSD"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M39604",
+   "def_hash": "9afa62af9486f9cd40aa2b87ac01717e825082ffed3eb817b0ce2ec2ea720096",
+   "job": {
+    "idea_id": "M39604",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M39604",
+    "def_hash": "9afa62af9486f9cd40aa2b87ac01717e825082ffed3eb817b0ce2ec2ea720096",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 90,
+      "mode": "fade"
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "r": 2.0,
+      "type": "tp"
+     },
+     "family": "COT",
+     "filters": {
+      "session": "ny"
+     },
+     "series": [
+      "cot:legacy:084691:Noncommercial Positions-Long (All)",
+      "cot:legacy:084691:Noncommercial Positions-Short (All)"
+     ],
+     "stop_atr": 2.5,
+     "symbols": [
+      "XAGUSD"
+     ],
+     "timeframe": "h1"
+    },
+    "symbols": [
+     "XAGUSD"
+    ],
+    "timeframe": "h1",
+    "class": "A",
+    "context": [],
+    "series": [
+     "cot:legacy:084691:Noncommercial Positions-Long (All)",
+     "cot:legacy:084691:Noncommercial Positions-Short (All)"
+    ],
+    "filters": {
+     "session": "ny"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M40265",
+   "def_hash": "c660127d27f24284612d85396fecf99b21cb7bfb7aabb474b7de8b267adce2fa",
+   "job": {
+    "idea_id": "M40265",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M40265",
+    "def_hash": "c660127d27f24284612d85396fecf99b21cb7bfb7aabb474b7de8b267adce2fa",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 80,
+      "mode": "fade"
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "b": 3,
+      "type": "time"
+     },
+     "family": "COT",
+     "filters": {},
+     "series": [
+      "cot:legacy:067651:Noncommercial Positions-Long (All)",
+      "cot:legacy:067651:Noncommercial Positions-Short (All)",
+      "cot:legacy:097741:Noncommercial Positions-Long (All)",
+      "cot:legacy:097741:Noncommercial Positions-Short (All)",
+      "cot:legacy:112741:Noncommercial Positions-Long (All)",
+      "cot:legacy:112741:Noncommercial Positions-Short (All)"
+     ],
+     "stop_atr": 1.5,
+     "symbols": [
+      "NZDUSD",
+      "USDJPY",
+      "XTIUSD"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "NZDUSD",
+     "USDJPY",
+     "XTIUSD"
+    ],
+    "timeframe": "h4",
+    "class": "B",
+    "context": [],
+    "series": [
+     "cot:legacy:067651:Noncommercial Positions-Long (All)",
+     "cot:legacy:067651:Noncommercial Positions-Short (All)",
+     "cot:legacy:097741:Noncommercial Positions-Long (All)",
+     "cot:legacy:097741:Noncommercial Positions-Short (All)",
+     "cot:legacy:112741:Noncommercial Positions-Long (All)",
+     "cot:legacy:112741:Noncommercial Positions-Short (All)"
+    ],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M40408",
+   "def_hash": "f56cd6d4080b7b803a16cd9f0a4580ac946be4fe786080aa71cd459d93973a26",
+   "job": {
+    "idea_id": "M40408",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M40408",
+    "def_hash": "f56cd6d4080b7b803a16cd9f0a4580ac946be4fe786080aa71cd459d93973a26",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 5,
+      "mode": "follow",
+      "slow": 100
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "r": 1.5,
+      "type": "tp"
+     },
+     "family": "MAX",
+     "filters": {
+      "vol": "mid"
+     },
+     "series": [],
+     "stop_atr": 1.0,
+     "symbols": [
+      "CHFJPY",
+      "GBPCAD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "CHFJPY",
+     "GBPCAD"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {
+     "vol": "mid"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M42228",
+   "def_hash": "5db551e58e9e777062fa1599789f8b2db0803e156b3d3d6bfb0bd9c3fa24b49b",
+   "job": {
+    "idea_id": "M42228",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M42228",
+    "def_hash": "5db551e58e9e777062fa1599789f8b2db0803e156b3d3d6bfb0bd9c3fa24b49b",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "T": 70,
+      "mode": "fade"
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "COT",
+     "filters": {
+      "session": "asia"
+     },
+     "series": [
+      "cot:legacy:097741:Noncommercial Positions-Long (All)",
+      "cot:legacy:097741:Noncommercial Positions-Short (All)"
+     ],
+     "stop_atr": 2.5,
+     "symbols": [
+      "USDJPY"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "USDJPY"
+    ],
+    "timeframe": "m15",
+    "class": "B",
+    "context": [],
+    "series": [
+     "cot:legacy:097741:Noncommercial Positions-Long (All)",
+     "cot:legacy:097741:Noncommercial Positions-Short (All)"
+    ],
+    "filters": {
+     "session": "asia"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M42844",
+   "def_hash": "57fa2668ec134140945d75a2d2cc4da25723bb377bdb521ecc684530df74ff1c",
+   "job": {
+    "idea_id": "M42844",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M42844",
+    "def_hash": "57fa2668ec134140945d75a2d2cc4da25723bb377bdb521ecc684530df74ff1c",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 20,
+      "mode": "fade",
+      "slow": 100
+     },
+     "class": "C",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "MAX",
+     "filters": {},
+     "series": [],
+     "stop_atr": 1.5,
+     "symbols": [
+      "AUDNZD",
+      "DE40",
+      "EURJPY",
+      "NZDCHF"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDNZD",
+     "DE40",
+     "EURJPY",
+     "NZDCHF"
+    ],
+    "timeframe": "m15",
+    "class": "C",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M45590",
+   "def_hash": "c9bdafcd0f452c7f2e5808a4cfdf38759ea89b89cdc6d7e8d62024848156631a",
+   "job": {
+    "idea_id": "M45590",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M45590",
+    "def_hash": "c9bdafcd0f452c7f2e5808a4cfdf38759ea89b89cdc6d7e8d62024848156631a",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "H": 8,
+      "m": 1,
+      "mode": "follow"
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "TOD",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.5,
+     "symbols": [
+      "AUDUSD",
+      "GBPUSD",
+      "NZDUSD",
+      "USDCAD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDUSD",
+     "GBPUSD",
+     "NZDUSD",
+     "USDCAD"
+    ],
+    "timeframe": "m15",
+    "class": "A",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M45604",
+   "def_hash": "e36ffc9cb232da2a2324db339e5ab1ff9f34c85f14c402f30df53e58966996c1",
+   "job": {
+    "idea_id": "M45604",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M45604",
+    "def_hash": "e36ffc9cb232da2a2324db339e5ab1ff9f34c85f14c402f30df53e58966996c1",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "n": 10,
+      "relation": "opposite"
+     },
+     "class": "A",
+     "context": [
+      "NZDCAD"
+     ],
+     "exit": {
+      "type": "none"
+     },
+     "family": "CTX",
+     "filters": {
+      "session": "asia",
+      "vol": "low"
+     },
+     "series": [],
+     "stop_atr": 2.0,
+     "symbols": [
+      "AUDJPY",
+      "EURCHF",
+      "UK100"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "AUDJPY",
+     "EURCHF",
+     "UK100"
+    ],
+    "timeframe": "m15",
+    "class": "A",
+    "context": [
+     "NZDCAD"
+    ],
+    "series": [],
+    "filters": {
+     "session": "asia",
+     "vol": "low"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M47008",
+   "def_hash": "7255d98e057042fbb039597df38bc6c03e1c3d9779c52319855803827a953eb9",
+   "job": {
+    "idea_id": "M47008",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M47008",
+    "def_hash": "7255d98e057042fbb039597df38bc6c03e1c3d9779c52319855803827a953eb9",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "p": 5,
+      "t": 100
+     },
+     "class": "A",
+     "context": [],
+     "exit": {
+      "r": 1.0,
+      "type": "tp"
+     },
+     "family": "PULL",
+     "filters": {
+      "vol": "mid"
+     },
+     "series": [],
+     "stop_atr": 3.0,
+     "symbols": [
+      "AUDCHF",
+      "AUDUSD"
+     ],
+     "timeframe": "h4"
+    },
+    "symbols": [
+     "AUDCHF",
+     "AUDUSD"
+    ],
+    "timeframe": "h4",
+    "class": "A",
+    "context": [],
+    "series": [],
+    "filters": {
+     "vol": "mid"
+    },
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  },
+  {
+   "rule_id": "M49857",
+   "def_hash": "a2b87bc0a6a1d5a10ff63a9e74169cee3c4f670f9f039480cbe600bbe56449ab",
+   "job": {
+    "idea_id": "M49857",
+    "card": "mining/SPEC.md",
+    "lane": "mining",
+    "stage": "screen",
+    "rule_id": "M49857",
+    "def_hash": "a2b87bc0a6a1d5a10ff63a9e74169cee3c4f670f9f039480cbe600bbe56449ab",
+    "strategy": "mining/composer.py:intents",
+    "params": {
+     "block": {
+      "fast": 10,
+      "mode": "follow",
+      "slow": 200
+     },
+     "class": "B",
+     "context": [],
+     "exit": {
+      "type": "none"
+     },
+     "family": "MAX",
+     "filters": {},
+     "series": [],
+     "stop_atr": 2.5,
+     "symbols": [
+      "GBPNZD"
+     ],
+     "timeframe": "m15"
+    },
+    "symbols": [
+     "GBPNZD"
+    ],
+    "timeframe": "m15",
+    "class": "B",
+    "context": [],
+    "series": [],
+    "filters": {},
+    "period": [
+     "2014-11",
+     "2024-12"
+    ],
+    "modes": [
+     "M0",
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "stress": {
+     "spread_mult": 1.0,
+     "swap_mult": 1.0,
+     "zero_positive_swap": false
+    }
+   }
+  }
+ ]
+}

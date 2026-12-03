@@ -25,6 +25,7 @@ import glob
 import hashlib
 import os
 import re
+import zlib
 from functools import lru_cache
 
 import numpy as np
@@ -32,7 +33,9 @@ import numpy as np
 from engine.timeutil import NY
 
 RESEARCH_END_MS = int(dt.datetime(2025, 1, 1, tzinfo=dt.timezone.utc).timestamp() * 1000)     # releases strictly before this
-SERIES_ROOT = os.path.expanduser("~/Projects/Algo Trading/data/series-2014-2024")     # built by tools/series; raw files outside it
+from engine import locked as _LK                          # noqa: E402
+SERIES_ROOT = _LK.path("series") if _LK.active() else \
+    os.path.expanduser("~/Projects/Algo Trading/data/series-2014-2024")                  # built by tools/series; raw files outside it
 D = dt.date
 
 
@@ -118,6 +121,11 @@ def ny_ms(d, hour, minute):
     return int(dt.datetime(d.year, d.month, d.day, hour, minute, tzinfo=ZoneInfo(NY)).timestamp() * 1000)
 
 
+def dgs_release_ms(day):
+    """DESIGN A14 §2.8 (gatekeeper 2026-11-17): a Treasury yield for day d is visible from the next US business day at 16:30 New York."""
+    return ny_ms(next_business(day), 16, 30)
+
+
 def cot_release_ms(asof):
     return ny_ms(cot_release_date(asof), 15, 30)
 
@@ -181,18 +189,32 @@ def _load(kind, name, root=None):
 
 
 COT_REPORTS = ("legacy", "disagg", "tff")
-VIX_NAMES = ("VIX", "VIX3M", "VIX9D")
+VIX_NAMES = ("VIX", "VIX3M", "VIX9D", "OVX", "GVZ", "VVIX", "SKEW")
+CLOSE_ONLY = ("OVX", "GVZ", "VVIX", "SKEW")                      # CBOE files with one daily value: field 'close' only
+DGS_NAMES = ("DGS3MO", "DGS2", "DGS10")
+RATE_COUNTRIES = ("JP", "UK", "CA", "DE", "CH", "AU")             # A16 §2 (docs): the store decides which exist (US: dgs:)
+RATE_TENORS = ("2y", "10y")
 CALENDARS = ("monthly_expiry", "quarterly_expiry", "index_roll")
 
 
 def parse_name(name):
     """'cot:<legacy|disagg|tff>:<market code>:<column>', 'vix:<VIX|VIX3M|VIX9D>:<open|high|low|close>',
+    'dgs:<DGS3MO|DGS2|DGS10>' (US Treasury constant-maturity yields, FRED / H.15),
+    'rates:<country>:<2y|10y>' (official daily government yields, A16 §2; the store holds JP UK CA DE CH AU),
+    'fred:<ID>' (FRED series built by tools/series/build_fred.py: DFII10, T10YIE, DTWEXBGS, WALCL),
     'calendar:<monthly_expiry|quarterly_expiry|index_roll>' -> tuple; anything else is refused."""
     parts = name.split(":", 3)
     if parts[0] == "cot" and len(parts) == 4 and parts[1] in COT_REPORTS and parts[2] and parts[3]:
         return tuple(parts)
-    if parts[0] == "vix" and len(parts) == 3 and parts[1] in VIX_NAMES and parts[2] in ("open", "high", "low", "close"):
+    if parts[0] == "vix" and len(parts) == 3 and parts[1] in VIX_NAMES and parts[2] in ("open", "high", "low", "close") \
+            and (parts[1] not in CLOSE_ONLY or parts[2] == "close"):
         return tuple(parts)
+    if parts[0] == "dgs" and len(parts) == 2 and parts[1] in DGS_NAMES:
+        return tuple(parts)
+    if parts[0] == "rates" and len(parts) == 3 and re.fullmatch(r"[A-Z]{2}", parts[1]) and parts[2] in RATE_TENORS:
+        return tuple(parts)                                       # a country the store doesn't hold is refused by series()
+    if parts[0] == "fred" and len(parts) == 2 and re.fullmatch(r"[A-Z0-9]+", parts[1]):
+        return tuple(parts)                                       # a FRED id the store doesn't hold is refused by series()
     if parts[0] == "calendar" and len(parts) == 2 and parts[1] in CALENDARS:
         return tuple(parts)
     raise ValueError(f"outside series {name!r}: not a known series (A14 §2; see engine/STRATEGY-API.md)")
@@ -213,23 +235,43 @@ def series(name, root=None):
     if p[0] == "vix":
         z = _load("vix", p[1], root)
         return z["release_ms"], z[p[2]], z["day"]
+    if p[0] == "dgs":
+        z = _load("dgs", p[1], root)
+        return z["release_ms"], z["value"], z["day"]
+    if p[0] == "rates":
+        z = _load("rates", f"{p[1]}_{p[2]}", root)
+        return z["release_ms"], z["value"], z["day"]
+    if p[0] == "fred":
+        z = _load("fred", p[1], root)
+        return z["release_ms"], z["value"], z["day"]
     raise ValueError(f"{name}: a calendar has no release times; use calendar_dates")
 
 
 def calendar_dates(name):
     """Rule-derived event dates (UTC ms of 00:00 New York on that date), known in advance."""
     kind = parse_name(name)[1]
-    return np.array([ny_ms(d, 0, 0) for d, k in calendar(2010, 2024) if k == kind], np.int64)
+    return np.array([ny_ms(d, 0, 0) for d, k in calendar(2010, _LK.last_year(2024)) if k == kind], np.int64)
 
 
-def outside(names, close_ms, root=None):
-    """ctx["series"] for a job: per declared name, aligned {"value", "release_ms", "age_ms"} (calendars: {"dates_ms"})."""
+def cot_perturbed(name, values, seed, pct):
+    """DESIGN A14 item 7 (G2 stress, COT cards): every COT position value x (1 +- pct / 100), the sign drawn per value from a
+    generator seeded by (seed, the series name), so every symbol, grid point and run sees the same perturbed series."""
+    v = np.asarray(values, float)
+    rng = np.random.default_rng([int(seed), zlib.crc32(name.encode())])
+    return v * (1.0 + rng.choice(np.array([-1.0, 1.0]), len(v)) * float(pct) / 100.0)
+
+
+def outside(names, close_ms, root=None, cot_perturb=None):
+    """ctx["series"] for a job: per declared name, aligned {"value", "release_ms", "age_ms"} (calendars: {"dates_ms"}).
+    cot_perturb {"seed", "pct"}: the A14 G2 stress, applied to the COT series' values before alignment (other series unchanged)."""
     out = {}
     for n in names:
         if n.startswith("calendar:"):
             out[n] = {"dates_ms": calendar_dates(n)}
         else:
             r, v, o = series(n, root)
+            if cot_perturb and n.startswith("cot:"):
+                v = cot_perturbed(n, v, cot_perturb["seed"], cot_perturb["pct"])
             out[n] = align(r, v, close_ms, o)
     return out
 
@@ -237,7 +279,7 @@ def outside(names, close_ms, root=None):
 def store_hash(names, root=None):
     """Hash of the store files the declared series read (for the ledger row's data_hash)."""
     h = hashlib.sha256()
-    for kind, name in sorted({("cot", parse_name(n)[1]) if n.startswith("cot:") else ("vix", parse_name(n)[1])
+    for kind, name in sorted({(parse_name(n)[0], "_".join(parse_name(n)[1:3]) if n.startswith("rates:") else parse_name(n)[1])
                               for n in names if not n.startswith("calendar:")}):
         h.update(f"{kind}/{name}".encode() + open(os.path.join(root or SERIES_ROOT, kind, name + ".npz"), "rb").read())
     return h.hexdigest()[:12]

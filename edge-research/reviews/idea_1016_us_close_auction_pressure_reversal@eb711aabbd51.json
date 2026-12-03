@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1016_us_close_auction_pressure_reversal.py",
+ "commit": "eb711aabbd51c800b0617b4ec22cbe1c835af915",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1016-us-close-auction-pressure-reversal.md",
+ "card_commit": "09296350e34f664bef5863a0b90031c21e7daed6",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:35",
+ "report": "idea_1016_us_close_auction_pressure_reversal@eb711aabbd51.md"
+}

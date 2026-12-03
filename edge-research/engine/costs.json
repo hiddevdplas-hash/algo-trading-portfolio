@@ -1,0 +1,3563 @@
+{
+ "version": "v2",
+ "built_utc": "2026-11-11 20:45",
+ "judged_on": "ftmo",
+ "shown": [
+  "ic"
+ ],
+ "rules": {
+  "spread": "fills on IC ticks; FTMO = bid - a/2, ask + a/2, a = add-on bp x mid (by New York hour where given); IC = raw ticks",
+  "commission": "round trip, charged at the close, converted to price units of the symbol per unit",
+  "swap": "per night held over 17:00 New York; triple on swap_3day; per unit = P x (carry - markup)/365 (%/yr), carry long = r_base - r_quote, short = -(r_base - r_quote); oil: P x min(fixed_pct, 0)/365 (DESIGN A2)",
+  "slippage": "limit 0; stop and market: one extra spread inside +-2.5 min of a high-impact release",
+  "stress_G2": {
+   "spread_mult": 1.5,
+   "swap_mult_class_BC": 1.5,
+   "positive_swap": 0.0
+  }
+ },
+ "rates_now_2026_11": {
+  "USD": 4.0,
+  "EUR": 2.5,
+  "GBP": 4.0,
+  "AUD": 4.85,
+  "CAD": 2.5,
+  "CHF": 0.0,
+  "NZD": 2.63,
+  "JPY": 1.13,
+  "HKD": 2.91,
+  "_implied_NZD": {
+   "n_pairs": 6,
+   "values": [
+    2.61,
+    2.65,
+    2.59,
+    2.76,
+    2.89,
+    2.54
+   ]
+  },
+  "_implied_JPY": {
+   "n_pairs": 7,
+   "values": [
+    1.1,
+    1.17,
+    1.37,
+    1.06,
+    1.07,
+    1.44,
+    1.13
+   ]
+  },
+  "_implied_HKD": {
+   "n_pairs": 1,
+   "values": [
+    2.91
+   ]
+  }
+ },
+ "swap_fit_quality": {
+  "ic": {
+   "fx": {
+    "n": 28,
+    "long_median": 0.92,
+    "long_range": [
+     0.33,
+     1.81
+    ],
+    "short_median": 1.02,
+    "short_range": [
+     0.34,
+     2.51
+    ]
+   },
+   "index": {
+    "n": 10,
+    "long_median": 5.64,
+    "long_range": [
+     5.47,
+     6.06
+    ],
+    "short_median": 5.27,
+    "short_range": [
+     5.07,
+     5.49
+    ]
+   },
+   "metal": {
+    "n": 2,
+    "long_median": 0.83,
+    "long_range": [
+     0.81,
+     0.86
+    ],
+    "short_median": 0.72,
+    "short_range": [
+     0.7,
+     0.74
+    ]
+   }
+  },
+  "ftmo": {
+   "fx": {
+    "n": 28,
+    "long_median": 1.5,
+    "long_range": [
+     0.84,
+     4.4
+    ],
+    "short_median": 1.37,
+    "short_range": [
+     0.7,
+     5.49
+    ]
+   },
+   "index": {
+    "n": 6,
+    "long_median": 4.72,
+    "long_range": [
+     4.37,
+     4.94
+    ],
+    "short_median": 3.56,
+    "short_range": [
+     3.2,
+     3.78
+    ]
+   },
+   "metal": {
+    "n": 2,
+    "long_median": 3.23,
+    "long_range": [
+     1.3,
+     5.16
+    ],
+    "short_median": 4.22,
+    "short_range": [
+     4.07,
+     4.37
+    ]
+   }
+  }
+ },
+ "flags": [
+  "FTMO UK100 long swap is positive today (10.1%/yr): treated as not credible; the median FTMO index markup is used."
+ ],
+ "addon_detail": {
+  "AUDCAD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 6358333,
+   "ic_ticks": 28419741,
+   "ic_median_bp": 0.6265,
+   "ftmo_median_bp": 3.0536,
+   "addon_bp": 2.4271,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    2.4146,
+    2.4158,
+    1.6061,
+    1.5781,
+    1.5885,
+    1.6009,
+    1.5998,
+    1.6549,
+    1.6539,
+    1.6449,
+    1.6588,
+    1.6623,
+    2.5103,
+    2.4578,
+    2.5039,
+    2.5096,
+    2.5243,
+    0.0,
+    2.9457,
+    2.2964,
+    2.3603,
+    2.3689,
+    2.3555,
+    2.3989
+   ],
+   "mid": 0.950175,
+   "final_bp": 2.4271,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "AUDCHF": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 5331034,
+   "ic_ticks": 26666756,
+   "ic_median_bp": 0.5564,
+   "ftmo_median_bp": 3.2531,
+   "addon_bp": 2.6967,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    3.8372,
+    3.8778,
+    2.6802,
+    2.5966,
+    2.5966,
+    2.5973,
+    2.597,
+    2.6162,
+    2.614,
+    2.6211,
+    2.6228,
+    2.6259,
+    3.7274,
+    3.7401,
+    3.7607,
+    3.5936,
+    3.8391,
+    7.8253,
+    4.7379,
+    3.7027,
+    3.8381,
+    3.8524,
+    3.8625,
+    3.8534
+   ],
+   "mid": 0.664315,
+   "final_bp": 2.6967,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "AUDJPY": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 6024889,
+   "ic_ticks": 29080707,
+   "ic_median_bp": 0.4776,
+   "ftmo_median_bp": 2.4225,
+   "addon_bp": 1.9449,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 76.997,
+   "final_bp": 1.9449,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "AUDNZD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 5942149,
+   "ic_ticks": 26463338,
+   "ic_median_bp": 0.6638,
+   "ftmo_median_bp": 2.7919,
+   "addon_bp": 2.128,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    2.0556,
+    2.1284,
+    2.1322,
+    2.1273,
+    2.1242,
+    2.1251,
+    2.125,
+    2.1314,
+    2.1312,
+    2.1294,
+    2.1313,
+    2.1325,
+    2.1332,
+    2.0626,
+    2.0584,
+    1.9758,
+    2.7845,
+    4.4313,
+    2.4609,
+    1.9681,
+    2.0549,
+    2.057,
+    2.0599,
+    2.0565
+   ],
+   "mid": 1.0730300000000002,
+   "final_bp": 2.128,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "AUDUSD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 21178137,
+   "ic_ticks": 23708317,
+   "ic_median_bp": 0.2606,
+   "ftmo_median_bp": 0.7296,
+   "addon_bp": 0.469,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 0.7322200000000001,
+   "report_2025_26_bp": 0.4277,
+   "final_bp": 0.469,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "AUS200": {
+   "status": "not_measured_2020",
+   "final_bp": 0.175,
+   "source": "median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC",
+   "flag": "add-on not measured for this symbol"
+  },
+  "CADCHF": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 3697598,
+   "ic_ticks": 20941410,
+   "ic_median_bp": 0.7114,
+   "ftmo_median_bp": 2.8902,
+   "addon_bp": 2.1788,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    2.0667,
+    3.1539,
+    2.1731,
+    2.1868,
+    2.199,
+    2.2047,
+    2.2086,
+    2.3004,
+    2.3035,
+    2.3017,
+    2.3036,
+    2.305,
+    2.2842,
+    2.2896,
+    2.2919,
+    2.1634,
+    3.2153,
+    4.5665,
+    4.118,
+    3.1875,
+    3.0677,
+    2.0568,
+    2.0556,
+    2.0567
+   ],
+   "mid": 0.69677,
+   "final_bp": 2.1788,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "CADJPY": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 4390521,
+   "ic_ticks": 25508351,
+   "ic_median_bp": 0.4913,
+   "ftmo_median_bp": 2.4771,
+   "addon_bp": 1.9858,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 80.561,
+   "final_bp": 1.9858,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "CHFJPY": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 5697858,
+   "ic_ticks": 27920130,
+   "ic_median_bp": 0.5249,
+   "ftmo_median_bp": 2.4717,
+   "addon_bp": 1.9468,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    1.1632,
+    1.8609,
+    1.2724,
+    1.2824,
+    1.2835,
+    1.2864,
+    1.2838,
+    1.3033,
+    1.3103,
+    1.3075,
+    1.3481,
+    1.3523,
+    1.3339,
+    1.9737,
+    2.0305,
+    2.032,
+    1.9922,
+    0.0,
+    2.2663,
+    1.7932,
+    1.8489,
+    1.8054,
+    1.7962,
+    1.1518
+   ],
+   "mid": 116.297,
+   "final_bp": 1.9468,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "DE40": {
+   "status": "not_measured_2020",
+   "report_2025_26_bp": 0.3343,
+   "final_bp": 0.3343,
+   "source": "feed report 2025-07 -> 2026-10 (flat)"
+  },
+  "EURAUD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 10446601,
+   "ic_ticks": 38699594,
+   "ic_median_bp": 0.4436,
+   "ftmo_median_bp": 1.8425,
+   "addon_bp": 1.3989,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 1.622525,
+   "final_bp": 1.3989,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "EURCAD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 8415230,
+   "ic_ticks": 35785531,
+   "ic_median_bp": 0.4522,
+   "ftmo_median_bp": 1.9571,
+   "addon_bp": 1.505,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 1.534675,
+   "final_bp": 1.505,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "EURCHF": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 17377597,
+   "ic_ticks": 19833521,
+   "ic_median_bp": 0.3602,
+   "ftmo_median_bp": 1.019,
+   "addon_bp": 0.6588,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 1.07864,
+   "final_bp": 0.6588,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "EURGBP": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 20841850,
+   "ic_ticks": 23759727,
+   "ic_median_bp": 0.3284,
+   "ftmo_median_bp": 1.1062,
+   "addon_bp": 0.7778,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    0.775,
+    0.773,
+    0.7712,
+    0.8646,
+    0.8153,
+    0.8025,
+    0.7845,
+    0.7986,
+    0.8069,
+    0.7922,
+    0.7792,
+    0.8021,
+    0.8708,
+    0.8759,
+    0.8889,
+    0.896,
+    1.2305,
+    3.1881,
+    1.1801,
+    0.8891,
+    0.8677,
+    0.8638,
+    0.7979,
+    0.7834
+   ],
+   "mid": 0.891645,
+   "final_bp": 0.7778,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "EURJPY": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 27943879,
+   "ic_ticks": 30948903,
+   "ic_median_bp": 0.1592,
+   "ftmo_median_bp": 0.5751,
+   "addon_bp": 0.4159,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 125.281,
+   "report_2025_26_bp": 0.5062,
+   "final_bp": 0.5062,
+   "source": "feed report 2025-07 -> 2026-10 (larger than 2020-21)"
+  },
+  "EURNZD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 9819497,
+   "ic_ticks": 28610757,
+   "ic_median_bp": 0.763,
+   "ftmo_median_bp": 2.8014,
+   "addon_bp": 2.0384,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    1.6105,
+    1.6239,
+    1.6579,
+    1.6712,
+    1.6632,
+    1.6727,
+    1.6637,
+    1.7093,
+    1.7093,
+    1.7019,
+    2.0511,
+    1.7425,
+    2.1232,
+    2.1496,
+    2.1925,
+    2.537,
+    3.1934,
+    0.0,
+    3.1494,
+    1.9347,
+    1.9505,
+    1.9543,
+    1.9539,
+    1.6075
+   ],
+   "mid": 1.730575,
+   "final_bp": 2.0384,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "EURUSD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 22047994,
+   "ic_ticks": 20354052,
+   "ic_median_bp": 0.0,
+   "ftmo_median_bp": 0.3351,
+   "addon_bp": 0.3351,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 1.18342,
+   "report_2025_26_bp": 0.089,
+   "final_bp": 0.3351,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "F40": {
+   "status": "not_measured_2020",
+   "final_bp": 0.175,
+   "source": "median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC",
+   "flag": "add-on not measured for this symbol"
+  },
+  "GBPAUD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 12679381,
+   "ic_ticks": 41967680,
+   "ic_median_bp": 0.5635,
+   "ftmo_median_bp": 2.7442,
+   "addon_bp": 2.1807,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    2.1154,
+    2.1147,
+    2.1646,
+    2.1532,
+    2.1576,
+    2.1316,
+    2.1258,
+    2.1881,
+    2.2217,
+    2.2088,
+    2.2113,
+    2.1962,
+    1.7254,
+    1.7319,
+    1.7464,
+    2.0309,
+    2.6398,
+    0.0,
+    3.0786,
+    2.3952,
+    2.0822,
+    2.086,
+    2.1153,
+    2.1128
+   ],
+   "mid": 1.8101349999999998,
+   "final_bp": 2.1807,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "GBPCAD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 10036027,
+   "ic_ticks": 41555722,
+   "ic_median_bp": 0.6355,
+   "ftmo_median_bp": 2.3317,
+   "addon_bp": 1.6962,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    1.5781,
+    1.5787,
+    1.684,
+    1.7445,
+    1.7449,
+    1.7425,
+    1.7398,
+    1.7503,
+    1.7482,
+    1.7424,
+    1.7464,
+    1.7508,
+    1.7095,
+    1.7313,
+    1.737,
+    1.6722,
+    2.1725,
+    0.0,
+    2.591,
+    1.8615,
+    1.487,
+    1.5318,
+    1.5519,
+    1.5739
+   ],
+   "mid": 1.72473,
+   "final_bp": 1.6962,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "GBPCHF": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 26339393,
+   "ic_ticks": 30103687,
+   "ic_median_bp": 0.7546,
+   "ftmo_median_bp": 1.8855,
+   "addon_bp": 1.1309,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    1.2725,
+    1.2694,
+    0.9332,
+    0.9557,
+    0.9667,
+    0.9626,
+    0.9466,
+    0.9857,
+    1.0131,
+    0.9876,
+    0.9568,
+    0.9671,
+    1.272,
+    1.2675,
+    1.3102,
+    1.447,
+    1.9194,
+    0.0,
+    1.9419,
+    1.4624,
+    1.3221,
+    1.3035,
+    1.2774,
+    1.2673
+   ],
+   "mid": 1.20548,
+   "final_bp": 1.1309,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "GBPJPY": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 31000425,
+   "ic_ticks": 38434800,
+   "ic_median_bp": 0.375,
+   "ftmo_median_bp": 1.053,
+   "addon_bp": 0.678,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 139.017,
+   "final_bp": 0.678,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "GBPNZD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 11718919,
+   "ic_ticks": 31512271,
+   "ic_median_bp": 1.0319,
+   "ftmo_median_bp": 3.123,
+   "addon_bp": 2.0912,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    2.5212,
+    2.8053,
+    2.1252,
+    1.705,
+    2.0043,
+    2.0415,
+    2.0291,
+    2.0004,
+    2.0712,
+    2.0433,
+    2.0822,
+    2.0558,
+    1.7364,
+    2.0961,
+    2.076,
+    1.9214,
+    2.7564,
+    0.2445,
+    4.1208,
+    3.1745,
+    2.8631,
+    2.9109,
+    2.8996,
+    2.7258
+   ],
+   "mid": 1.94332,
+   "final_bp": 2.0912,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "GBPUSD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 21669312,
+   "ic_ticks": 26004165,
+   "ic_median_bp": 0.1435,
+   "ftmo_median_bp": 0.7289,
+   "addon_bp": 0.5854,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    0.5703,
+    0.5462,
+    0.5751,
+    0.6407,
+    0.6388,
+    0.6287,
+    0.6185,
+    0.6279,
+    0.6285,
+    0.6097,
+    0.6091,
+    0.6322,
+    0.6521,
+    0.6706,
+    0.6784,
+    0.6325,
+    0.6945,
+    0.0,
+    0.6561,
+    0.5693,
+    0.5664,
+    0.5646,
+    0.5686,
+    0.5703
+   ],
+   "mid": 1.3200949999999998,
+   "report_2025_26_bp": 0.223,
+   "final_bp": 0.5854,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "HK50": {
+   "status": "not_measured_2020",
+   "final_bp": 0.175,
+   "source": "median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC",
+   "flag": "add-on not measured for this symbol"
+  },
+  "JP225": {
+   "status": "measured_2025_26",
+   "ic_median_bp": 0.6137,
+   "ftmo_median_bp": 1.4912,
+   "final_bp": 0.8775,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    1.1616,
+    1.2006,
+    0.798,
+    0.689,
+    0.8042,
+    0.8129,
+    0.8122,
+    0.8146,
+    0.8087,
+    0.7758,
+    0.7725,
+    0.775,
+    0.7728,
+    0.7724,
+    0.7723,
+    0.7878,
+    0.8757,
+    0.8775,
+    2.2055,
+    0.8698,
+    1.1957,
+    1.1923,
+    1.1789,
+    1.1722
+   ],
+   "source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+  },
+  "NZDCAD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 5355184,
+   "ic_ticks": 24340923,
+   "ic_median_bp": 1.0422,
+   "ftmo_median_bp": 3.3566,
+   "addon_bp": 2.3145,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 0.88225,
+   "final_bp": 2.3145,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "NZDCHF": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 3950592,
+   "ic_ticks": 20391017,
+   "ic_median_bp": 0.7728,
+   "ftmo_median_bp": 3.314,
+   "addon_bp": 2.5412,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    3.6867,
+    3.6851,
+    2.4736,
+    2.4676,
+    2.4928,
+    2.5651,
+    2.5063,
+    2.577,
+    2.5155,
+    2.592,
+    2.6066,
+    2.6067,
+    2.7583,
+    3.8697,
+    3.8979,
+    3.8249,
+    4.0714,
+    7.7103,
+    4.7252,
+    3.6088,
+    3.6624,
+    3.6691,
+    3.699,
+    3.6887
+   ],
+   "mid": 0.6214999999999999,
+   "final_bp": 2.5412,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "NZDJPY": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 5019657,
+   "ic_ticks": 26265446,
+   "ic_median_bp": 0.6969,
+   "ftmo_median_bp": 2.881,
+   "addon_bp": 2.1841,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 71.748,
+   "final_bp": 2.1841,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "NZDUSD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 16604763,
+   "ic_ticks": 17877555,
+   "ic_median_bp": 0.4467,
+   "ftmo_median_bp": 1.2131,
+   "addon_bp": 0.7664,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    0.7834,
+    0.77,
+    0.7454,
+    0.756,
+    0.7607,
+    0.773,
+    0.7607,
+    0.7367,
+    0.7536,
+    0.7327,
+    0.7382,
+    0.7185,
+    0.7526,
+    0.7738,
+    0.7917,
+    0.9036,
+    0.9279,
+    1.6333,
+    0.9026,
+    0.7168,
+    0.7881,
+    0.7836,
+    0.7846,
+    0.7761
+   ],
+   "mid": 0.6885950000000001,
+   "final_bp": 0.7664,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "STOXX50": {
+   "status": "measured_2025_26",
+   "ic_median_bp": 1.6925,
+   "ftmo_median_bp": 2.6626,
+   "final_bp": 0.9701,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+  },
+  "UK100": {
+   "status": "not_measured_2020",
+   "report_2025_26_bp": 0.0,
+   "final_bp": 0.0,
+   "source": "feed report 2025-07 -> 2026-10 (flat)"
+  },
+  "US30": {
+   "status": "not_measured_2020",
+   "report_2025_26_bp": 0.1675,
+   "final_bp": 0.1675,
+   "source": "feed report 2025-07 -> 2026-10 (flat)"
+  },
+  "US500": {
+   "status": "not_measured_2020",
+   "report_2025_26_bp": 0.0778,
+   "final_bp": 0.0778,
+   "source": "feed report 2025-07 -> 2026-10 (flat)"
+  },
+  "USDCAD": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 20013698,
+   "ic_ticks": 22103301,
+   "ic_median_bp": 0.1563,
+   "ftmo_median_bp": 0.7272,
+   "addon_bp": 0.5709,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 1.314835,
+   "final_bp": 0.5709,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "USDCHF": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 14112195,
+   "ic_ticks": 16486149,
+   "ic_median_bp": 0.1112,
+   "ftmo_median_bp": 0.8777,
+   "addon_bp": 0.7664,
+   "hourly": true,
+   "addon_bp_by_ny_hour": [
+    0.6547,
+    0.6728,
+    0.7685,
+    0.773,
+    0.7709,
+    0.7674,
+    0.7639,
+    0.7643,
+    0.765,
+    0.7421,
+    0.7451,
+    0.7649,
+    0.7655,
+    0.7659,
+    0.7663,
+    0.7716,
+    0.8791,
+    1.8114,
+    1.0285,
+    0.6527,
+    0.6608,
+    0.6606,
+    0.663,
+    0.6555
+   ],
+   "mid": 0.91609,
+   "final_bp": 0.7664,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "USDJPY": {
+   "status": "measured",
+   "window": [
+    "2020-04-01",
+    "2021-06-30"
+   ],
+   "ftmo_ticks": 17410632,
+   "ic_ticks": 17059564,
+   "ic_median_bp": 0.0,
+   "ftmo_median_bp": 0.3687,
+   "addon_bp": 0.3687,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "mid": 106.8815,
+   "report_2025_26_bp": 0.2526,
+   "final_bp": 0.3687,
+   "source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+  },
+  "USTEC": {
+   "status": "not_measured_2020",
+   "report_2025_26_bp": 0.175,
+   "final_bp": 0.175,
+   "source": "feed report 2025-07 -> 2026-10 (flat)"
+  },
+  "XAGUSD": {
+   "status": "measured_2025_26",
+   "ic_median_bp": 4.1829,
+   "ftmo_median_bp": 8.5464,
+   "final_bp": 4.3635,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+  },
+  "XAUUSD": {
+   "status": "not_measured_2020",
+   "report_2025_26_bp": 0.8495,
+   "final_bp": 0.8495,
+   "source": "feed report 2025-07 -> 2026-10 (flat)"
+  },
+  "XBRUSD": {
+   "status": "measured_2025_26",
+   "ic_median_bp": 1.0616,
+   "ftmo_median_bp": 7.1698,
+   "final_bp": 6.1082,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+  },
+  "XTIUSD": {
+   "status": "measured_2025_26",
+   "ic_median_bp": 2.2359,
+   "ftmo_median_bp": 8.4618,
+   "final_bp": 6.2259,
+   "hourly": false,
+   "addon_bp_by_ny_hour": null,
+   "source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+  }
+ },
+ "symbols": {
+  "AUDCAD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "AUD",
+   "quote": "CAD",
+   "carry_base": "AUD",
+   "carry_quote": "CAD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "CAD",
+     "markup_long": 0.7719,
+     "markup_short": 0.9565,
+     "swap_now_long_pct": 1.5781,
+     "swap_now_short_pct": -3.3065
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "CAD",
+     "markup_long": 2.0945,
+     "markup_short": 1.3323,
+     "swap_now_long_pct": 0.2555,
+     "swap_now_short_pct": -3.6823,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.4271,
+    "spread_addon_bp_by_ny_hour": [
+     2.4146,
+     2.4158,
+     1.6061,
+     1.5781,
+     1.5885,
+     1.6009,
+     1.5998,
+     1.6549,
+     1.6539,
+     1.6449,
+     1.6588,
+     1.6623,
+     2.5103,
+     2.4578,
+     2.5039,
+     2.5096,
+     2.5243,
+     0.0,
+     2.9457,
+     2.2964,
+     2.3603,
+     2.3689,
+     2.3555,
+     2.3989
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "AUDCHF": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "AUD",
+   "quote": "CHF",
+   "carry_base": "AUD",
+   "carry_quote": "CHF",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "CHF",
+     "markup_long": 1.2334,
+     "markup_short": 1.802,
+     "swap_now_long_pct": 3.6166,
+     "swap_now_short_pct": -6.652
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "CHF",
+     "markup_long": 4.3979,
+     "markup_short": 2.4479,
+     "swap_now_long_pct": 0.4521,
+     "swap_now_short_pct": -7.2979,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.6967,
+    "spread_addon_bp_by_ny_hour": [
+     3.8372,
+     3.8778,
+     2.6802,
+     2.5966,
+     2.5966,
+     2.5973,
+     2.597,
+     2.6162,
+     2.614,
+     2.6211,
+     2.6228,
+     2.6259,
+     3.7274,
+     3.7401,
+     3.7607,
+     3.5936,
+     3.8391,
+     7.8253,
+     4.7379,
+     3.7027,
+     3.8381,
+     3.8524,
+     3.8625,
+     3.8534
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "AUDJPY": {
+   "class": "fx",
+   "digits": 3,
+   "lot_size": 100000.0,
+   "base": "AUD",
+   "quote": "JPY",
+   "carry_base": "AUD",
+   "carry_quote": "JPY",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "JPY",
+     "markup_long": 0.8233,
+     "markup_short": 0.8747,
+     "swap_now_long_pct": 2.8967,
+     "swap_now_short_pct": -4.5947
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "JPY",
+     "markup_long": 3.4403,
+     "markup_short": 1.3375,
+     "swap_now_long_pct": 0.2797,
+     "swap_now_short_pct": -5.0575,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 1.9449,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "AUDNZD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "AUD",
+   "quote": "NZD",
+   "carry_base": "AUD",
+   "carry_quote": "NZD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "NZD",
+     "markup_long": 0.7845,
+     "markup_short": 0.8268,
+     "swap_now_long_pct": 1.4355,
+     "swap_now_short_pct": -3.0468
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "NZD",
+     "markup_long": 1.9915,
+     "markup_short": 1.1519,
+     "swap_now_long_pct": 0.2285,
+     "swap_now_short_pct": -3.3719,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.128,
+    "spread_addon_bp_by_ny_hour": [
+     2.0556,
+     2.1284,
+     2.1322,
+     2.1273,
+     2.1242,
+     2.1251,
+     2.125,
+     2.1314,
+     2.1312,
+     2.1294,
+     2.1313,
+     2.1325,
+     2.1332,
+     2.0626,
+     2.0584,
+     1.9758,
+     2.7845,
+     4.4313,
+     2.4609,
+     1.9681,
+     2.0549,
+     2.057,
+     2.0599,
+     2.0565
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "AUDUSD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "AUD",
+   "quote": "USD",
+   "carry_base": "AUD",
+   "carry_quote": "USD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "USD",
+     "markup_long": 0.3297,
+     "markup_short": 0.3467,
+     "swap_now_long_pct": 0.5203,
+     "swap_now_short_pct": -1.1967
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "AUD",
+     "quote": "USD",
+     "markup_long": 2.0415,
+     "markup_short": 2.5112,
+     "swap_now_long_pct": -1.1915,
+     "swap_now_short_pct": -3.3612,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.469,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "AUS200": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "AUS200",
+   "quote": "AUD",
+   "carry_base": null,
+   "carry_quote": "AUD",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO swap estimated: IC markup + median FTMO-IC gap of the class",
+    "FTMO spread add-on from median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "AUD",
+     "markup_long": 5.8336,
+     "markup_short": 5.0675,
+     "swap_now_long_pct": -10.6836,
+     "swap_now_short_pct": -0.2175
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "AUD",
+     "markup_long": 4.9855,
+     "markup_short": 3.3354,
+     "source": "IC markup + median FTMO-IC gap of the class"
+    },
+    "spread_addon_bp": 0.175,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC"
+   }
+  },
+  "CADCHF": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "CAD",
+   "quote": "CHF",
+   "carry_base": "CAD",
+   "carry_quote": "CHF",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "CAD",
+     "quote": "CHF",
+     "markup_long": 1.0571,
+     "markup_short": 1.5152,
+     "swap_now_long_pct": 1.4429,
+     "swap_now_short_pct": -4.0152
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "CAD",
+     "quote": "CHF",
+     "markup_long": 1.9291,
+     "markup_short": 1.6344,
+     "swap_now_long_pct": 0.5709,
+     "swap_now_short_pct": -4.1344,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.1788,
+    "spread_addon_bp_by_ny_hour": [
+     2.0667,
+     3.1539,
+     2.1731,
+     2.1868,
+     2.199,
+     2.2047,
+     2.2086,
+     2.3004,
+     2.3035,
+     2.3017,
+     2.3036,
+     2.305,
+     2.2842,
+     2.2896,
+     2.2919,
+     2.1634,
+     3.2153,
+     4.5665,
+     4.118,
+     3.1875,
+     3.0677,
+     2.0568,
+     2.0556,
+     2.0567
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "CADJPY": {
+   "class": "fx",
+   "digits": 3,
+   "lot_size": 100000.0,
+   "base": "CAD",
+   "quote": "JPY",
+   "carry_base": "CAD",
+   "carry_quote": "JPY",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "CAD",
+     "quote": "JPY",
+     "markup_long": 0.6553,
+     "markup_short": 0.5792,
+     "swap_now_long_pct": 0.7147,
+     "swap_now_short_pct": -1.9492
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "CAD",
+     "quote": "JPY",
+     "markup_long": 1.0776,
+     "markup_short": 0.7026,
+     "swap_now_long_pct": 0.2924,
+     "swap_now_short_pct": -2.0726,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 1.9858,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "CHFJPY": {
+   "class": "fx",
+   "digits": 3,
+   "lot_size": 100000.0,
+   "base": "CHF",
+   "quote": "JPY",
+   "carry_base": "CHF",
+   "carry_quote": "JPY",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "CHF",
+     "quote": "JPY",
+     "markup_long": 0.8168,
+     "markup_short": 0.3362,
+     "swap_now_long_pct": -1.9468,
+     "swap_now_short_pct": 0.7938
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "CHF",
+     "quote": "JPY",
+     "markup_long": 1.0095,
+     "markup_short": 0.8314,
+     "swap_now_long_pct": -2.1395,
+     "swap_now_short_pct": 0.2986,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 1.9468,
+    "spread_addon_bp_by_ny_hour": [
+     1.1632,
+     1.8609,
+     1.2724,
+     1.2824,
+     1.2835,
+     1.2864,
+     1.2838,
+     1.3033,
+     1.3103,
+     1.3075,
+     1.3481,
+     1.3523,
+     1.3339,
+     1.9737,
+     2.0305,
+     2.032,
+     1.9922,
+     0.0,
+     2.2663,
+     1.7932,
+     1.8489,
+     1.8054,
+     1.7962,
+     1.1518
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "DE40": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "DE40",
+   "quote": "EUR",
+   "carry_base": null,
+   "carry_quote": "EUR",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "EUR",
+     "markup_long": 5.5645,
+     "markup_short": 5.2599,
+     "swap_now_long_pct": -8.0645,
+     "swap_now_short_pct": -2.7599
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "EUR",
+     "markup_long": 4.4726,
+     "markup_short": 3.2036,
+     "swap_now_long_pct": -6.9726,
+     "swap_now_short_pct": -0.7036,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.3343,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "feed report 2025-07 -> 2026-10 (flat)"
+   }
+  },
+  "EURAUD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "EUR",
+   "quote": "AUD",
+   "carry_base": "EUR",
+   "carry_quote": "AUD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "AUD",
+     "markup_long": 0.8126,
+     "markup_short": 0.9042,
+     "swap_now_long_pct": -3.1626,
+     "swap_now_short_pct": 1.4458
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "AUD",
+     "markup_long": 1.2622,
+     "markup_short": 1.7152,
+     "swap_now_long_pct": -3.6122,
+     "swap_now_short_pct": 0.6348,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 1.3989,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "EURCAD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "EUR",
+   "quote": "CAD",
+   "carry_base": "EUR",
+   "carry_quote": "CAD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "CAD",
+     "markup_long": 0.5338,
+     "markup_short": 0.7892,
+     "swap_now_long_pct": -0.5338,
+     "swap_now_short_pct": -0.7892
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "CAD",
+     "markup_long": 0.8379,
+     "markup_short": 1.0654,
+     "swap_now_long_pct": -0.8379,
+     "swap_now_short_pct": -1.0654,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 1.505,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "EURCHF": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "EUR",
+   "quote": "CHF",
+   "carry_base": "EUR",
+   "carry_quote": "CHF",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "CHF",
+     "markup_long": 1.0667,
+     "markup_short": 1.7602,
+     "swap_now_long_pct": 1.4333,
+     "swap_now_short_pct": -4.2602
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "CHF",
+     "markup_long": 2.3407,
+     "markup_short": 3.106,
+     "swap_now_long_pct": 0.1593,
+     "swap_now_short_pct": -5.606,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.6588,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "EURGBP": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "EUR",
+   "quote": "GBP",
+   "carry_base": "EUR",
+   "carry_quote": "GBP",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "GBP",
+     "markup_long": 1.3008,
+     "markup_short": 1.2374,
+     "swap_now_long_pct": -2.8008,
+     "swap_now_short_pct": 0.2626
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "GBP",
+     "markup_long": 1.8041,
+     "markup_short": 1.395,
+     "swap_now_long_pct": -3.3041,
+     "swap_now_short_pct": 0.105,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.7778,
+    "spread_addon_bp_by_ny_hour": [
+     0.775,
+     0.773,
+     0.7712,
+     0.8646,
+     0.8153,
+     0.8025,
+     0.7845,
+     0.7986,
+     0.8069,
+     0.7922,
+     0.7792,
+     0.8021,
+     0.8708,
+     0.8759,
+     0.8889,
+     0.896,
+     1.2305,
+     3.1881,
+     1.1801,
+     0.8891,
+     0.8677,
+     0.8638,
+     0.7979,
+     0.7834
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "EURJPY": {
+   "class": "fx",
+   "digits": 3,
+   "lot_size": 100000.0,
+   "base": "EUR",
+   "quote": "JPY",
+   "carry_base": "EUR",
+   "carry_quote": "JPY",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "JPY",
+     "markup_long": 0.5282,
+     "markup_short": 0.6626,
+     "swap_now_long_pct": 0.8418,
+     "swap_now_short_pct": -2.0326
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "JPY",
+     "markup_long": 1.1093,
+     "markup_short": 0.7365,
+     "swap_now_long_pct": 0.2607,
+     "swap_now_short_pct": -2.1065,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.5062,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "feed report 2025-07 -> 2026-10 (larger than 2020-21)"
+   }
+  },
+  "EURNZD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "EUR",
+   "quote": "NZD",
+   "carry_base": "EUR",
+   "carry_quote": "NZD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "NZD",
+     "markup_long": 0.6352,
+     "markup_short": 0.6037,
+     "swap_now_long_pct": -0.7652,
+     "swap_now_short_pct": -0.4737
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "NZD",
+     "markup_long": 1.0032,
+     "markup_short": 0.8569,
+     "swap_now_long_pct": -1.1332,
+     "swap_now_short_pct": -0.7269,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.0384,
+    "spread_addon_bp_by_ny_hour": [
+     1.6105,
+     1.6239,
+     1.6579,
+     1.6712,
+     1.6632,
+     1.6727,
+     1.6637,
+     1.7093,
+     1.7093,
+     1.7019,
+     2.0511,
+     1.7425,
+     2.1232,
+     2.1496,
+     2.1925,
+     2.537,
+     3.1934,
+     0.0,
+     3.1494,
+     1.9347,
+     1.9505,
+     1.9543,
+     1.9539,
+     1.6075
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "EURUSD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "EUR",
+   "quote": "USD",
+   "carry_base": "EUR",
+   "carry_quote": "USD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "USD",
+     "markup_long": 1.0995,
+     "markup_short": 1.0776,
+     "swap_now_long_pct": -2.5995,
+     "swap_now_short_pct": 0.4224
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "EUR",
+     "quote": "USD",
+     "markup_long": 1.509,
+     "markup_short": 1.4058,
+     "swap_now_long_pct": -3.009,
+     "swap_now_short_pct": 0.0942,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.3351,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "F40": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "F40",
+   "quote": "EUR",
+   "carry_base": null,
+   "carry_quote": "EUR",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO swap estimated: IC markup + median FTMO-IC gap of the class",
+    "FTMO spread add-on from median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "EUR",
+     "markup_long": 5.8388,
+     "markup_short": 5.3553,
+     "swap_now_long_pct": -8.3388,
+     "swap_now_short_pct": -2.8553
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "EUR",
+     "markup_long": 4.9908,
+     "markup_short": 3.6231,
+     "source": "IC markup + median FTMO-IC gap of the class"
+    },
+    "spread_addon_bp": 0.175,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC"
+   }
+  },
+  "GBPAUD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "GBP",
+   "quote": "AUD",
+   "carry_base": "GBP",
+   "carry_quote": "AUD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "AUD",
+     "markup_long": 1.0685,
+     "markup_short": 1.0193,
+     "swap_now_long_pct": -1.9185,
+     "swap_now_short_pct": -0.1693
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "AUD",
+     "markup_long": 1.4296,
+     "markup_short": 1.2638,
+     "swap_now_long_pct": -2.2796,
+     "swap_now_short_pct": -0.4138,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.1807,
+    "spread_addon_bp_by_ny_hour": [
+     2.1154,
+     2.1147,
+     2.1646,
+     2.1532,
+     2.1576,
+     2.1316,
+     2.1258,
+     2.1881,
+     2.2217,
+     2.2088,
+     2.2113,
+     2.1962,
+     1.7254,
+     1.7319,
+     1.7464,
+     2.0309,
+     2.6398,
+     0.0,
+     3.0786,
+     2.3952,
+     2.0822,
+     2.086,
+     2.1153,
+     2.1128
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "GBPCAD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "GBP",
+   "quote": "CAD",
+   "carry_base": "GBP",
+   "carry_quote": "CAD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "CAD",
+     "markup_long": 0.9189,
+     "markup_short": 1.2505,
+     "swap_now_long_pct": 0.5811,
+     "swap_now_short_pct": -2.7505
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "CAD",
+     "markup_long": 1.4012,
+     "markup_short": 2.5367,
+     "swap_now_long_pct": 0.0988,
+     "swap_now_short_pct": -4.0367,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 1.6962,
+    "spread_addon_bp_by_ny_hour": [
+     1.5781,
+     1.5787,
+     1.684,
+     1.7445,
+     1.7449,
+     1.7425,
+     1.7398,
+     1.7503,
+     1.7482,
+     1.7424,
+     1.7464,
+     1.7508,
+     1.7095,
+     1.7313,
+     1.737,
+     1.6722,
+     2.1725,
+     0.0,
+     2.591,
+     1.8615,
+     1.487,
+     1.5318,
+     1.5519,
+     1.5739
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "GBPCHF": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "GBP",
+   "quote": "CHF",
+   "carry_base": "GBP",
+   "carry_quote": "CHF",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "CHF",
+     "markup_long": 1.8066,
+     "markup_short": 2.5136,
+     "swap_now_long_pct": 2.1934,
+     "swap_now_short_pct": -6.5136
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "CHF",
+     "markup_long": 3.7441,
+     "markup_short": 5.4946,
+     "swap_now_long_pct": 0.2559,
+     "swap_now_short_pct": -9.4946,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 1.1309,
+    "spread_addon_bp_by_ny_hour": [
+     1.2725,
+     1.2694,
+     0.9332,
+     0.9557,
+     0.9667,
+     0.9626,
+     0.9466,
+     0.9857,
+     1.0131,
+     0.9876,
+     0.9568,
+     0.9671,
+     1.272,
+     1.2675,
+     1.3102,
+     1.447,
+     1.9194,
+     0.0,
+     1.9419,
+     1.4624,
+     1.3221,
+     1.3035,
+     1.2774,
+     1.2673
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "GBPJPY": {
+   "class": "fx",
+   "digits": 3,
+   "lot_size": 100000.0,
+   "base": "GBP",
+   "quote": "JPY",
+   "carry_base": "GBP",
+   "carry_quote": "JPY",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "JPY",
+     "markup_long": 0.928,
+     "markup_short": 1.0484,
+     "swap_now_long_pct": 1.942,
+     "swap_now_short_pct": -3.9184
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "JPY",
+     "markup_long": 2.6844,
+     "markup_short": 2.8272,
+     "swap_now_long_pct": 0.1856,
+     "swap_now_short_pct": -5.6972,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.678,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "GBPNZD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "GBP",
+   "quote": "NZD",
+   "carry_base": "GBP",
+   "carry_quote": "NZD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "NZD",
+     "markup_long": 0.9451,
+     "markup_short": 1.0279,
+     "swap_now_long_pct": 0.4249,
+     "swap_now_short_pct": -2.3979
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "NZD",
+     "markup_long": 1.3138,
+     "markup_short": 2.2314,
+     "swap_now_long_pct": 0.0562,
+     "swap_now_short_pct": -3.6014,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.0912,
+    "spread_addon_bp_by_ny_hour": [
+     2.5212,
+     2.8053,
+     2.1252,
+     1.705,
+     2.0043,
+     2.0415,
+     2.0291,
+     2.0004,
+     2.0712,
+     2.0433,
+     2.0822,
+     2.0558,
+     1.7364,
+     2.0961,
+     2.076,
+     1.9214,
+     2.7564,
+     0.2445,
+     4.1208,
+     3.1745,
+     2.8631,
+     2.9109,
+     2.8996,
+     2.7258
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "GBPUSD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "GBP",
+   "quote": "USD",
+   "carry_base": "GBP",
+   "carry_quote": "USD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "USD",
+     "markup_long": 1.0579,
+     "markup_short": 1.1122,
+     "swap_now_long_pct": -1.0579,
+     "swap_now_short_pct": -1.1122
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "GBP",
+     "quote": "USD",
+     "markup_long": 1.4323,
+     "markup_short": 1.3699,
+     "swap_now_long_pct": -1.4323,
+     "swap_now_short_pct": -1.3699,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.5854,
+    "spread_addon_bp_by_ny_hour": [
+     0.5703,
+     0.5462,
+     0.5751,
+     0.6407,
+     0.6388,
+     0.6287,
+     0.6185,
+     0.6279,
+     0.6285,
+     0.6097,
+     0.6091,
+     0.6322,
+     0.6521,
+     0.6706,
+     0.6784,
+     0.6325,
+     0.6945,
+     0.0,
+     0.6561,
+     0.5693,
+     0.5664,
+     0.5646,
+     0.5686,
+     0.5703
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "HK50": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "HK50",
+   "quote": "HKD",
+   "carry_base": null,
+   "carry_quote": "HKD",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO swap estimated: IC markup + median FTMO-IC gap of the class",
+    "HKD rate not in the policy table: swap model incomplete (HK50 is data only)",
+    "FTMO spread add-on from median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "HKD",
+     "markup_long": 5.4941,
+     "markup_short": 5.4921,
+     "swap_now_long_pct": -8.4041,
+     "swap_now_short_pct": -2.5821
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "HKD",
+     "markup_long": 4.6461,
+     "markup_short": 3.7599,
+     "source": "IC markup + median FTMO-IC gap of the class"
+    },
+    "spread_addon_bp": 0.175,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "median of measured indices: DE40, JP225, STOXX50, UK100, US30, US500, USTEC"
+   }
+  },
+  "JP225": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "JP225",
+   "quote": "JPY",
+   "carry_base": null,
+   "carry_quote": "JPY",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "JPY",
+     "markup_long": 6.0634,
+     "markup_short": 5.4462,
+     "swap_now_long_pct": -7.1934,
+     "swap_now_short_pct": -4.3162
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "JPY",
+     "markup_long": 4.3694,
+     "markup_short": 3.3944,
+     "swap_now_long_pct": -5.4994,
+     "swap_now_short_pct": -2.2644,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.8775,
+    "spread_addon_bp_by_ny_hour": [
+     1.1616,
+     1.2006,
+     0.798,
+     0.689,
+     0.8042,
+     0.8129,
+     0.8122,
+     0.8146,
+     0.8087,
+     0.7758,
+     0.7725,
+     0.775,
+     0.7728,
+     0.7724,
+     0.7723,
+     0.7878,
+     0.8757,
+     0.8775,
+     2.2055,
+     0.8698,
+     1.1957,
+     1.1923,
+     1.1789,
+     1.1722
+    ],
+    "spread_source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+   }
+  },
+  "NZDCAD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "NZD",
+   "quote": "CAD",
+   "carry_base": "NZD",
+   "carry_quote": "CAD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "NZD",
+     "quote": "CAD",
+     "markup_long": 0.6888,
+     "markup_short": 0.941,
+     "swap_now_long_pct": -0.5588,
+     "swap_now_short_pct": -1.071
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "NZD",
+     "quote": "CAD",
+     "markup_long": 1.0101,
+     "markup_short": 1.1459,
+     "swap_now_long_pct": -0.8801,
+     "swap_now_short_pct": -1.2759,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.3145,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "NZDCHF": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "NZD",
+   "quote": "CHF",
+   "carry_base": "NZD",
+   "carry_quote": "CHF",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "NZD",
+     "quote": "CHF",
+     "markup_long": 1.1241,
+     "markup_short": 1.6498,
+     "swap_now_long_pct": 1.5059,
+     "swap_now_short_pct": -4.2798
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "NZD",
+     "quote": "CHF",
+     "markup_long": 2.0673,
+     "markup_short": 2.3473,
+     "swap_now_long_pct": 0.5627,
+     "swap_now_short_pct": -4.9773,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.5412,
+    "spread_addon_bp_by_ny_hour": [
+     3.6867,
+     3.6851,
+     2.4736,
+     2.4676,
+     2.4928,
+     2.5651,
+     2.5063,
+     2.577,
+     2.5155,
+     2.592,
+     2.6066,
+     2.6067,
+     2.7583,
+     3.8697,
+     3.8979,
+     3.8249,
+     4.0714,
+     7.7103,
+     4.7252,
+     3.6088,
+     3.6624,
+     3.6691,
+     3.699,
+     3.6887
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "NZDJPY": {
+   "class": "fx",
+   "digits": 3,
+   "lot_size": 100000.0,
+   "base": "NZD",
+   "quote": "JPY",
+   "carry_base": "NZD",
+   "carry_quote": "JPY",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "NZD",
+     "quote": "JPY",
+     "markup_long": 0.5896,
+     "markup_short": 0.8173,
+     "swap_now_long_pct": 0.9104,
+     "swap_now_short_pct": -2.3173
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "NZD",
+     "quote": "JPY",
+     "markup_long": 1.1855,
+     "markup_short": 1.1484,
+     "swap_now_long_pct": 0.3145,
+     "swap_now_short_pct": -2.6484,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 2.1841,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "NZDUSD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "NZD",
+   "quote": "USD",
+   "carry_base": "NZD",
+   "carry_quote": "USD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "NZD",
+     "quote": "USD",
+     "markup_long": 1.3525,
+     "markup_short": 1.1755,
+     "swap_now_long_pct": -2.7225,
+     "swap_now_short_pct": 0.1945
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "NZD",
+     "quote": "USD",
+     "markup_long": 1.4886,
+     "markup_short": 1.37,
+     "swap_now_long_pct": -2.8586,
+     "swap_now_short_pct": 0.0,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.7664,
+    "spread_addon_bp_by_ny_hour": [
+     0.7834,
+     0.77,
+     0.7454,
+     0.756,
+     0.7607,
+     0.773,
+     0.7607,
+     0.7367,
+     0.7536,
+     0.7327,
+     0.7382,
+     0.7185,
+     0.7526,
+     0.7738,
+     0.7917,
+     0.9036,
+     0.9279,
+     1.6333,
+     0.9026,
+     0.7168,
+     0.7881,
+     0.7836,
+     0.7846,
+     0.7761
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "STOXX50": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "STOXX50",
+   "quote": "EUR",
+   "carry_base": null,
+   "carry_quote": "EUR",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "EUR",
+     "markup_long": 5.5949,
+     "markup_short": 5.2717,
+     "swap_now_long_pct": -8.0949,
+     "swap_now_short_pct": -2.7717
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "EUR",
+     "markup_long": 4.7564,
+     "markup_short": 3.2324,
+     "swap_now_long_pct": -7.2564,
+     "swap_now_short_pct": -0.7324,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.9701,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+   }
+  },
+  "UK100": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "UK100",
+   "quote": "GBP",
+   "carry_base": null,
+   "carry_quote": "GBP",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO swap estimated: IC markup + median FTMO-IC gap of the class",
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "GBP",
+     "markup_long": 5.494,
+     "markup_short": 5.3558,
+     "swap_now_long_pct": -9.494,
+     "swap_now_short_pct": -1.3558
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "GBP",
+     "markup_long": 4.646,
+     "markup_short": 3.6237,
+     "source": "IC markup + median FTMO-IC gap of the class"
+    },
+    "spread_addon_bp": 0.0,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "feed report 2025-07 -> 2026-10 (flat)"
+   }
+  },
+  "US30": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "US30",
+   "quote": "USD",
+   "carry_base": null,
+   "carry_quote": "USD",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 5.4665,
+     "markup_short": 5.1108,
+     "swap_now_long_pct": -9.4665,
+     "swap_now_short_pct": -1.1108
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 4.6876,
+     "markup_short": 3.7259,
+     "swap_now_long_pct": -8.6876,
+     "swap_now_short_pct": 0.2741,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.1675,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "feed report 2025-07 -> 2026-10 (flat)"
+   }
+  },
+  "US500": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "US500",
+   "quote": "USD",
+   "carry_base": null,
+   "carry_quote": "USD",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 5.6795,
+     "markup_short": 5.1365,
+     "swap_now_long_pct": -9.6795,
+     "swap_now_short_pct": -1.1365
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 4.8219,
+     "markup_short": 3.7807,
+     "swap_now_long_pct": -8.8219,
+     "swap_now_short_pct": 0.2193,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.0778,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "feed report 2025-07 -> 2026-10 (flat)"
+   }
+  },
+  "USDCAD": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "USD",
+   "quote": "CAD",
+   "carry_base": "USD",
+   "carry_quote": "CAD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "USD",
+     "quote": "CAD",
+     "markup_long": 0.8725,
+     "markup_short": 1.0884,
+     "swap_now_long_pct": 0.6275,
+     "swap_now_short_pct": -2.5884
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "USD",
+     "quote": "CAD",
+     "markup_long": 1.2987,
+     "markup_short": 1.2243,
+     "swap_now_long_pct": 0.2013,
+     "swap_now_short_pct": -2.7243,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.5709,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "USDCHF": {
+   "class": "fx",
+   "digits": 5,
+   "lot_size": 100000.0,
+   "base": "USD",
+   "quote": "CHF",
+   "carry_base": "USD",
+   "carry_quote": "CHF",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "USD",
+     "quote": "CHF",
+     "markup_long": 1.2778,
+     "markup_short": 1.8014,
+     "swap_now_long_pct": 2.7222,
+     "swap_now_short_pct": -5.8014
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "USD",
+     "quote": "CHF",
+     "markup_long": 3.1566,
+     "markup_short": 1.9174,
+     "swap_now_long_pct": 0.8434,
+     "swap_now_short_pct": -5.9174,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.7664,
+    "spread_addon_bp_by_ny_hour": [
+     0.6547,
+     0.6728,
+     0.7685,
+     0.773,
+     0.7709,
+     0.7674,
+     0.7639,
+     0.7643,
+     0.765,
+     0.7421,
+     0.7451,
+     0.7649,
+     0.7655,
+     0.7659,
+     0.7663,
+     0.7716,
+     0.8791,
+     1.8114,
+     1.0285,
+     0.6527,
+     0.6608,
+     0.6606,
+     0.663,
+     0.6555
+    ],
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "USDJPY": {
+   "class": "fx",
+   "digits": 3,
+   "lot_size": 100000.0,
+   "base": "USD",
+   "quote": "JPY",
+   "carry_base": "USD",
+   "carry_quote": "JPY",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "USD",
+     "quote": "JPY",
+     "markup_long": 1.003,
+     "markup_short": 1.0023,
+     "swap_now_long_pct": 1.867,
+     "swap_now_short_pct": -3.8723
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "usd_per_lot_round_trip",
+     "value": 5.0,
+     "lot": 100000
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": "USD",
+     "quote": "JPY",
+     "markup_long": 2.0863,
+     "markup_short": 1.136,
+     "swap_now_long_pct": 0.7837,
+     "swap_now_short_pct": -4.006,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.3687,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC ticks 2020-04-01 -> 2021-06-30"
+   }
+  },
+  "USTEC": {
+   "class": "index",
+   "digits": 2,
+   "lot_size": 1.0,
+   "base": "USTEC",
+   "quote": "USD",
+   "carry_base": null,
+   "carry_quote": "USD",
+   "swap_3day": "Friday",
+   "flags": [
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 5.7433,
+     "markup_short": 5.143,
+     "swap_now_long_pct": -9.7433,
+     "swap_now_short_pct": -1.143
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 4.9411,
+     "markup_short": 3.718,
+     "swap_now_long_pct": -8.9411,
+     "swap_now_short_pct": 0.282,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.175,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "feed report 2025-07 -> 2026-10 (flat)"
+   }
+  },
+  "XAGUSD": {
+   "class": "metal",
+   "digits": 3,
+   "lot_size": 1000.0,
+   "base": "XAG",
+   "quote": "USD",
+   "carry_base": null,
+   "carry_quote": "USD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO metal commission: published $ per lot as % of notional at the 2 Nov price; meta shows half",
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 0.856,
+     "markup_short": 0.7396,
+     "swap_now_long_pct": -4.856,
+     "swap_now_short_pct": 3.2604
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "pct_notional_round_trip",
+     "value": 0.0027
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 5.157,
+     "markup_short": 4.0694,
+     "swap_now_long_pct": -9.157,
+     "swap_now_short_pct": -0.0694,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 4.3635,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+   }
+  },
+  "XAUUSD": {
+   "class": "metal",
+   "digits": 2,
+   "lot_size": 100.0,
+   "base": "XAU",
+   "quote": "USD",
+   "carry_base": null,
+   "carry_quote": "USD",
+   "swap_3day": "Wednesday",
+   "flags": [
+    "FTMO metal commission: published $ per lot as % of notional at the 2 Nov price; meta shows half",
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 30.0
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 0.8093,
+     "markup_short": 0.6993,
+     "swap_now_long_pct": -4.8093,
+     "swap_now_short_pct": 3.3007
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "pct_notional_round_trip",
+     "value": 0.0027
+    },
+    "swap": {
+     "model": "rate_gap",
+     "base": null,
+     "quote": "USD",
+     "markup_long": 1.301,
+     "markup_short": 4.3721,
+     "swap_now_long_pct": -5.301,
+     "swap_now_short_pct": -0.3721,
+     "source": "FTMO platform today"
+    },
+    "spread_addon_bp": 0.8495,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "feed report 2025-07 -> 2026-10 (flat)"
+   }
+  },
+  "XBRUSD": {
+   "class": "oil",
+   "digits": 3,
+   "lot_size": 100.0,
+   "base": "XBR",
+   "quote": "USD",
+   "carry_base": null,
+   "carry_quote": "USD",
+   "swap_3day": "Friday",
+   "flags": [
+    "oil swap = today's swap as a share of price (follows the futures curve, not rates); positive side capped at 0 (DESIGN A2)",
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "fixed_pct",
+     "long_pct": 47.6651,
+     "short_pct": -80.569,
+     "cap_positive": 0.0
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "fixed_pct",
+     "long_pct": 18.4334,
+     "short_pct": -84.8592,
+     "source": "FTMO platform today",
+     "cap_positive": 0.0
+    },
+    "spread_addon_bp": 6.1082,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+   }
+  },
+  "XTIUSD": {
+   "class": "oil",
+   "digits": 3,
+   "lot_size": 100.0,
+   "base": "XTI",
+   "quote": "USD",
+   "carry_base": null,
+   "carry_quote": "USD",
+   "swap_3day": "Friday",
+   "flags": [
+    "oil swap = today's swap as a share of price (follows the futures curve, not rates); positive side capped at 0 (DESIGN A2)",
+    "FTMO data starts 2020-04: before that the add-on assumes FTMO's markup over IC stayed the same"
+   ],
+   "ic": {
+    "commission": {
+     "type": "usd_per_million_notional_side",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "fixed_pct",
+     "long_pct": 8.4004,
+     "short_pct": -21.6706,
+     "cap_positive": 0.0
+    },
+    "spread_addon_bp": 0.0
+   },
+   "ftmo": {
+    "commission": {
+     "type": "none",
+     "value": 0.0
+    },
+    "swap": {
+     "model": "fixed_pct",
+     "long_pct": 3.6929,
+     "short_pct": -21.0619,
+     "source": "FTMO platform today",
+     "cap_positive": 0.0
+    },
+    "spread_addon_bp": 6.2259,
+    "spread_addon_bp_by_ny_hour": null,
+    "spread_source": "FTMO vs IC spreads 2025-07 -> 2026-10 (DESIGN A2, spreads only)"
+   }
+  }
+ }
+}

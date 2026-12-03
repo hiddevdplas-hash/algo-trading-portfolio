@@ -136,3 +136,74 @@ def test_calendars():
     q = [d for d, k in cal if k == "quarterly_expiry"]
     roll = [d for d, k in cal if k == "index_roll"]
     assert all(r.weekday() == 3 and 0 < (e - r).days <= 8 for r, e in zip(roll, q))
+
+
+def test_dgs_builder_and_release_rule(tmp_path):
+    from tools.series import build_dgs as B
+    (tmp_path / "raw").mkdir()
+    (tmp_path / "raw" / "DGS10.csv").write_text("observation_date,DGS10\n2024-12-24,4.59\n2024-12-25,\n2024-12-26,4.58\n"
+                                                 "2024-12-27,4.62\n2024-12-30,4.55\n2024-12-31,4.58\n2025-01-02,4.57\n")
+    m = B.build("DGS10", raw=str(tmp_path / "raw"), out=str(tmp_path / "store" / "dgs"))
+    assert m["rows_blank"] == 1 and m["rows_cut"] == 2 and m["rows_stored"] == 4    # 12-31 releases 2025-01-02: cut
+    r, v, _ = S.series("dgs:DGS10", root=str(tmp_path / "store"))
+    assert list(v) == [4.59, 4.58, 4.62, 4.55]
+    t = [dt.datetime.fromtimestamp(x / 1000, dt.timezone.utc) for x in r]
+    assert t[0].date() == D(2024, 12, 26) and t[0].hour == 21 and t[0].minute == 30     # 24th -> next business day (25th shut)
+    assert t[2].date() == D(2024, 12, 30)                                              # Friday -> Monday
+    assert S.check_store(str(tmp_path / "store"))
+
+
+def test_stored_dgs_series_end_before_the_locked_period():
+    """A14 §2.2 on the real store: the three Treasury yields' last release is before 2025-01-01 (the 2024-12-31 value is visible
+    2025-01-02 and cut)."""
+    for n in S.DGS_NAMES:
+        r, v, day = S.series(f"dgs:{n}")
+        assert r.max() < S.RESEARCH_END_MS and np.isfinite(v).all()
+        assert dt.date(1970, 1, 1) + dt.timedelta(days=int(day[-1])) == D(2024, 12, 30)
+
+
+def test_cboe_close_only_series():
+    for n in ("OVX", "GVZ", "VVIX", "SKEW"):
+        r, v, _ = S.series(f"vix:{n}:close")
+        assert r.max() < S.RESEARCH_END_MS and np.isfinite(v).all() and len(v) > 3000
+        with pytest.raises(ValueError):
+            S.parse_name(f"vix:{n}:high")                                     # one daily value only
+
+
+def test_rates_series_point_in_time():
+    """A16 §2: a day's yield is released on the source's next observation date at its time; nothing released from 2025 on."""
+    from zoneinfo import ZoneInfo
+    for cc, zone, hh, mm in (("JP", "Asia/Tokyo", 9, 30), ("UK", "Europe/London", 12, 0), ("CA", "America/Toronto", 23, 59),
+                             ("DE", "Europe/Berlin", 23, 59), ("CH", "Europe/Zurich", 23, 59), ("AU", "Australia/Sydney", 23, 59)):
+        for tenor in ("2y", "10y"):
+            r, v, day = S.series(f"rates:{cc}:{tenor}")
+            assert r.max() < S.RESEARCH_END_MS and np.isfinite(v).all() and (np.diff(day) > 0).all()
+            loc = [dt.datetime.fromtimestamp(x / 1000, ZoneInfo(zone)) for x in r[-200:]]
+            d = [dt.date(1970, 1, 1) + dt.timedelta(days=int(x)) for x in day[-200:]]
+            assert all(l.hour == hh and l.minute == mm for l in loc)
+            assert all(l.date() == d[k + 1] for k, l in enumerate(loc[:-1]))         # released on the next observation's date
+            assert all(l.date() > x for l, x in zip(loc, d))
+    with pytest.raises(ValueError, match="series store has no"):
+        S.series("rates:NZ:2y")                                                # NZ left out (2018 series break): not in the store
+    with pytest.raises(ValueError):
+        S.parse_name("rates:NZD:2y")
+
+
+def test_fred_series_point_in_time():
+    """DFII10 / T10YIE next US business day; DTWEXBGS the business day after the value's week; WALCL the day after the Wednesday;
+    all 16:30 New York; nothing released from 2025 on."""
+    from zoneinfo import ZoneInfo
+    ny = ZoneInfo("America/New_York")
+    for sid in ("DFII10", "T10YIE", "DTWEXBGS", "WALCL"):
+        r, v, day = S.series(f"fred:{sid}")
+        assert r.max() < S.RESEARCH_END_MS and np.isfinite(v).all() and (np.diff(day) > 0).all()
+        for x, d in zip(r[-300:], day[-300:]):
+            loc = dt.datetime.fromtimestamp(x / 1000, ny)
+            dd = dt.date(1970, 1, 1) + dt.timedelta(days=int(d))
+            assert loc.hour == 16 and loc.minute == 30 and loc.date() > dd and not S.closed(loc.date())
+            if sid == "DTWEXBGS":
+                assert loc.date() > dd + dt.timedelta(days=(4 - dd.weekday()) % 7)        # after the week's Friday
+            if sid == "WALCL":
+                assert dd.weekday() == 2 and (loc.date() - dd).days >= 1
+    with pytest.raises(ValueError, match="series store has no"):
+        S.series("fred:BAMLH0A0HYM2")                                                # dropped: history from 2023-11 only

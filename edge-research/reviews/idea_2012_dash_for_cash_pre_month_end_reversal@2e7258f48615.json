@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2012_dash_for_cash_pre_month_end_reversal.py",
+ "commit": "2e7258f486157a4cfee80e6f575d27378e874b84",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2012-dash-for-cash-pre-month-end-reversal.md",
+ "card_commit": "fdbba1f3d163c9de70655f01b5ab43aff047b38d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:31",
+ "report": "idea_2012_dash_for_cash_pre_month_end_reversal@2e7258f48615.md"
+}

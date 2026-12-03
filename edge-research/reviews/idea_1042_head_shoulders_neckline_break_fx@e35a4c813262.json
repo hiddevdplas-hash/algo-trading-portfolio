@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1042_head_shoulders_neckline_break_fx.py",
+ "commit": "e35a4c813262e423b719515f8f55fc53ea8ea480",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1042-head-shoulders-neckline-break-fx.md",
+ "card_commit": "233c611677348aeffc4a52979670c80c6ca90d09",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 13:32",
+ "report": "idea_1042_head_shoulders_neckline_break_fx@e35a4c813262.md"
+}

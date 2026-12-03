@@ -54,9 +54,10 @@ def nw_lag(t):
     return int(np.floor(4.0 * (t / 100.0) ** (2.0 / 9.0))) if t > 0 else 0
 
 
-def nw_variance_ratio(s):
+def nw_variance_ratio(s, lag=None):
     """Newey-West long-run variance (Bartlett weights, lag nw_lag) of a daily series divided by its plain variance (DESIGN A11.4).
-    1 for independent days; above 1 when daily P&L is positively autocorrelated. 1.0 when the series is too short or flat."""
+    1 for independent days; above 1 when daily P&L is positively autocorrelated. 1.0 when the series is too short or flat.
+    lag: a given lag in days instead of nw_lag (DESIGN A18 item 5: a class C X1 variation, at least its tripled hold)."""
     x = np.asarray(s, float)
     t = len(x)
     if t < 3:
@@ -65,9 +66,10 @@ def nw_variance_ratio(s):
     g0 = float(np.sum(x * x)) / t                                      # not @: Accelerate matmul warns spuriously
     if g0 <= 0:
         return 1.0
+    L = nw_lag(t) if lag is None else int(lag)
     lr = g0
-    for lag in range(1, min(nw_lag(t), t - 1) + 1):
-        lr += 2.0 * (1.0 - lag / (nw_lag(t) + 1.0)) * float(np.sum(x[lag:] * x[:-lag])) / t
+    for k in range(1, min(L, t - 1) + 1):
+        lr += 2.0 * (1.0 - k / (L + 1.0)) * float(np.sum(x[k:] * x[:-k])) / t
     return lr / g0
 
 

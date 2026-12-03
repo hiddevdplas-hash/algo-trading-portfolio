@@ -1,4 +1,4 @@
-"""DESIGN A14 §2 (user approval 2026-11-17): CBOE VIX / VIX3M / VIX9D daily history (../data/vix-yields, raw) -> research series store
+"""DESIGN A14 §2 (user approvals 2026-11-17): CBOE VIX / VIX3M / VIX9D (OHLC) and OVX / GVZ / VVIX / SKEW (one value = close) daily history (../data/vix-yields, raw) -> research series store
 (../data/series-2014-2024/vix/<NAME>.npz): day (days since 1970-01-01), release_ms = 16:15 New York on that day (the close is
 public then; the later candidate), open / high / low / close. Values released at or after 2025-01-01 00:00 UTC are never stored.
 Not revised after publication (CBOE). <NAME>.json: source sha256, rows read / stored / cut, max release.
@@ -23,7 +23,8 @@ def build(name, raw=RAW, out=None):
     with open(p, newline="") as fh:
         rd = csv.reader(fh)
         header = [h.strip().upper() for h in next(rd)]
-        if header[:5] != ["DATE", "OPEN", "HIGH", "LOW", "CLOSE"]:
+        one = header == ["DATE", name.upper()]                      # OVX / GVZ / VVIX / SKEW: one daily value, stored as close
+        if header[:5] != ["DATE", "OPEN", "HIGH", "LOW", "CLOSE"] and not one:
             raise ValueError(f"{p}: columns {header}")
         for row in rd:
             if not row:
@@ -34,7 +35,8 @@ def build(name, raw=RAW, out=None):
             if rel >= S.RESEARCH_END_MS:
                 cut += 1
                 continue
-            rows.append(((d - dt.date(1970, 1, 1)).days, rel, *[float(x) for x in row[1:5]]))
+            v = [float(x) for x in row[1:5]] if not one else [np.nan, np.nan, np.nan, float(row[1])]
+            rows.append(((d - dt.date(1970, 1, 1)).days, rel, *v))
     rows.sort()
     if len({r[0] for r in rows}) != len(rows):
         raise ValueError(f"{name}: a day appears twice")

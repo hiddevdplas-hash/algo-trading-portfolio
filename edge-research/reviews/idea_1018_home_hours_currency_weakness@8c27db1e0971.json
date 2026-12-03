@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1018_home_hours_currency_weakness.py",
+ "commit": "8c27db1e0971efe74d8abcbc88dc295d95eed6dc",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1018-home-hours-currency-weakness.md",
+ "card_commit": "09296350e34f664bef5863a0b90031c21e7daed6",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:34",
+ "report": "idea_1018_home_hours_currency_weakness@8c27db1e0971.md"
+}

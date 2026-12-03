@@ -25,7 +25,9 @@ import numpy as np
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COSTS_JSON = os.path.join(REPO, "engine", "costs.json")
-RATES_JSON = os.path.join(REPO, "engine", "policy_rates.json")
+RATES_COMMITTED = os.path.join(REPO, "engine", "policy_rates.json")
+from engine import locked as _LK                          # noqa: E402
+RATES_JSON = _LK.path("policy_rates_locked.json") if _LK.active() else RATES_COMMITTED   # a locked run reads the later decisions
 IC_RAW = os.path.expanduser("~/cAlgo/Exports/fastbt-ic-tick")
 FTMO_RAW = [os.path.expanduser("~/cAlgo/Exports/fastbt-ftmo-tick"), os.path.expanduser("~/cAlgo/Exports/fastbt")]
 

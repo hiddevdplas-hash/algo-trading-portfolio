@@ -10,6 +10,8 @@ params:
   hold_h      time exit in hours (0 = none)
   stop_mult, exit_mult   grid multipliers on stop_atr and on target_r (or hold_h when there is no target)
   entry_variant          grid axis that changes the entry draw (real grids often tune entry parameters); 0 = the base draw
+  long_share  share of entries drawn long (DESIGN A18 item 7, the side-biased calibration arms); absent or 0.5 = the original
+              50 / 50 draw, bit-identical; otherwise each entry is long when a uniform draw is below it
 """
 import zlib
 
@@ -33,7 +35,10 @@ def intents(bars, params, ctx):
     n = len(o)
     rng = np.random.default_rng([int(params["seed"]), zlib.crc32(ctx["symbol"].encode()), int(params.get("entry_variant", 0))])
     u = rng.random(n)
-    d = rng.choice(np.array([-1, 1]), n)
+    q = float(params.get("long_share", 0.5))
+    if not 0.0 <= q <= 1.0:
+        raise ValueError(f"long_share {q}")
+    d = rng.choice(np.array([-1, 1]), n) if q == 0.5 else np.where(rng.random(n) < q, 1, -1)
     live = (o >= ctx["first_ms"]) & (o < ctx["end_ms"])
     years = max((ctx["end_ms"] - ctx["first_ms"]) / (365.25 * 86_400_000), 1e-9)
     per_year = max(live.sum() / years, 1.0)

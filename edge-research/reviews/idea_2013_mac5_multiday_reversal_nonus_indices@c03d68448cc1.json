@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2013_mac5_multiday_reversal_nonus_indices.py",
+ "commit": "c03d68448cc15e4b6f75f815c6bdb4f43745d536",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2013-mac5-multiday-reversal-nonus-indices.md",
+ "card_commit": "fdbba1f3d163c9de70655f01b5ab43aff047b38d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-20 01:32",
+ "report": "idea_2013_mac5_multiday_reversal_nonus_indices@c03d68448cc1.md"
+}

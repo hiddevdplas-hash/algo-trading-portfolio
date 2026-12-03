@@ -1,0 +1,64 @@
+{
+ "spec": "DESIGN A15 sections 3.2, 3.3, 4; sceptic 2026-11-23 condition 2",
+ "check_only": false,
+ "engine_hash": "c62d07775e5d",
+ "judged_from": "pinned checkout",
+ "k_frozen": 50094,
+ "z_k": 4.7486,
+ "zstar": 3.311,
+ "z_used": 4.7486,
+ "ledger_files_verified": 7,
+ "compact_files_verified": 50000,
+ "manifest_sha256": "4622d6eeeb3d23759ffff424954b32c168d356e8877599eec13bf9a6cf013d12",
+ "driver_sha256": "20dd0740fa0adc99574b73bb52d20c940dbf959b9285b33b82d00c58fd3b65f7",
+ "run_utc": "2026-11-23T22:58:59Z",
+ "counts": {
+  "rows": 50000,
+  "green_m0": 10,
+  "not_green_m0": 49990,
+  "per_mode": {
+   "M1": {
+    "pass_hold_time": 10,
+    "pass_trades": 8,
+    "pass_profit_factor": 7,
+    "pass_years_positive": 9,
+    "pass_luck": 0,
+    "pass_every_bar_but_luck": 5,
+    "pass_every_bar": 0
+   },
+   "M2": {
+    "pass_hold_time": 10,
+    "pass_trades": 8,
+    "pass_profit_factor": 8,
+    "pass_years_positive": 9,
+    "pass_luck": 0,
+    "pass_every_bar_but_luck": 6,
+    "pass_every_bar": 0
+   },
+   "M3": {
+    "pass_hold_time": 10,
+    "pass_trades": 8,
+    "pass_profit_factor": 6,
+    "pass_years_positive": 8,
+    "pass_luck": 0,
+    "pass_every_bar_but_luck": 4,
+    "pass_every_bar": 0
+   }
+  },
+  "at_least_one_mode": {
+   "pass_hold_time": 10,
+   "pass_trades": 8,
+   "pass_profit_factor": 8,
+   "pass_years_positive": 10,
+   "pass_luck": 0,
+   "pass_every_bar_but_luck": 6
+  },
+  "finalists": 0,
+  "finalists_per_mode": {
+   "M1": 0,
+   "M2": 0,
+   "M3": 0
+  }
+ },
+ "seconds": 22
+}

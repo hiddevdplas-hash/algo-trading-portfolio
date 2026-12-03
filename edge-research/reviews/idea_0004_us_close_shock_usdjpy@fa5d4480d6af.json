@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_0004_us_close_shock_usdjpy.py",
+ "commit": "fa5d4480d6afd2bd5597cc7ba203a65f2d7d05c2",
+ "deps": {},
+ "card": "ideas/cards/IDEA-0004-us-close-shock-usdjpy.md",
+ "card_commit": "fa5d4480d6afd2bd5597cc7ba203a65f2d7d05c2",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-12-03 14:06",
+ "report": "idea_0004_us_close_shock_usdjpy@fa5d4480d6af.md"
+}

@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1021_autocall_dealer_gamma_session_fade.py",
+ "commit": "83e47751ff8048fe87a34c020b710fa6bee9d24d",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1021-autocall-dealer-gamma-session-fade.md",
+ "card_commit": "d531b030c74f7153411010fcbc490eda4253483a",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:31",
+ "report": "idea_1021_autocall_dealer_gamma_session_fade@83e47751ff80.md"
+}

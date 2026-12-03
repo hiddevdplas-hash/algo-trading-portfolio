@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3001_eu_cash_open_breakaway_gap.py",
+ "commit": "08c89c69101cf28d445e23b2be3b36cb8c85d863",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3001-eu-cash-open-breakaway-gap.md",
+ "card_commit": "08c89c69101cf28d445e23b2be3b36cb8c85d863",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:13",
+ "report": "idea_3001_eu_cash_open_breakaway_gap@08c89c69101c.md"
+}

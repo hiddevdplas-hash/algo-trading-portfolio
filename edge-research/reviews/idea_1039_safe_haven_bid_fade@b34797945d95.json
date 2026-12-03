@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1039_safe_haven_bid_fade.py",
+ "commit": "b34797945d95a5319530422db75fcb31f78dfe7d",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1039-safe-haven-bid-fade.md",
+ "card_commit": "513b39134f25361bf6202156e71f51b5fb66e989",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-18 13:29",
+ "report": "idea_1039_safe_haven_bid_fade@b34797945d95.md"
+}

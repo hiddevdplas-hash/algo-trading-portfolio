@@ -1,0 +1,262 @@
+{
+ "about": "DESIGN A4.5: trend / range threshold k per symbol = median |close - SMA 200| / ATR(14) on closed h4 bars 2014-11 -> 2016-10 (price data only); fewer than 12 months of h4 bars in that window -> pooled median of the 39 research symbols, 3.56. Part of the engine hash.",
+ "pooled": 3.56,
+ "symbols": {
+  "AUDCAD": {
+   "bars": 3120,
+   "k": 2.47,
+   "months": 24,
+   "source": "own median"
+  },
+  "AUDCHF": {
+   "bars": 3120,
+   "k": 3.17,
+   "months": 24,
+   "source": "own median"
+  },
+  "AUDJPY": {
+   "bars": 3120,
+   "k": 3.556,
+   "months": 24,
+   "source": "own median"
+  },
+  "AUDNZD": {
+   "bars": 3120,
+   "k": 4.423,
+   "months": 24,
+   "source": "own median"
+  },
+  "AUDUSD": {
+   "bars": 3120,
+   "k": 3.306,
+   "months": 24,
+   "source": "own median"
+  },
+  "AUS200": {
+   "bars": 3009,
+   "k": 3.408,
+   "months": 24,
+   "source": "own median"
+  },
+  "CADCHF": {
+   "bars": 3120,
+   "k": 2.419,
+   "months": 24,
+   "source": "own median"
+  },
+  "CADJPY": {
+   "bars": 3121,
+   "k": 3.394,
+   "months": 24,
+   "source": "own median"
+  },
+  "CHFJPY": {
+   "bars": 3121,
+   "k": 3.784,
+   "months": 24,
+   "source": "own median"
+  },
+  "DE40": {
+   "bars": 0,
+   "k": 3.56,
+   "months": 0,
+   "source": "pooled (fewer than 12 months of h4 bars in the window)"
+  },
+  "EURAUD": {
+   "bars": 3120,
+   "k": 3.632,
+   "months": 24,
+   "source": "own median"
+  },
+  "EURCAD": {
+   "bars": 3121,
+   "k": 3.091,
+   "months": 24,
+   "source": "own median"
+  },
+  "EURCHF": {
+   "bars": 3120,
+   "k": 2.515,
+   "months": 24,
+   "source": "own median"
+  },
+  "EURGBP": {
+   "bars": 3120,
+   "k": 4.36,
+   "months": 24,
+   "source": "own median"
+  },
+  "EURJPY": {
+   "bars": 3120,
+   "k": 3.689,
+   "months": 24,
+   "source": "own median"
+  },
+  "EURNZD": {
+   "bars": 3120,
+   "k": 3.369,
+   "months": 24,
+   "source": "own median"
+  },
+  "EURUSD": {
+   "bars": 3121,
+   "k": 3.36,
+   "months": 24,
+   "source": "own median"
+  },
+  "F40": {
+   "bars": 2786,
+   "k": 3.765,
+   "months": 24,
+   "source": "own median"
+  },
+  "GBPAUD": {
+   "bars": 3120,
+   "k": 4.456,
+   "months": 24,
+   "source": "own median"
+  },
+  "GBPCAD": {
+   "bars": 3121,
+   "k": 4.428,
+   "months": 24,
+   "source": "own median"
+  },
+  "GBPCHF": {
+   "bars": 3120,
+   "k": 4.57,
+   "months": 24,
+   "source": "own median"
+  },
+  "GBPJPY": {
+   "bars": 3120,
+   "k": 4.765,
+   "months": 24,
+   "source": "own median"
+  },
+  "GBPNZD": {
+   "bars": 3120,
+   "k": 4.116,
+   "months": 24,
+   "source": "own median"
+  },
+  "GBPUSD": {
+   "bars": 3121,
+   "k": 3.95,
+   "months": 24,
+   "source": "own median"
+  },
+  "HK50": {
+   "bars": 2271,
+   "k": 5.048,
+   "months": 24,
+   "source": "own median"
+  },
+  "JP225": {
+   "bars": 3026,
+   "k": 3.781,
+   "months": 24,
+   "source": "own median"
+  },
+  "NZDCAD": {
+   "bars": 3121,
+   "k": 3.031,
+   "months": 24,
+   "source": "own median"
+  },
+  "NZDCHF": {
+   "bars": 3120,
+   "k": 2.813,
+   "months": 24,
+   "source": "own median"
+  },
+  "NZDJPY": {
+   "bars": 3120,
+   "k": 2.748,
+   "months": 24,
+   "source": "own median"
+  },
+  "NZDUSD": {
+   "bars": 3121,
+   "k": 3.234,
+   "months": 24,
+   "source": "own median"
+  },
+  "STOXX50": {
+   "bars": 2116,
+   "k": 3.94,
+   "months": 23,
+   "source": "own median"
+  },
+  "UK100": {
+   "bars": 3074,
+   "k": 3.579,
+   "months": 24,
+   "source": "own median"
+  },
+  "US30": {
+   "bars": 3098,
+   "k": 3.434,
+   "months": 24,
+   "source": "own median"
+  },
+  "US500": {
+   "bars": 3053,
+   "k": 3.307,
+   "months": 24,
+   "source": "own median"
+  },
+  "USDCAD": {
+   "bars": 3121,
+   "k": 4.444,
+   "months": 24,
+   "source": "own median"
+  },
+  "USDCHF": {
+   "bars": 3120,
+   "k": 3.7,
+   "months": 24,
+   "source": "own median"
+  },
+  "USDJPY": {
+   "bars": 3121,
+   "k": 3.647,
+   "months": 24,
+   "source": "own median"
+  },
+  "USTEC": {
+   "bars": 3095,
+   "k": 3.8,
+   "months": 24,
+   "source": "own median"
+  },
+  "XAGUSD": {
+   "bars": 3079,
+   "k": 3.735,
+   "months": 24,
+   "source": "own median"
+  },
+  "XAUUSD": {
+   "bars": 3088,
+   "k": 3.408,
+   "months": 24,
+   "source": "own median"
+  },
+  "XBRUSD": {
+   "bars": 0,
+   "k": 3.56,
+   "months": 0,
+   "source": "pooled (fewer than 12 months of h4 bars in the window)"
+  },
+  "XTIUSD": {
+   "bars": 0,
+   "k": 3.56,
+   "months": 0,
+   "source": "pooled (fewer than 12 months of h4 bars in the window)"
+  }
+ },
+ "window": [
+  "2014-11",
+  "2016-11"
+ ]
+}

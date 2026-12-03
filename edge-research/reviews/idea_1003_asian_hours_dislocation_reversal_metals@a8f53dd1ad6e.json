@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1003_asian_hours_dislocation_reversal_metals.py",
+ "commit": "a8f53dd1ad6e7bc78ae94987bf40ab50e3df6c58",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1003-asian-hours-dislocation-reversal-metals.md",
+ "card_commit": "a8f53dd1ad6e7bc78ae94987bf40ab50e3df6c58",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:12",
+ "report": "idea_1003_asian_hours_dislocation_reversal_metals@a8f53dd1ad6e.md"
+}

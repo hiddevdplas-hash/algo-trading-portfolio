@@ -1,0 +1,2633 @@
+{
+ "about": "Far-stop thresholds (DESIGN \u00a73.6): 1.5 x p99 of the window high-low range (IC mid), bp of the price at the window's opening tick, 2014-11 -> 2024-12; types with < 20 windows on a symbol: none.",
+ "blocked_share": {
+  "AUDCAD": {
+   "M1": 0.00121,
+   "M2": 0.02552,
+   "M3": 0.02552
+  },
+  "AUDCHF": {
+   "M1": 0.00081,
+   "M2": 0.0049,
+   "M3": 0.0049
+  },
+  "AUDJPY": {
+   "M1": 0.00518,
+   "M2": 0.02784,
+   "M3": 0.02784
+  },
+  "AUDNZD": {
+   "M1": 0.00103,
+   "M2": 0.01038,
+   "M3": 0.01038
+  },
+  "AUDUSD": {
+   "M1": 0.0039,
+   "M2": 0.02093,
+   "M3": 0.02093
+  },
+  "CADCHF": {
+   "M1": 0.001,
+   "M2": 0.02834,
+   "M3": 0.02834
+  },
+  "CADJPY": {
+   "M1": 0.00489,
+   "M2": 0.0478,
+   "M3": 0.0478
+  },
+  "CHFJPY": {
+   "M1": 0.00441,
+   "M2": 0.02804,
+   "M3": 0.02804
+  },
+  "DE40": {
+   "M1": 0.00096,
+   "M2": 0.06663,
+   "M3": 0.06663
+  },
+  "EURAUD": {
+   "M1": 0.00141,
+   "M2": 0.05272,
+   "M3": 0.05272
+  },
+  "EURCAD": {
+   "M1": 0.00167,
+   "M2": 0.07817,
+   "M3": 0.07817
+  },
+  "EURCHF": {
+   "M1": 0.00153,
+   "M2": 0.05806,
+   "M3": 0.05806
+  },
+  "EURGBP": {
+   "M1": 0.00184,
+   "M2": 0.08267,
+   "M3": 0.08267
+  },
+  "EURJPY": {
+   "M1": 0.00525,
+   "M2": 0.07417,
+   "M3": 0.07417
+  },
+  "EURNZD": {
+   "M1": 0.00134,
+   "M2": 0.0599,
+   "M3": 0.0599
+  },
+  "EURUSD": {
+   "M1": 0.00495,
+   "M2": 0.07332,
+   "M3": 0.07332
+  },
+  "GBPAUD": {
+   "M1": 0.00094,
+   "M2": 0.02846,
+   "M3": 0.02846
+  },
+  "GBPCAD": {
+   "M1": 0.00112,
+   "M2": 0.05311,
+   "M3": 0.05311
+  },
+  "GBPCHF": {
+   "M1": 0.00083,
+   "M2": 0.03312,
+   "M3": 0.03312
+  },
+  "GBPJPY": {
+   "M1": 0.00457,
+   "M2": 0.05136,
+   "M3": 0.05136
+  },
+  "GBPNZD": {
+   "M1": 0.00091,
+   "M2": 0.03478,
+   "M3": 0.03478
+  },
+  "GBPUSD": {
+   "M1": 0.00353,
+   "M2": 0.04604,
+   "M3": 0.04604
+  },
+  "JP225": {
+   "M1": 0.00548,
+   "M2": 0.02722,
+   "M3": 0.02722
+  },
+  "NZDCAD": {
+   "M1": 0.0011,
+   "M2": 0.03232,
+   "M3": 0.03232
+  },
+  "NZDCHF": {
+   "M1": 0.00067,
+   "M2": 0.01125,
+   "M3": 0.01125
+  },
+  "NZDJPY": {
+   "M1": 0.0052,
+   "M2": 0.03466,
+   "M3": 0.03466
+  },
+  "NZDUSD": {
+   "M1": 0.00367,
+   "M2": 0.02716,
+   "M3": 0.02716
+  },
+  "STOXX50": {
+   "M1": 0.00153,
+   "M2": 0.06889,
+   "M3": 0.06889
+  },
+  "UK100": {
+   "M1": 0.00053,
+   "M2": 0.03562,
+   "M3": 0.03562
+  },
+  "US30": {
+   "M1": 0.0023,
+   "M2": 0.02185,
+   "M3": 0.02185
+  },
+  "US500": {
+   "M1": 0.00344,
+   "M2": 0.02567,
+   "M3": 0.02567
+  },
+  "USDCAD": {
+   "M1": 0.00386,
+   "M2": 0.04354,
+   "M3": 0.04354
+  },
+  "USDCHF": {
+   "M1": 0.00383,
+   "M2": 0.02282,
+   "M3": 0.02282
+  },
+  "USDJPY": {
+   "M1": 0.00792,
+   "M2": 0.04335,
+   "M3": 0.04335
+  },
+  "USTEC": {
+   "M1": 0.00214,
+   "M2": 0.0206,
+   "M3": 0.0206
+  },
+  "XAGUSD": {
+   "M1": 0.00408,
+   "M2": 0.02342,
+   "M3": 0.02342
+  },
+  "XAUUSD": {
+   "M1": 0.00286,
+   "M2": 0.01996,
+   "M3": 0.01996
+  },
+  "XBRUSD": {
+   "M1": 0.0,
+   "M2": 0.00523,
+   "M3": 0.00523
+  },
+  "XTIUSD": {
+   "M1": 0.0,
+   "M2": 0.0053,
+   "M3": 0.0053
+  }
+ },
+ "symbols": {
+  "AUDCAD": {
+   "AU_CPI": {
+    "far_bp": 155.77,
+    "n": 57,
+    "p99_bp": 103.84
+   },
+   "AU_GDP": {
+    "far_bp": 112.06,
+    "n": 41,
+    "p99_bp": 74.7
+   },
+   "AU_LFS": {
+    "far_bp": 141.48,
+    "n": 122,
+    "p99_bp": 94.32
+   },
+   "BOC_GOV_SPEAKS": {
+    "far_bp": 168.93,
+    "n": 96,
+    "p99_bp": 112.62
+   },
+   "BOC_GOV_TESTIFIES": {
+    "far_bp": 195.23,
+    "n": 38,
+    "p99_bp": 130.15
+   },
+   "BOC_PC": {
+    "far_bp": 60.09,
+    "n": 44,
+    "p99_bp": 40.06
+   },
+   "BOC_RATE": {
+    "far_bp": 267.47,
+    "n": 81,
+    "p99_bp": 178.31
+   },
+   "CA_CPI": {
+    "far_bp": 109.3,
+    "n": 122,
+    "p99_bp": 72.87
+   },
+   "CA_GDP": {
+    "far_bp": 107.41,
+    "n": 122,
+    "p99_bp": 71.6
+   },
+   "CA_LFS": {
+    "far_bp": 178.28,
+    "n": 122,
+    "p99_bp": 118.86
+   },
+   "RBA_PC": {
+    "far_bp": null,
+    "n": 8,
+    "p99_bp": 24.85
+   },
+   "RBA_RATE": {
+    "far_bp": 247.31,
+    "n": 110,
+    "p99_bp": 164.87
+   }
+  },
+  "AUDCHF": {
+   "AU_CPI": {
+    "far_bp": 161.17,
+    "n": 57,
+    "p99_bp": 107.45
+   },
+   "AU_GDP": {
+    "far_bp": 120.16,
+    "n": 41,
+    "p99_bp": 80.11
+   },
+   "AU_LFS": {
+    "far_bp": 147.65,
+    "n": 122,
+    "p99_bp": 98.44
+   },
+   "RBA_PC": {
+    "far_bp": null,
+    "n": 8,
+    "p99_bp": 26.56
+   },
+   "RBA_RATE": {
+    "far_bp": 261.44,
+    "n": 110,
+    "p99_bp": 174.29
+   },
+   "SNB_CHAIR_SPEAKS": {
+    "far_bp": 159.83,
+    "n": 50,
+    "p99_bp": 106.56
+   },
+   "SNB_PC": {
+    "far_bp": 65.45,
+    "n": 26,
+    "p99_bp": 43.63
+   },
+   "SNB_RATE": {
+    "far_bp": 236.8,
+    "n": 41,
+    "p99_bp": 157.87
+   }
+  },
+  "AUDJPY": {
+   "AU_CPI": {
+    "far_bp": 156.87,
+    "n": 57,
+    "p99_bp": 104.58
+   },
+   "AU_GDP": {
+    "far_bp": 130.5,
+    "n": 41,
+    "p99_bp": 87.0
+   },
+   "AU_LFS": {
+    "far_bp": 146.21,
+    "n": 122,
+    "p99_bp": 97.47
+   },
+   "BOJ_GOV_SPEAKS": {
+    "far_bp": 273.6,
+    "n": 116,
+    "p99_bp": 182.4
+   },
+   "BOJ_PC": {
+    "far_bp": 190.27,
+    "n": 89,
+    "p99_bp": 126.85
+   },
+   "BOJ_RATE": {
+    "far_bp": 439.29,
+    "n": 89,
+    "p99_bp": 292.86
+   },
+   "RBA_PC": {
+    "far_bp": null,
+    "n": 8,
+    "p99_bp": 39.99
+   },
+   "RBA_RATE": {
+    "far_bp": 258.89,
+    "n": 110,
+    "p99_bp": 172.59
+   }
+  },
+  "AUDNZD": {
+   "AU_CPI": {
+    "far_bp": 132.03,
+    "n": 57,
+    "p99_bp": 88.02
+   },
+   "AU_GDP": {
+    "far_bp": 103.74,
+    "n": 41,
+    "p99_bp": 69.16
+   },
+   "AU_LFS": {
+    "far_bp": 122.67,
+    "n": 122,
+    "p99_bp": 81.78
+   },
+   "NZ_CPI": {
+    "far_bp": 190.62,
+    "n": 40,
+    "p99_bp": 127.08
+   },
+   "NZ_GDP": {
+    "far_bp": 106.57,
+    "n": 41,
+    "p99_bp": 71.04
+   },
+   "NZ_INFL_EXP": {
+    "far_bp": 87.51,
+    "n": 37,
+    "p99_bp": 58.34
+   },
+   "NZ_LFS": {
+    "far_bp": 125.11,
+    "n": 41,
+    "p99_bp": 83.41
+   },
+   "RBA_PC": {
+    "far_bp": null,
+    "n": 8,
+    "p99_bp": 26.1
+   },
+   "RBA_RATE": {
+    "far_bp": 174.87,
+    "n": 110,
+    "p99_bp": 116.58
+   },
+   "RBNZ_GOV_SPEAKS": {
+    "far_bp": 260.49,
+    "n": 28,
+    "p99_bp": 173.66
+   },
+   "RBNZ_GOV_TESTIFIES": {
+    "far_bp": null,
+    "n": 5,
+    "p99_bp": 40.32
+   },
+   "RBNZ_PC": {
+    "far_bp": 405.24,
+    "n": 41,
+    "p99_bp": 270.16
+   },
+   "RBNZ_RATE": {
+    "far_bp": 302.69,
+    "n": 72,
+    "p99_bp": 201.8
+   }
+  },
+  "AUDUSD": {
+   "AU_CPI": {
+    "far_bp": 164.2,
+    "n": 57,
+    "p99_bp": 109.46
+   },
+   "AU_GDP": {
+    "far_bp": 122.92,
+    "n": 41,
+    "p99_bp": 81.95
+   },
+   "AU_LFS": {
+    "far_bp": 160.99,
+    "n": 122,
+    "p99_bp": 107.33
+   },
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 107.89,
+    "n": 119,
+    "p99_bp": 71.93
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 225.76,
+    "n": 63,
+    "p99_bp": 150.51
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 104.07,
+    "n": 81,
+    "p99_bp": 69.38
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 114.65,
+    "n": 64,
+    "p99_bp": 76.44
+   },
+   "FOMC_RATE": {
+    "far_bp": 158.9,
+    "n": 80,
+    "p99_bp": 105.94
+   },
+   "RBA_PC": {
+    "far_bp": null,
+    "n": 8,
+    "p99_bp": 28.35
+   },
+   "RBA_RATE": {
+    "far_bp": 270.29,
+    "n": 110,
+    "p99_bp": 180.19
+   },
+   "US_ADP": {
+    "far_bp": 58.88,
+    "n": 120,
+    "p99_bp": 39.25
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 24.17
+   },
+   "US_CPI": {
+    "far_bp": 265.79,
+    "n": 122,
+    "p99_bp": 177.19
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 71.16,
+    "n": 40,
+    "p99_bp": 47.44
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 61.94,
+    "n": 81,
+    "p99_bp": 41.29
+   },
+   "US_ISM_MFG": {
+    "far_bp": 70.83,
+    "n": 133,
+    "p99_bp": 47.22
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 93.1,
+    "n": 134,
+    "p99_bp": 62.07
+   },
+   "US_NFP": {
+    "far_bp": 172.89,
+    "n": 122,
+    "p99_bp": 115.26
+   },
+   "US_PCE": {
+    "far_bp": 68.4,
+    "n": 121,
+    "p99_bp": 45.6
+   },
+   "US_PPI": {
+    "far_bp": 108.86,
+    "n": 122,
+    "p99_bp": 72.57
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 100.63,
+    "n": 122,
+    "p99_bp": 67.09
+   }
+  },
+  "AUS200": {},
+  "CADCHF": {
+   "BOC_GOV_SPEAKS": {
+    "far_bp": 208.5,
+    "n": 96,
+    "p99_bp": 139.0
+   },
+   "BOC_GOV_TESTIFIES": {
+    "far_bp": 215.41,
+    "n": 38,
+    "p99_bp": 143.61
+   },
+   "BOC_PC": {
+    "far_bp": 69.7,
+    "n": 44,
+    "p99_bp": 46.47
+   },
+   "BOC_RATE": {
+    "far_bp": 271.93,
+    "n": 81,
+    "p99_bp": 181.29
+   },
+   "CA_CPI": {
+    "far_bp": 120.7,
+    "n": 122,
+    "p99_bp": 80.47
+   },
+   "CA_GDP": {
+    "far_bp": 110.9,
+    "n": 122,
+    "p99_bp": 73.93
+   },
+   "CA_LFS": {
+    "far_bp": 137.53,
+    "n": 122,
+    "p99_bp": 91.69
+   },
+   "SNB_CHAIR_SPEAKS": {
+    "far_bp": 197.61,
+    "n": 50,
+    "p99_bp": 131.74
+   },
+   "SNB_PC": {
+    "far_bp": 63.92,
+    "n": 26,
+    "p99_bp": 42.61
+   },
+   "SNB_RATE": {
+    "far_bp": 227.39,
+    "n": 41,
+    "p99_bp": 151.59
+   }
+  },
+  "CADJPY": {
+   "BOC_GOV_SPEAKS": {
+    "far_bp": 233.16,
+    "n": 96,
+    "p99_bp": 155.44
+   },
+   "BOC_GOV_TESTIFIES": {
+    "far_bp": 357.12,
+    "n": 38,
+    "p99_bp": 238.08
+   },
+   "BOC_PC": {
+    "far_bp": 68.82,
+    "n": 44,
+    "p99_bp": 45.88
+   },
+   "BOC_RATE": {
+    "far_bp": 274.0,
+    "n": 81,
+    "p99_bp": 182.67
+   },
+   "BOJ_GOV_SPEAKS": {
+    "far_bp": 207.54,
+    "n": 116,
+    "p99_bp": 138.36
+   },
+   "BOJ_PC": {
+    "far_bp": 166.65,
+    "n": 89,
+    "p99_bp": 111.1
+   },
+   "BOJ_RATE": {
+    "far_bp": 423.9,
+    "n": 89,
+    "p99_bp": 282.6
+   },
+   "CA_CPI": {
+    "far_bp": 125.86,
+    "n": 122,
+    "p99_bp": 83.9
+   },
+   "CA_GDP": {
+    "far_bp": 100.19,
+    "n": 122,
+    "p99_bp": 66.79
+   },
+   "CA_LFS": {
+    "far_bp": 145.16,
+    "n": 122,
+    "p99_bp": 96.77
+   }
+  },
+  "CHFJPY": {
+   "BOJ_GOV_SPEAKS": {
+    "far_bp": 220.03,
+    "n": 116,
+    "p99_bp": 146.69
+   },
+   "BOJ_PC": {
+    "far_bp": 84.03,
+    "n": 89,
+    "p99_bp": 56.02
+   },
+   "BOJ_RATE": {
+    "far_bp": 392.19,
+    "n": 89,
+    "p99_bp": 261.46
+   },
+   "SNB_CHAIR_SPEAKS": {
+    "far_bp": 173.46,
+    "n": 50,
+    "p99_bp": 115.64
+   },
+   "SNB_PC": {
+    "far_bp": 155.78,
+    "n": 26,
+    "p99_bp": 103.85
+   },
+   "SNB_RATE": {
+    "far_bp": 208.5,
+    "n": 41,
+    "p99_bp": 139.0
+   }
+  },
+  "DE40": {
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 489.63,
+    "n": 74,
+    "p99_bp": 326.42
+   },
+   "ECB_PRESSER": {
+    "far_bp": 105.53,
+    "n": 26,
+    "p99_bp": 70.35
+   },
+   "ECB_RATE": {
+    "far_bp": 196.43,
+    "n": 26,
+    "p99_bp": 130.95
+   }
+  },
+  "EURAUD": {
+   "AU_CPI": {
+    "far_bp": 159.59,
+    "n": 57,
+    "p99_bp": 106.39
+   },
+   "AU_GDP": {
+    "far_bp": 118.7,
+    "n": 41,
+    "p99_bp": 79.13
+   },
+   "AU_LFS": {
+    "far_bp": 151.98,
+    "n": 122,
+    "p99_bp": 101.32
+   },
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 236.09,
+    "n": 200,
+    "p99_bp": 157.39
+   },
+   "ECB_PRESSER": {
+    "far_bp": 178.44,
+    "n": 82,
+    "p99_bp": 118.96
+   },
+   "ECB_RATE": {
+    "far_bp": 183.96,
+    "n": 82,
+    "p99_bp": 122.64
+   },
+   "RBA_PC": {
+    "far_bp": null,
+    "n": 8,
+    "p99_bp": 26.88
+   },
+   "RBA_RATE": {
+    "far_bp": 266.38,
+    "n": 110,
+    "p99_bp": 177.58
+   }
+  },
+  "EURCAD": {
+   "BOC_GOV_SPEAKS": {
+    "far_bp": 201.05,
+    "n": 96,
+    "p99_bp": 134.03
+   },
+   "BOC_GOV_TESTIFIES": {
+    "far_bp": 171.76,
+    "n": 38,
+    "p99_bp": 114.51
+   },
+   "BOC_PC": {
+    "far_bp": 66.92,
+    "n": 44,
+    "p99_bp": 44.61
+   },
+   "BOC_RATE": {
+    "far_bp": 282.68,
+    "n": 81,
+    "p99_bp": 188.45
+   },
+   "CA_CPI": {
+    "far_bp": 117.69,
+    "n": 122,
+    "p99_bp": 78.46
+   },
+   "CA_GDP": {
+    "far_bp": 120.46,
+    "n": 122,
+    "p99_bp": 80.31
+   },
+   "CA_LFS": {
+    "far_bp": 171.17,
+    "n": 122,
+    "p99_bp": 114.12
+   },
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 216.57,
+    "n": 200,
+    "p99_bp": 144.38
+   },
+   "ECB_PRESSER": {
+    "far_bp": 178.24,
+    "n": 82,
+    "p99_bp": 118.83
+   },
+   "ECB_RATE": {
+    "far_bp": 195.87,
+    "n": 82,
+    "p99_bp": 130.58
+   }
+  },
+  "EURCHF": {
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 174.39,
+    "n": 200,
+    "p99_bp": 116.26
+   },
+   "ECB_PRESSER": {
+    "far_bp": 69.45,
+    "n": 82,
+    "p99_bp": 46.3
+   },
+   "ECB_RATE": {
+    "far_bp": 94.85,
+    "n": 82,
+    "p99_bp": 63.23
+   },
+   "SNB_CHAIR_SPEAKS": {
+    "far_bp": 165.39,
+    "n": 50,
+    "p99_bp": 110.26
+   },
+   "SNB_PC": {
+    "far_bp": 63.08,
+    "n": 26,
+    "p99_bp": 42.06
+   },
+   "SNB_RATE": {
+    "far_bp": 225.66,
+    "n": 41,
+    "p99_bp": 150.44
+   }
+  },
+  "EURGBP": {
+   "BOE_GOV_SPEAKS": {
+    "far_bp": 256.24,
+    "n": 104,
+    "p99_bp": 170.83
+   },
+   "BOE_MPC_MINUTES": {
+    "far_bp": null,
+    "n": 9,
+    "p99_bp": 71.3
+   },
+   "BOE_MPR_PRESSER": {
+    "far_bp": 92.9,
+    "n": 41,
+    "p99_bp": 61.93
+   },
+   "BOE_RATE": {
+    "far_bp": 214.97,
+    "n": 89,
+    "p99_bp": 143.32
+   },
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 295.2,
+    "n": 200,
+    "p99_bp": 196.8
+   },
+   "ECB_PRESSER": {
+    "far_bp": 142.23,
+    "n": 82,
+    "p99_bp": 94.82
+   },
+   "ECB_RATE": {
+    "far_bp": 138.54,
+    "n": 82,
+    "p99_bp": 92.36
+   },
+   "UK_BUDGET": {
+    "far_bp": null,
+    "n": 12,
+    "p99_bp": 18.13
+   },
+   "UK_CPI": {
+    "far_bp": 79.36,
+    "n": 122,
+    "p99_bp": 52.9
+   },
+   "UK_GDP": {
+    "far_bp": 59.05,
+    "n": 92,
+    "p99_bp": 39.37
+   },
+   "UK_LABOUR": {
+    "far_bp": 89.1,
+    "n": 123,
+    "p99_bp": 59.4
+   }
+  },
+  "EURJPY": {
+   "BOJ_GOV_SPEAKS": {
+    "far_bp": 219.82,
+    "n": 116,
+    "p99_bp": 146.55
+   },
+   "BOJ_PC": {
+    "far_bp": 126.91,
+    "n": 89,
+    "p99_bp": 84.61
+   },
+   "BOJ_RATE": {
+    "far_bp": 402.09,
+    "n": 89,
+    "p99_bp": 268.06
+   },
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 258.29,
+    "n": 200,
+    "p99_bp": 172.19
+   },
+   "ECB_PRESSER": {
+    "far_bp": 137.23,
+    "n": 82,
+    "p99_bp": 91.49
+   },
+   "ECB_RATE": {
+    "far_bp": 144.83,
+    "n": 82,
+    "p99_bp": 96.55
+   }
+  },
+  "EURNZD": {
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 270.55,
+    "n": 200,
+    "p99_bp": 180.37
+   },
+   "ECB_PRESSER": {
+    "far_bp": 169.26,
+    "n": 82,
+    "p99_bp": 112.84
+   },
+   "ECB_RATE": {
+    "far_bp": 182.17,
+    "n": 82,
+    "p99_bp": 121.44
+   },
+   "NZ_CPI": {
+    "far_bp": 212.83,
+    "n": 40,
+    "p99_bp": 141.89
+   },
+   "NZ_GDP": {
+    "far_bp": 123.0,
+    "n": 41,
+    "p99_bp": 82.0
+   },
+   "NZ_INFL_EXP": {
+    "far_bp": 97.02,
+    "n": 37,
+    "p99_bp": 64.68
+   },
+   "NZ_LFS": {
+    "far_bp": 141.86,
+    "n": 41,
+    "p99_bp": 94.57
+   },
+   "RBNZ_GOV_SPEAKS": {
+    "far_bp": 274.54,
+    "n": 28,
+    "p99_bp": 183.03
+   },
+   "RBNZ_GOV_TESTIFIES": {
+    "far_bp": null,
+    "n": 5,
+    "p99_bp": 51.82
+   },
+   "RBNZ_PC": {
+    "far_bp": 439.52,
+    "n": 41,
+    "p99_bp": 293.01
+   },
+   "RBNZ_RATE": {
+    "far_bp": 338.2,
+    "n": 72,
+    "p99_bp": 225.47
+   }
+  },
+  "EURUSD": {
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 277.95,
+    "n": 200,
+    "p99_bp": 185.3
+   },
+   "ECB_PRESSER": {
+    "far_bp": 168.27,
+    "n": 82,
+    "p99_bp": 112.18
+   },
+   "ECB_RATE": {
+    "far_bp": 182.89,
+    "n": 82,
+    "p99_bp": 121.93
+   },
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 90.52,
+    "n": 119,
+    "p99_bp": 60.35
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 221.3,
+    "n": 63,
+    "p99_bp": 147.53
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 85.84,
+    "n": 81,
+    "p99_bp": 57.23
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 81.61,
+    "n": 64,
+    "p99_bp": 54.41
+   },
+   "FOMC_RATE": {
+    "far_bp": 148.06,
+    "n": 80,
+    "p99_bp": 98.7
+   },
+   "US_ADP": {
+    "far_bp": 68.49,
+    "n": 120,
+    "p99_bp": 45.66
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 23.7
+   },
+   "US_CPI": {
+    "far_bp": 175.84,
+    "n": 122,
+    "p99_bp": 117.22
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 61.87,
+    "n": 40,
+    "p99_bp": 41.25
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 51.21,
+    "n": 81,
+    "p99_bp": 34.14
+   },
+   "US_ISM_MFG": {
+    "far_bp": 69.89,
+    "n": 133,
+    "p99_bp": 46.59
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 72.61,
+    "n": 134,
+    "p99_bp": 48.4
+   },
+   "US_NFP": {
+    "far_bp": 209.68,
+    "n": 122,
+    "p99_bp": 139.79
+   },
+   "US_PCE": {
+    "far_bp": 64.57,
+    "n": 121,
+    "p99_bp": 43.05
+   },
+   "US_PPI": {
+    "far_bp": 99.62,
+    "n": 122,
+    "p99_bp": 66.41
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 94.5,
+    "n": 122,
+    "p99_bp": 63.0
+   }
+  },
+  "F40": {},
+  "GBPAUD": {
+   "AU_CPI": {
+    "far_bp": 164.22,
+    "n": 57,
+    "p99_bp": 109.48
+   },
+   "AU_GDP": {
+    "far_bp": 112.83,
+    "n": 41,
+    "p99_bp": 75.22
+   },
+   "AU_LFS": {
+    "far_bp": 152.03,
+    "n": 122,
+    "p99_bp": 101.35
+   },
+   "BOE_GOV_SPEAKS": {
+    "far_bp": 250.53,
+    "n": 104,
+    "p99_bp": 167.02
+   },
+   "BOE_MPC_MINUTES": {
+    "far_bp": null,
+    "n": 9,
+    "p99_bp": 65.46
+   },
+   "BOE_MPR_PRESSER": {
+    "far_bp": 77.07,
+    "n": 41,
+    "p99_bp": 51.38
+   },
+   "BOE_RATE": {
+    "far_bp": 215.08,
+    "n": 89,
+    "p99_bp": 143.39
+   },
+   "RBA_PC": {
+    "far_bp": null,
+    "n": 8,
+    "p99_bp": 25.54
+   },
+   "RBA_RATE": {
+    "far_bp": 260.89,
+    "n": 110,
+    "p99_bp": 173.93
+   },
+   "UK_BUDGET": {
+    "far_bp": null,
+    "n": 12,
+    "p99_bp": 21.35
+   },
+   "UK_CPI": {
+    "far_bp": 79.39,
+    "n": 122,
+    "p99_bp": 52.92
+   },
+   "UK_GDP": {
+    "far_bp": 67.07,
+    "n": 92,
+    "p99_bp": 44.71
+   },
+   "UK_LABOUR": {
+    "far_bp": 85.48,
+    "n": 123,
+    "p99_bp": 56.98
+   }
+  },
+  "GBPCAD": {
+   "BOC_GOV_SPEAKS": {
+    "far_bp": 280.71,
+    "n": 96,
+    "p99_bp": 187.14
+   },
+   "BOC_GOV_TESTIFIES": {
+    "far_bp": 153.25,
+    "n": 38,
+    "p99_bp": 102.16
+   },
+   "BOC_PC": {
+    "far_bp": 70.1,
+    "n": 44,
+    "p99_bp": 46.73
+   },
+   "BOC_RATE": {
+    "far_bp": 286.98,
+    "n": 81,
+    "p99_bp": 191.32
+   },
+   "BOE_GOV_SPEAKS": {
+    "far_bp": 216.8,
+    "n": 104,
+    "p99_bp": 144.53
+   },
+   "BOE_MPC_MINUTES": {
+    "far_bp": null,
+    "n": 9,
+    "p99_bp": 66.3
+   },
+   "BOE_MPR_PRESSER": {
+    "far_bp": 73.61,
+    "n": 41,
+    "p99_bp": 49.07
+   },
+   "BOE_RATE": {
+    "far_bp": 220.58,
+    "n": 89,
+    "p99_bp": 147.05
+   },
+   "CA_CPI": {
+    "far_bp": 117.0,
+    "n": 122,
+    "p99_bp": 78.0
+   },
+   "CA_GDP": {
+    "far_bp": 116.88,
+    "n": 122,
+    "p99_bp": 77.92
+   },
+   "CA_LFS": {
+    "far_bp": 130.15,
+    "n": 122,
+    "p99_bp": 86.77
+   },
+   "UK_BUDGET": {
+    "far_bp": null,
+    "n": 12,
+    "p99_bp": 29.51
+   },
+   "UK_CPI": {
+    "far_bp": 82.02,
+    "n": 122,
+    "p99_bp": 54.68
+   },
+   "UK_GDP": {
+    "far_bp": 63.41,
+    "n": 92,
+    "p99_bp": 42.27
+   },
+   "UK_LABOUR": {
+    "far_bp": 80.21,
+    "n": 123,
+    "p99_bp": 53.47
+   }
+  },
+  "GBPCHF": {
+   "BOE_GOV_SPEAKS": {
+    "far_bp": 272.95,
+    "n": 104,
+    "p99_bp": 181.97
+   },
+   "BOE_MPC_MINUTES": {
+    "far_bp": null,
+    "n": 9,
+    "p99_bp": 71.41
+   },
+   "BOE_MPR_PRESSER": {
+    "far_bp": 81.02,
+    "n": 41,
+    "p99_bp": 54.02
+   },
+   "BOE_RATE": {
+    "far_bp": 214.8,
+    "n": 89,
+    "p99_bp": 143.2
+   },
+   "SNB_CHAIR_SPEAKS": {
+    "far_bp": 161.58,
+    "n": 50,
+    "p99_bp": 107.72
+   },
+   "SNB_PC": {
+    "far_bp": 71.4,
+    "n": 26,
+    "p99_bp": 47.6
+   },
+   "SNB_RATE": {
+    "far_bp": 228.84,
+    "n": 41,
+    "p99_bp": 152.56
+   },
+   "UK_BUDGET": {
+    "far_bp": null,
+    "n": 12,
+    "p99_bp": 26.88
+   },
+   "UK_CPI": {
+    "far_bp": 84.42,
+    "n": 122,
+    "p99_bp": 56.28
+   },
+   "UK_GDP": {
+    "far_bp": 66.92,
+    "n": 92,
+    "p99_bp": 44.61
+   },
+   "UK_LABOUR": {
+    "far_bp": 89.8,
+    "n": 123,
+    "p99_bp": 59.87
+   }
+  },
+  "GBPJPY": {
+   "BOE_GOV_SPEAKS": {
+    "far_bp": 309.6,
+    "n": 104,
+    "p99_bp": 206.4
+   },
+   "BOE_MPC_MINUTES": {
+    "far_bp": null,
+    "n": 9,
+    "p99_bp": 62.88
+   },
+   "BOE_MPR_PRESSER": {
+    "far_bp": 77.48,
+    "n": 41,
+    "p99_bp": 51.65
+   },
+   "BOE_RATE": {
+    "far_bp": 226.28,
+    "n": 89,
+    "p99_bp": 150.85
+   },
+   "BOJ_GOV_SPEAKS": {
+    "far_bp": 299.8,
+    "n": 116,
+    "p99_bp": 199.87
+   },
+   "BOJ_PC": {
+    "far_bp": 149.07,
+    "n": 89,
+    "p99_bp": 99.38
+   },
+   "BOJ_RATE": {
+    "far_bp": 423.46,
+    "n": 89,
+    "p99_bp": 282.3
+   },
+   "UK_BUDGET": {
+    "far_bp": null,
+    "n": 12,
+    "p99_bp": 32.45
+   },
+   "UK_CPI": {
+    "far_bp": 86.21,
+    "n": 122,
+    "p99_bp": 57.47
+   },
+   "UK_GDP": {
+    "far_bp": 69.01,
+    "n": 92,
+    "p99_bp": 46.01
+   },
+   "UK_LABOUR": {
+    "far_bp": 87.39,
+    "n": 123,
+    "p99_bp": 58.26
+   }
+  },
+  "GBPNZD": {
+   "BOE_GOV_SPEAKS": {
+    "far_bp": 268.92,
+    "n": 104,
+    "p99_bp": 179.28
+   },
+   "BOE_MPC_MINUTES": {
+    "far_bp": null,
+    "n": 9,
+    "p99_bp": 62.64
+   },
+   "BOE_MPR_PRESSER": {
+    "far_bp": 75.63,
+    "n": 41,
+    "p99_bp": 50.42
+   },
+   "BOE_RATE": {
+    "far_bp": 229.9,
+    "n": 89,
+    "p99_bp": 153.27
+   },
+   "NZ_CPI": {
+    "far_bp": 215.18,
+    "n": 40,
+    "p99_bp": 143.46
+   },
+   "NZ_GDP": {
+    "far_bp": 114.82,
+    "n": 41,
+    "p99_bp": 76.54
+   },
+   "NZ_INFL_EXP": {
+    "far_bp": 93.13,
+    "n": 37,
+    "p99_bp": 62.08
+   },
+   "NZ_LFS": {
+    "far_bp": 138.88,
+    "n": 41,
+    "p99_bp": 92.59
+   },
+   "RBNZ_GOV_SPEAKS": {
+    "far_bp": 279.91,
+    "n": 28,
+    "p99_bp": 186.61
+   },
+   "RBNZ_GOV_TESTIFIES": {
+    "far_bp": null,
+    "n": 5,
+    "p99_bp": 45.84
+   },
+   "RBNZ_PC": {
+    "far_bp": 415.46,
+    "n": 41,
+    "p99_bp": 276.97
+   },
+   "RBNZ_RATE": {
+    "far_bp": 338.63,
+    "n": 72,
+    "p99_bp": 225.75
+   },
+   "UK_BUDGET": {
+    "far_bp": null,
+    "n": 12,
+    "p99_bp": 29.06
+   },
+   "UK_CPI": {
+    "far_bp": 78.07,
+    "n": 122,
+    "p99_bp": 52.05
+   },
+   "UK_GDP": {
+    "far_bp": 70.33,
+    "n": 92,
+    "p99_bp": 46.89
+   },
+   "UK_LABOUR": {
+    "far_bp": 89.88,
+    "n": 123,
+    "p99_bp": 59.92
+   }
+  },
+  "GBPUSD": {
+   "BOE_GOV_SPEAKS": {
+    "far_bp": 221.33,
+    "n": 104,
+    "p99_bp": 147.55
+   },
+   "BOE_MPC_MINUTES": {
+    "far_bp": null,
+    "n": 9,
+    "p99_bp": 61.73
+   },
+   "BOE_MPR_PRESSER": {
+    "far_bp": 76.87,
+    "n": 41,
+    "p99_bp": 51.25
+   },
+   "BOE_RATE": {
+    "far_bp": 219.14,
+    "n": 89,
+    "p99_bp": 146.09
+   },
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 91.48,
+    "n": 119,
+    "p99_bp": 60.99
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 198.76,
+    "n": 63,
+    "p99_bp": 132.51
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 61.32,
+    "n": 81,
+    "p99_bp": 40.88
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 75.35,
+    "n": 64,
+    "p99_bp": 50.23
+   },
+   "FOMC_RATE": {
+    "far_bp": 128.7,
+    "n": 80,
+    "p99_bp": 85.8
+   },
+   "UK_BUDGET": {
+    "far_bp": null,
+    "n": 12,
+    "p99_bp": 31.18
+   },
+   "UK_CPI": {
+    "far_bp": 85.56,
+    "n": 122,
+    "p99_bp": 57.04
+   },
+   "UK_GDP": {
+    "far_bp": 63.83,
+    "n": 92,
+    "p99_bp": 42.55
+   },
+   "UK_LABOUR": {
+    "far_bp": 85.78,
+    "n": 123,
+    "p99_bp": 57.19
+   },
+   "US_ADP": {
+    "far_bp": 48.1,
+    "n": 120,
+    "p99_bp": 32.07
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 23.05
+   },
+   "US_CPI": {
+    "far_bp": 169.41,
+    "n": 122,
+    "p99_bp": 112.94
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 62.87,
+    "n": 40,
+    "p99_bp": 41.91
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 50.98,
+    "n": 81,
+    "p99_bp": 33.99
+   },
+   "US_ISM_MFG": {
+    "far_bp": 63.34,
+    "n": 133,
+    "p99_bp": 42.23
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 78.94,
+    "n": 134,
+    "p99_bp": 52.63
+   },
+   "US_NFP": {
+    "far_bp": 114.58,
+    "n": 122,
+    "p99_bp": 76.39
+   },
+   "US_PCE": {
+    "far_bp": 57.56,
+    "n": 121,
+    "p99_bp": 38.38
+   },
+   "US_PPI": {
+    "far_bp": 111.91,
+    "n": 122,
+    "p99_bp": 74.6
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 97.05,
+    "n": 122,
+    "p99_bp": 64.7
+   }
+  },
+  "HK50": {},
+  "JP225": {
+   "BOJ_GOV_SPEAKS": {
+    "far_bp": 555.19,
+    "n": 114,
+    "p99_bp": 370.12
+   },
+   "BOJ_PC": {
+    "far_bp": 371.55,
+    "n": 89,
+    "p99_bp": 247.7
+   },
+   "BOJ_RATE": {
+    "far_bp": 805.78,
+    "n": 89,
+    "p99_bp": 537.19
+   }
+  },
+  "NZDCAD": {
+   "BOC_GOV_SPEAKS": {
+    "far_bp": 232.23,
+    "n": 96,
+    "p99_bp": 154.82
+   },
+   "BOC_GOV_TESTIFIES": {
+    "far_bp": 201.91,
+    "n": 38,
+    "p99_bp": 134.61
+   },
+   "BOC_PC": {
+    "far_bp": 64.37,
+    "n": 44,
+    "p99_bp": 42.91
+   },
+   "BOC_RATE": {
+    "far_bp": 278.37,
+    "n": 81,
+    "p99_bp": 185.58
+   },
+   "CA_CPI": {
+    "far_bp": 114.05,
+    "n": 122,
+    "p99_bp": 76.03
+   },
+   "CA_GDP": {
+    "far_bp": 101.7,
+    "n": 122,
+    "p99_bp": 67.8
+   },
+   "CA_LFS": {
+    "far_bp": 181.27,
+    "n": 122,
+    "p99_bp": 120.84
+   },
+   "NZ_CPI": {
+    "far_bp": 204.34,
+    "n": 40,
+    "p99_bp": 136.23
+   },
+   "NZ_GDP": {
+    "far_bp": 115.02,
+    "n": 41,
+    "p99_bp": 76.68
+   },
+   "NZ_INFL_EXP": {
+    "far_bp": 89.99,
+    "n": 37,
+    "p99_bp": 59.99
+   },
+   "NZ_LFS": {
+    "far_bp": 137.55,
+    "n": 41,
+    "p99_bp": 91.7
+   },
+   "RBNZ_GOV_SPEAKS": {
+    "far_bp": 289.81,
+    "n": 28,
+    "p99_bp": 193.21
+   },
+   "RBNZ_GOV_TESTIFIES": {
+    "far_bp": null,
+    "n": 5,
+    "p99_bp": 45.54
+   },
+   "RBNZ_PC": {
+    "far_bp": 412.16,
+    "n": 41,
+    "p99_bp": 274.78
+   },
+   "RBNZ_RATE": {
+    "far_bp": 339.17,
+    "n": 72,
+    "p99_bp": 226.11
+   }
+  },
+  "NZDCHF": {
+   "NZ_CPI": {
+    "far_bp": 210.38,
+    "n": 40,
+    "p99_bp": 140.25
+   },
+   "NZ_GDP": {
+    "far_bp": 115.76,
+    "n": 41,
+    "p99_bp": 77.18
+   },
+   "NZ_INFL_EXP": {
+    "far_bp": 96.7,
+    "n": 37,
+    "p99_bp": 64.46
+   },
+   "NZ_LFS": {
+    "far_bp": 142.62,
+    "n": 41,
+    "p99_bp": 95.08
+   },
+   "RBNZ_GOV_SPEAKS": {
+    "far_bp": 302.62,
+    "n": 28,
+    "p99_bp": 201.74
+   },
+   "RBNZ_GOV_TESTIFIES": {
+    "far_bp": null,
+    "n": 5,
+    "p99_bp": 63.65
+   },
+   "RBNZ_PC": {
+    "far_bp": 447.9,
+    "n": 41,
+    "p99_bp": 298.6
+   },
+   "RBNZ_RATE": {
+    "far_bp": 347.43,
+    "n": 72,
+    "p99_bp": 231.62
+   },
+   "SNB_CHAIR_SPEAKS": {
+    "far_bp": 160.99,
+    "n": 50,
+    "p99_bp": 107.33
+   },
+   "SNB_PC": {
+    "far_bp": 61.48,
+    "n": 26,
+    "p99_bp": 40.99
+   },
+   "SNB_RATE": {
+    "far_bp": 231.6,
+    "n": 41,
+    "p99_bp": 154.4
+   }
+  },
+  "NZDJPY": {
+   "BOJ_GOV_SPEAKS": {
+    "far_bp": 265.4,
+    "n": 116,
+    "p99_bp": 176.93
+   },
+   "BOJ_PC": {
+    "far_bp": 132.91,
+    "n": 89,
+    "p99_bp": 88.61
+   },
+   "BOJ_RATE": {
+    "far_bp": 414.18,
+    "n": 89,
+    "p99_bp": 276.12
+   },
+   "NZ_CPI": {
+    "far_bp": 211.86,
+    "n": 40,
+    "p99_bp": 141.24
+   },
+   "NZ_GDP": {
+    "far_bp": 118.59,
+    "n": 41,
+    "p99_bp": 79.06
+   },
+   "NZ_INFL_EXP": {
+    "far_bp": 100.65,
+    "n": 37,
+    "p99_bp": 67.1
+   },
+   "NZ_LFS": {
+    "far_bp": 142.51,
+    "n": 41,
+    "p99_bp": 95.01
+   },
+   "RBNZ_GOV_SPEAKS": {
+    "far_bp": 339.17,
+    "n": 28,
+    "p99_bp": 226.12
+   },
+   "RBNZ_GOV_TESTIFIES": {
+    "far_bp": null,
+    "n": 5,
+    "p99_bp": 51.07
+   },
+   "RBNZ_PC": {
+    "far_bp": 460.53,
+    "n": 41,
+    "p99_bp": 307.02
+   },
+   "RBNZ_RATE": {
+    "far_bp": 337.64,
+    "n": 72,
+    "p99_bp": 225.09
+   }
+  },
+  "NZDUSD": {
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 128.92,
+    "n": 119,
+    "p99_bp": 85.95
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 219.55,
+    "n": 63,
+    "p99_bp": 146.37
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 122.22,
+    "n": 81,
+    "p99_bp": 81.48
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 114.74,
+    "n": 64,
+    "p99_bp": 76.49
+   },
+   "FOMC_RATE": {
+    "far_bp": 193.36,
+    "n": 80,
+    "p99_bp": 128.91
+   },
+   "NZ_CPI": {
+    "far_bp": 218.4,
+    "n": 40,
+    "p99_bp": 145.6
+   },
+   "NZ_GDP": {
+    "far_bp": 117.54,
+    "n": 41,
+    "p99_bp": 78.36
+   },
+   "NZ_INFL_EXP": {
+    "far_bp": 101.02,
+    "n": 37,
+    "p99_bp": 67.35
+   },
+   "NZ_LFS": {
+    "far_bp": 146.12,
+    "n": 41,
+    "p99_bp": 97.41
+   },
+   "RBNZ_GOV_SPEAKS": {
+    "far_bp": 300.35,
+    "n": 28,
+    "p99_bp": 200.23
+   },
+   "RBNZ_GOV_TESTIFIES": {
+    "far_bp": null,
+    "n": 5,
+    "p99_bp": 52.02
+   },
+   "RBNZ_PC": {
+    "far_bp": 450.84,
+    "n": 41,
+    "p99_bp": 300.56
+   },
+   "RBNZ_RATE": {
+    "far_bp": 337.1,
+    "n": 72,
+    "p99_bp": 224.74
+   },
+   "US_ADP": {
+    "far_bp": 74.44,
+    "n": 120,
+    "p99_bp": 49.63
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 26.16
+   },
+   "US_CPI": {
+    "far_bp": 264.19,
+    "n": 122,
+    "p99_bp": 176.12
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 70.8,
+    "n": 40,
+    "p99_bp": 47.2
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 60.21,
+    "n": 81,
+    "p99_bp": 40.14
+   },
+   "US_ISM_MFG": {
+    "far_bp": 79.45,
+    "n": 133,
+    "p99_bp": 52.97
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 94.91,
+    "n": 134,
+    "p99_bp": 63.27
+   },
+   "US_NFP": {
+    "far_bp": 218.0,
+    "n": 122,
+    "p99_bp": 145.33
+   },
+   "US_PCE": {
+    "far_bp": 67.44,
+    "n": 121,
+    "p99_bp": 44.96
+   },
+   "US_PPI": {
+    "far_bp": 128.47,
+    "n": 122,
+    "p99_bp": 85.64
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 127.84,
+    "n": 122,
+    "p99_bp": 85.23
+   }
+  },
+  "STOXX50": {
+   "ECB_PRESIDENT_SPEAKS": {
+    "far_bp": 520.58,
+    "n": 195,
+    "p99_bp": 347.05
+   },
+   "ECB_PRESSER": {
+    "far_bp": 226.49,
+    "n": 81,
+    "p99_bp": 150.99
+   },
+   "ECB_RATE": {
+    "far_bp": 319.21,
+    "n": 81,
+    "p99_bp": 212.81
+   }
+  },
+  "UK100": {
+   "BOE_GOV_SPEAKS": {
+    "far_bp": 646.94,
+    "n": 104,
+    "p99_bp": 431.29
+   },
+   "BOE_MPC_MINUTES": {
+    "far_bp": null,
+    "n": 9,
+    "p99_bp": 26.48
+   },
+   "BOE_MPR_PRESSER": {
+    "far_bp": 41.94,
+    "n": 41,
+    "p99_bp": 27.96
+   },
+   "BOE_RATE": {
+    "far_bp": 172.44,
+    "n": 89,
+    "p99_bp": 114.96
+   },
+   "UK_BUDGET": {
+    "far_bp": null,
+    "n": 12,
+    "p99_bp": 52.91
+   },
+   "UK_CPI": {
+    "far_bp": 107.52,
+    "n": 122,
+    "p99_bp": 71.68
+   },
+   "UK_GDP": {
+    "far_bp": 67.55,
+    "n": 92,
+    "p99_bp": 45.03
+   },
+   "UK_LABOUR": {
+    "far_bp": 80.27,
+    "n": 123,
+    "p99_bp": 53.51
+   }
+  },
+  "US30": {
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 137.8,
+    "n": 118,
+    "p99_bp": 91.86
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 464.51,
+    "n": 63,
+    "p99_bp": 309.68
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 101.11,
+    "n": 80,
+    "p99_bp": 67.41
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 158.37,
+    "n": 64,
+    "p99_bp": 105.58
+   },
+   "FOMC_RATE": {
+    "far_bp": 238.3,
+    "n": 80,
+    "p99_bp": 158.87
+   },
+   "US_ADP": {
+    "far_bp": 72.14,
+    "n": 120,
+    "p99_bp": 48.09
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 30.77
+   },
+   "US_CPI": {
+    "far_bp": 362.5,
+    "n": 120,
+    "p99_bp": 241.67
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 123.6,
+    "n": 40,
+    "p99_bp": 82.4
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 137.07,
+    "n": 80,
+    "p99_bp": 91.38
+   },
+   "US_ISM_MFG": {
+    "far_bp": 114.45,
+    "n": 133,
+    "p99_bp": 76.3
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 133.02,
+    "n": 132,
+    "p99_bp": 88.68
+   },
+   "US_NFP": {
+    "far_bp": 191.39,
+    "n": 121,
+    "p99_bp": 127.59
+   },
+   "US_PCE": {
+    "far_bp": 117.09,
+    "n": 120,
+    "p99_bp": 78.06
+   },
+   "US_PPI": {
+    "far_bp": 164.5,
+    "n": 121,
+    "p99_bp": 109.67
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 132.18,
+    "n": 121,
+    "p99_bp": 88.12
+   }
+  },
+  "US500": {
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 148.34,
+    "n": 118,
+    "p99_bp": 98.89
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 443.97,
+    "n": 62,
+    "p99_bp": 295.98
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 106.71,
+    "n": 80,
+    "p99_bp": 71.14
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 187.32,
+    "n": 63,
+    "p99_bp": 124.88
+   },
+   "FOMC_RATE": {
+    "far_bp": 262.01,
+    "n": 79,
+    "p99_bp": 174.67
+   },
+   "US_ADP": {
+    "far_bp": 70.17,
+    "n": 120,
+    "p99_bp": 46.78
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 27.44
+   },
+   "US_CPI": {
+    "far_bp": 459.64,
+    "n": 119,
+    "p99_bp": 306.43
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 127.04,
+    "n": 40,
+    "p99_bp": 84.69
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 127.58,
+    "n": 80,
+    "p99_bp": 85.05
+   },
+   "US_ISM_MFG": {
+    "far_bp": 121.99,
+    "n": 133,
+    "p99_bp": 81.33
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 151.5,
+    "n": 132,
+    "p99_bp": 101.0
+   },
+   "US_NFP": {
+    "far_bp": 239.12,
+    "n": 121,
+    "p99_bp": 159.42
+   },
+   "US_PCE": {
+    "far_bp": 141.98,
+    "n": 120,
+    "p99_bp": 94.65
+   },
+   "US_PPI": {
+    "far_bp": 188.02,
+    "n": 121,
+    "p99_bp": 125.34
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 129.49,
+    "n": 120,
+    "p99_bp": 86.33
+   }
+  },
+  "USDCAD": {
+   "BOC_GOV_SPEAKS": {
+    "far_bp": 179.81,
+    "n": 96,
+    "p99_bp": 119.88
+   },
+   "BOC_GOV_TESTIFIES": {
+    "far_bp": 169.37,
+    "n": 38,
+    "p99_bp": 112.91
+   },
+   "BOC_PC": {
+    "far_bp": 72.19,
+    "n": 44,
+    "p99_bp": 48.13
+   },
+   "BOC_RATE": {
+    "far_bp": 276.72,
+    "n": 81,
+    "p99_bp": 184.48
+   },
+   "CA_CPI": {
+    "far_bp": 123.39,
+    "n": 122,
+    "p99_bp": 82.26
+   },
+   "CA_GDP": {
+    "far_bp": 97.87,
+    "n": 122,
+    "p99_bp": 65.25
+   },
+   "CA_LFS": {
+    "far_bp": 148.65,
+    "n": 122,
+    "p99_bp": 99.1
+   },
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 76.55,
+    "n": 119,
+    "p99_bp": 51.04
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 247.66,
+    "n": 63,
+    "p99_bp": 165.1
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 80.15,
+    "n": 81,
+    "p99_bp": 53.43
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 67.88,
+    "n": 63,
+    "p99_bp": 45.25
+   },
+   "FOMC_RATE": {
+    "far_bp": 137.89,
+    "n": 80,
+    "p99_bp": 91.92
+   },
+   "US_ADP": {
+    "far_bp": 46.89,
+    "n": 120,
+    "p99_bp": 31.26
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 11.88
+   },
+   "US_CPI": {
+    "far_bp": 133.78,
+    "n": 122,
+    "p99_bp": 89.18
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 91.38,
+    "n": 40,
+    "p99_bp": 60.92
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 52.99,
+    "n": 81,
+    "p99_bp": 35.32
+   },
+   "US_ISM_MFG": {
+    "far_bp": 50.31,
+    "n": 133,
+    "p99_bp": 33.54
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 100.6,
+    "n": 134,
+    "p99_bp": 67.07
+   },
+   "US_NFP": {
+    "far_bp": 148.65,
+    "n": 122,
+    "p99_bp": 99.1
+   },
+   "US_PCE": {
+    "far_bp": 91.0,
+    "n": 121,
+    "p99_bp": 60.67
+   },
+   "US_PPI": {
+    "far_bp": 79.9,
+    "n": 122,
+    "p99_bp": 53.27
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 73.55,
+    "n": 122,
+    "p99_bp": 49.03
+   }
+  },
+  "USDCHF": {
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 83.62,
+    "n": 119,
+    "p99_bp": 55.75
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 241.7,
+    "n": 63,
+    "p99_bp": 161.13
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 74.72,
+    "n": 81,
+    "p99_bp": 49.81
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 97.68,
+    "n": 64,
+    "p99_bp": 65.12
+   },
+   "FOMC_RATE": {
+    "far_bp": 119.46,
+    "n": 80,
+    "p99_bp": 79.64
+   },
+   "SNB_CHAIR_SPEAKS": {
+    "far_bp": 200.73,
+    "n": 50,
+    "p99_bp": 133.82
+   },
+   "SNB_PC": {
+    "far_bp": 66.91,
+    "n": 26,
+    "p99_bp": 44.61
+   },
+   "SNB_RATE": {
+    "far_bp": 217.57,
+    "n": 41,
+    "p99_bp": 145.05
+   },
+   "US_ADP": {
+    "far_bp": 54.44,
+    "n": 120,
+    "p99_bp": 36.3
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 32.47
+   },
+   "US_CPI": {
+    "far_bp": 133.92,
+    "n": 122,
+    "p99_bp": 89.28
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 68.06,
+    "n": 40,
+    "p99_bp": 45.37
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 56.52,
+    "n": 81,
+    "p99_bp": 37.68
+   },
+   "US_ISM_MFG": {
+    "far_bp": 64.14,
+    "n": 133,
+    "p99_bp": 42.76
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 80.55,
+    "n": 134,
+    "p99_bp": 53.7
+   },
+   "US_NFP": {
+    "far_bp": 147.05,
+    "n": 122,
+    "p99_bp": 98.04
+   },
+   "US_PCE": {
+    "far_bp": 41.85,
+    "n": 121,
+    "p99_bp": 27.9
+   },
+   "US_PPI": {
+    "far_bp": 79.86,
+    "n": 122,
+    "p99_bp": 53.24
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 81.15,
+    "n": 122,
+    "p99_bp": 54.1
+   }
+  },
+  "USDJPY": {
+   "BOJ_GOV_SPEAKS": {
+    "far_bp": 217.24,
+    "n": 116,
+    "p99_bp": 144.83
+   },
+   "BOJ_PC": {
+    "far_bp": 98.06,
+    "n": 89,
+    "p99_bp": 65.37
+   },
+   "BOJ_RATE": {
+    "far_bp": 421.06,
+    "n": 89,
+    "p99_bp": 280.71
+   },
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 95.98,
+    "n": 119,
+    "p99_bp": 63.99
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 200.13,
+    "n": 63,
+    "p99_bp": 133.42
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 73.88,
+    "n": 81,
+    "p99_bp": 49.25
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 72.7,
+    "n": 64,
+    "p99_bp": 48.47
+   },
+   "FOMC_RATE": {
+    "far_bp": 130.74,
+    "n": 80,
+    "p99_bp": 87.16
+   },
+   "US_ADP": {
+    "far_bp": 70.49,
+    "n": 120,
+    "p99_bp": 47.0
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 82.14
+   },
+   "US_CPI": {
+    "far_bp": 237.7,
+    "n": 122,
+    "p99_bp": 158.47
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 94.96,
+    "n": 40,
+    "p99_bp": 63.31
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 74.23,
+    "n": 81,
+    "p99_bp": 49.49
+   },
+   "US_ISM_MFG": {
+    "far_bp": 67.42,
+    "n": 133,
+    "p99_bp": 44.94
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 110.78,
+    "n": 134,
+    "p99_bp": 73.86
+   },
+   "US_NFP": {
+    "far_bp": 214.21,
+    "n": 122,
+    "p99_bp": 142.81
+   },
+   "US_PCE": {
+    "far_bp": 62.19,
+    "n": 121,
+    "p99_bp": 41.46
+   },
+   "US_PPI": {
+    "far_bp": 115.73,
+    "n": 122,
+    "p99_bp": 77.15
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 102.22,
+    "n": 122,
+    "p99_bp": 68.15
+   }
+  },
+  "USTEC": {
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 169.59,
+    "n": 118,
+    "p99_bp": 113.06
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 559.57,
+    "n": 63,
+    "p99_bp": 373.05
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 146.31,
+    "n": 80,
+    "p99_bp": 97.54
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 234.43,
+    "n": 64,
+    "p99_bp": 156.29
+   },
+   "FOMC_RATE": {
+    "far_bp": 322.28,
+    "n": 80,
+    "p99_bp": 214.85
+   },
+   "US_ADP": {
+    "far_bp": 89.66,
+    "n": 120,
+    "p99_bp": 59.77
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 40.05
+   },
+   "US_CPI": {
+    "far_bp": 596.36,
+    "n": 120,
+    "p99_bp": 397.57
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 124.05,
+    "n": 40,
+    "p99_bp": 82.7
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 132.71,
+    "n": 80,
+    "p99_bp": 88.48
+   },
+   "US_ISM_MFG": {
+    "far_bp": 150.64,
+    "n": 133,
+    "p99_bp": 100.42
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 169.41,
+    "n": 132,
+    "p99_bp": 112.94
+   },
+   "US_NFP": {
+    "far_bp": 267.64,
+    "n": 121,
+    "p99_bp": 178.42
+   },
+   "US_PCE": {
+    "far_bp": 175.39,
+    "n": 120,
+    "p99_bp": 116.93
+   },
+   "US_PPI": {
+    "far_bp": 236.75,
+    "n": 121,
+    "p99_bp": 157.83
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 124.15,
+    "n": 121,
+    "p99_bp": 82.77
+   }
+  },
+  "XAGUSD": {
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 241.88,
+    "n": 118,
+    "p99_bp": 161.25
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 797.32,
+    "n": 63,
+    "p99_bp": 531.54
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 249.06,
+    "n": 81,
+    "p99_bp": 166.04
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 225.31,
+    "n": 63,
+    "p99_bp": 150.21
+   },
+   "FOMC_RATE": {
+    "far_bp": 301.78,
+    "n": 80,
+    "p99_bp": 201.19
+   },
+   "US_ADP": {
+    "far_bp": 192.96,
+    "n": 119,
+    "p99_bp": 128.64
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 96.88
+   },
+   "US_CPI": {
+    "far_bp": 394.89,
+    "n": 120,
+    "p99_bp": 263.26
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 214.21,
+    "n": 40,
+    "p99_bp": 142.81
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 175.47,
+    "n": 80,
+    "p99_bp": 116.98
+   },
+   "US_ISM_MFG": {
+    "far_bp": 202.31,
+    "n": 133,
+    "p99_bp": 134.87
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 200.87,
+    "n": 132,
+    "p99_bp": 133.91
+   },
+   "US_NFP": {
+    "far_bp": 397.58,
+    "n": 119,
+    "p99_bp": 265.05
+   },
+   "US_PCE": {
+    "far_bp": 186.4,
+    "n": 120,
+    "p99_bp": 124.27
+   },
+   "US_PPI": {
+    "far_bp": 188.51,
+    "n": 122,
+    "p99_bp": 125.67
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 206.51,
+    "n": 121,
+    "p99_bp": 137.67
+   }
+  },
+  "XAUUSD": {
+   "FED_CHAIR_SPEAKS": {
+    "far_bp": 143.25,
+    "n": 118,
+    "p99_bp": 95.5
+   },
+   "FED_CHAIR_TESTIFIES": {
+    "far_bp": 346.31,
+    "n": 63,
+    "p99_bp": 230.88
+   },
+   "FOMC_MINUTES": {
+    "far_bp": 151.74,
+    "n": 81,
+    "p99_bp": 101.16
+   },
+   "FOMC_PRESSER": {
+    "far_bp": 140.36,
+    "n": 63,
+    "p99_bp": 93.57
+   },
+   "FOMC_RATE": {
+    "far_bp": 195.91,
+    "n": 80,
+    "p99_bp": 130.61
+   },
+   "US_ADP": {
+    "far_bp": 101.28,
+    "n": 120,
+    "p99_bp": 67.52
+   },
+   "US_BENCHMARK_REVISION": {
+    "far_bp": null,
+    "n": 6,
+    "p99_bp": 37.25
+   },
+   "US_CPI": {
+    "far_bp": 209.01,
+    "n": 120,
+    "p99_bp": 139.34
+   },
+   "US_GDP_ADVANCE": {
+    "far_bp": 112.05,
+    "n": 40,
+    "p99_bp": 74.7
+   },
+   "US_GDP_SECOND_THIRD": {
+    "far_bp": 113.21,
+    "n": 79,
+    "p99_bp": 75.47
+   },
+   "US_ISM_MFG": {
+    "far_bp": 102.52,
+    "n": 132,
+    "p99_bp": 68.35
+   },
+   "US_ISM_SERVICES": {
+    "far_bp": 117.0,
+    "n": 133,
+    "p99_bp": 78.0
+   },
+   "US_NFP": {
+    "far_bp": 293.15,
+    "n": 119,
+    "p99_bp": 195.43
+   },
+   "US_PCE": {
+    "far_bp": 110.95,
+    "n": 120,
+    "p99_bp": 73.97
+   },
+   "US_PPI": {
+    "far_bp": 117.61,
+    "n": 122,
+    "p99_bp": 78.41
+   },
+   "US_RETAIL_SALES": {
+    "far_bp": 130.74,
+    "n": 120,
+    "p99_bp": 87.16
+   }
+  },
+  "XBRUSD": {
+   "EIA_CRUDE": {
+    "far_bp": 281.38,
+    "n": 387,
+    "p99_bp": 187.59
+   }
+  },
+  "XTIUSD": {
+   "EIA_CRUDE": {
+    "far_bp": 428.74,
+    "n": 387,
+    "p99_bp": 285.83
+   }
+  }
+ }
+}

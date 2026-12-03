@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3009_swing_size_exhaustion_fade.py",
+ "commit": "2d8b45e368010a763a057864c102b4e88e746543",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3009-swing-size-exhaustion-fade.md",
+ "card_commit": "5a10ae8203140c83f66e1980d03331ea660d1d0d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:31",
+ "report": "idea_3009_swing_size_exhaustion_fade@2d8b45e36801.md"
+}

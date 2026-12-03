@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2011_ibs_close_location_reversal_us_indices.py",
+ "commit": "567e06047b5f027c37e2d86cf719850e204a801c",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2011-ibs-close-location-reversal-us-indices.md",
+ "card_commit": "567e06047b5f027c37e2d86cf719850e204a801c",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:31",
+ "report": "idea_2011_ibs_close_location_reversal_us_indices@567e06047b5f.md"
+}

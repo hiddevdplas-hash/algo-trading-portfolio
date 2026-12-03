@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1025_narrow_range_day_breakout.py",
+ "commit": "7790245e82a9704176dea6d297f9a3466bffd023",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1025-narrow-range-day-breakout.md",
+ "card_commit": "7790245e82a9704176dea6d297f9a3466bffd023",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 13:31",
+ "report": "idea_1025_narrow_range_day_breakout@7790245e82a9.md"
+}

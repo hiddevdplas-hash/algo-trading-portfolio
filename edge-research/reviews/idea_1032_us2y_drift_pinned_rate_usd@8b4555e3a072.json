@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1032_us2y_drift_pinned_rate_usd.py",
+ "commit": "8b4555e3a072c9b7ef13505f8f3b02f724ac984f",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1032-us2y-drift-pinned-rate-usd.md",
+ "card_commit": "8b4555e3a072c9b7ef13505f8f3b02f724ac984f",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 16:29",
+ "report": "idea_1032_us2y_drift_pinned_rate_usd@8b4555e3a072.md"
+}

@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2017_vix_gated_mac5_reversal_us_indices.py",
+ "commit": "13bd441b0a3bd1f21b89bcc628c594294386e929",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2017-vix-gated-mac5-reversal-us-indices.md",
+ "card_commit": "13bd441b0a3bd1f21b89bcc628c594294386e929",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-23 10:29",
+ "report": "idea_2017_vix_gated_mac5_reversal_us_indices@13bd441b0a3b.md"
+}

@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1037_intermarket_non_confirmation_fade.py",
+ "commit": "ad33685a3e8cc687021fa34f1bdddcb364cbe746",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1037-intermarket-non-confirmation-fade.md",
+ "card_commit": "ad33685a3e8cc687021fa34f1bdddcb364cbe746",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-18 10:29",
+ "report": "idea_1037_intermarket_non_confirmation_fade@ad33685a3e8c.md"
+}

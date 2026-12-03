@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1001_oil_settlement_window_reversal.py",
+ "commit": "a8f53dd1ad6e7bc78ae94987bf40ab50e3df6c58",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1001-oil-settlement-window-reversal.md",
+ "card_commit": "a8f53dd1ad6e7bc78ae94987bf40ab50e3df6c58",
+ "verdict": "FAIL",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:12",
+ "report": "idea_1001_oil_settlement_window_reversal@a8f53dd1ad6e.md"
+}

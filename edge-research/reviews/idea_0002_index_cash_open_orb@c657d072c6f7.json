@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_0002_index_cash_open_orb.py",
+ "commit": "c657d072c6f7236da039ece0d8f725f5502228eb",
+ "deps": {},
+ "card": "ideas/cards/IDEA-0002-index-cash-open-orb.md",
+ "card_commit": "c657d072c6f7236da039ece0d8f725f5502228eb",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 17:15",
+ "report": "idea_0002_index_cash_open_orb@c657d072c6f7.md"
+}

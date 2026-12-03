@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2002_month_end_fix_equity_hedge_flow.py",
+ "commit": "8bd5a5600450c24d98e89ce35ad99c8d6c43dea8",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2002-month-end-fix-equity-hedge-flow.md",
+ "card_commit": "8bd5a5600450c24d98e89ce35ad99c8d6c43dea8",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-22 19:28",
+ "report": "idea_2002_month_end_fix_equity_hedge_flow@8bd5a5600450.md"
+}

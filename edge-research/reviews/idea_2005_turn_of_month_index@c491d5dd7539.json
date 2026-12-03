@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2005_turn_of_month_index.py",
+ "commit": "c491d5dd753929268a10a99ecbafc6d1fedd3306",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2005-turn-of-month-index.md",
+ "card_commit": "5a10ae8203140c83f66e1980d03331ea660d1d0d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-16 13:30",
+ "report": "idea_2005_turn_of_month_index@c491d5dd7539.md"
+}

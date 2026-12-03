@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1041_overnight_inventory_drift_us_index.py",
+ "commit": "e3280852318eee2123bfc320bf9534c223ffb2fb",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1041-overnight-inventory-drift-us-index.md",
+ "card_commit": "e3280852318eee2123bfc320bf9534c223ffb2fb",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-19 07:30",
+ "report": "idea_1041_overnight_inventory_drift_us_index@e3280852318e.md"
+}

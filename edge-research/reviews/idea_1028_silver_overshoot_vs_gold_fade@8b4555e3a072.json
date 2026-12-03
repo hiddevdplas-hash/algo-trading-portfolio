@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1028_silver_overshoot_vs_gold_fade.py",
+ "commit": "8b4555e3a072c9b7ef13505f8f3b02f724ac984f",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1028-silver-overshoot-vs-gold-fade.md",
+ "card_commit": "b61fd6f1d96119536e5acf0475b2e783c2c0402d",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 19:43",
+ "report": "idea_1028_silver_overshoot_vs_gold_fade@8b4555e3a072.md"
+}

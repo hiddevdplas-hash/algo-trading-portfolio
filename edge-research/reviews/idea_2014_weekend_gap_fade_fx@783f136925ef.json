@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_2014_weekend_gap_fade_fx.py",
+ "commit": "783f136925ef942b0e1c3ff0059393f6a70f7997",
+ "deps": {},
+ "card": "ideas/cards/IDEA-2014-weekend-gap-fade-fx.md",
+ "card_commit": "640800c43b176f853f20173f7cc8a83633e97ebd",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-20 01:33",
+ "report": "idea_2014_weekend_gap_fade_fx@783f136925ef.md"
+}

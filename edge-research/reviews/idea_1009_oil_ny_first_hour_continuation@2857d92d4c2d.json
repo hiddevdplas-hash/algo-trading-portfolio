@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1009_oil_ny_first_hour_continuation.py",
+ "commit": "2857d92d4c2d959f4e6af511b9dfd928cbb2eb12",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1009-oil-ny-first-hour-continuation.md",
+ "card_commit": "2857d92d4c2d959f4e6af511b9dfd928cbb2eb12",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:12",
+ "report": "idea_1009_oil_ny_first_hour_continuation@2857d92d4c2d.md"
+}

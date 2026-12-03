@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1031_cot_crowded_speculator_unwind.py",
+ "commit": "8b4555e3a072c9b7ef13505f8f3b02f724ac984f",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1031-cot-crowded-speculator-unwind.md",
+ "card_commit": "8b4555e3a072c9b7ef13505f8f3b02f724ac984f",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-17 16:29",
+ "report": "idea_1031_cot_crowded_speculator_unwind@8b4555e3a072.md"
+}

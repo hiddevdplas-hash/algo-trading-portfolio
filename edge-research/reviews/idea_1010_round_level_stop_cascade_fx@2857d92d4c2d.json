@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1010_round_level_stop_cascade_fx.py",
+ "commit": "2857d92d4c2d959f4e6af511b9dfd928cbb2eb12",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1010-round-level-stop-cascade-fx.md",
+ "card_commit": "2857d92d4c2d959f4e6af511b9dfd928cbb2eb12",
+ "verdict": "FAIL",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:12",
+ "report": "idea_1010_round_level_stop_cascade_fx@2857d92d4c2d.md"
+}

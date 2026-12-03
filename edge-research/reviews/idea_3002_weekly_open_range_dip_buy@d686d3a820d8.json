@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3002_weekly_open_range_dip_buy.py",
+ "commit": "d686d3a820d8990b84c72a0849ebda73997dc94a",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3002-weekly-open-range-dip-buy.md",
+ "card_commit": "d686d3a820d8990b84c72a0849ebda73997dc94a",
+ "verdict": "FAIL",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:14",
+ "report": "idea_3002_weekly_open_range_dip_buy@d686d3a820d8.md"
+}

@@ -1,0 +1,11 @@
+{
+ "module": "strategies/null_random.py",
+ "commit": "e91a95a8ef41b2e7b4692d3ab316202efb7955f9",
+ "deps": {},
+ "card": "null/PLAN-A18-ARM.json",
+ "card_commit": null,
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-18 21:17",
+ "report": "null_random@e91a95a8ef41.md"
+}

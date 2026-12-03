@@ -1,6 +1,8 @@
 # Ledger: one row per test (append-only)
 
-**Files:** `ledger/YYYY-MM-DD.jsonl` (UTC day), one JSON object per line.
+**Files:** `ledger/YYYY-MM-DD.jsonl` (UTC day), one JSON object per line. **Null-lane rows** (the calibration) from engine
+4794557b879b on (2026-11-19): `ledger/null/YYYY-MM-DD-pNN.jsonl`, a new part from 40 MB on (GitHub warns at 50 MB; 2026-11-18's day file is
+56 MB and stays as it is). Test ids are one sequence over both folders; real-row readers (`pipeline.read_ledger`) read `ledger/*.jsonl`.
 - Written **only by the runner** (`engine/runner.py`, under a file lock), never by hand.
 - Committed daily by the gatekeeper.
 - A correction is a new row with `supersedes: <test_id>`.
@@ -29,3 +31,13 @@
 | `card_flags` | real lanes: the card's `data_mined`, `seen_family`, `source_overlap` (true / false; A11.3) and `grid_size` as the runner read them (DESIGN A10.4); k uses the idea's first screen row (A11.4) |
 | `zero_trade_symbols` | symbols of the job with no trade in any mode run (e.g. emptied by a filter); [] when all traded. Rows before 2026-11-15 (engine fb7127a41fd1) lack it. A real job whose module gives no intent at all on a symbol is refused by the runner instead (no row) |
 | `data_info` | per symbol: ticks, crossed ticks dropped / zeroed by the loader, venue, spread multiplier |
+
+**DESIGN A20 G2 stress rows** (stages `stress-noise`, `stress-cost`, `stress-swap0`, `stress-cot` of a real idea): `g1_id` names
+the recorded G1 judgement (`results/g1.jsonl`) the job was built from. Such a row is left out of k (`pipeline.k_rows`) only if its stage
+is one of those four, its `g1_id` is a G1 recorded before it and eligible at a firm mode, it matches one of that G1's tune rows on
+`route_g2`'s fields, it carries exactly its kind's stress (noise seed 7, COT seeds 11-15) and it is the first row for its (route, grid
+point, kind, seed); every other row counts. `python -m engine.runner status` reports them as their own count.
+
+**DESIGN A18 exit variations:** `exit_override` = `{item: X1 | X2, symbols, dropped_entries: {mode: n}, gained_entries: {mode: n}}`
+on a row whose job carried it (rows without it have no such field): dropped = entries of the same job without the override that are
+missing with it; gained = the reverse.

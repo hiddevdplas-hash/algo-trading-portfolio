@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_3012_hour_open_deviation_fade_fx.py",
+ "commit": "46bfa18102beaad9f655207d29ead6e58a484856",
+ "deps": {},
+ "card": "ideas/cards/IDEA-3012-hour-open-deviation-fade-fx.md",
+ "card_commit": "b2a46306bf2646c92f846b5690210e77a7c32c0f",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-18 07:57",
+ "report": "idea_3012_hour_open_deviation_fade_fx@46bfa18102be.md"
+}

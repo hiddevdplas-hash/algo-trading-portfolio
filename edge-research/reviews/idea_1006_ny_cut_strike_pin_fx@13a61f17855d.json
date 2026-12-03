@@ -1,0 +1,11 @@
+{
+ "module": "strategies/idea_1006_ny_cut_strike_pin_fx.py",
+ "commit": "13a61f17855d789edda66cac65096b5ba2ac156c",
+ "deps": {},
+ "card": "ideas/cards/IDEA-1006-ny-cut-strike-pin-fx.md",
+ "card_commit": "13a61f17855d789edda66cac65096b5ba2ac156c",
+ "verdict": "PASS",
+ "reviewer": "lookahead-reviewer",
+ "recorded_utc": "2026-11-13 19:12",
+ "report": "idea_1006_ny_cut_strike_pin_fx@13a61f17855d.md"
+}
